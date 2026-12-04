@@ -1777,7 +1777,7 @@ export function buildPersistenceErrorMessage(
   const actionLabel = action === "carregar" ? "carregar os dados salvos" : "salvar os dados";
   const message = error instanceof Error ? `: ${error.message}` : ".";
 
-  return `Nao foi possivel ${actionLabel} no navegador${message}`;
+  return `Não foi possivel ${actionLabel} no navegador${message}`;
 }
 
 export function enqueuePersistenceWrite(
@@ -1923,7 +1923,7 @@ interface V2OperationalAnalysisInputOptions {
 }
 
 export const OPERATIONAL_ANALYSIS_PREPARATION_ERROR_MESSAGE =
-  "Nao foi possivel preparar a analise. Verifique se todas as posicoes possuem contrato, ativo e preco confirmado validos.";
+  "Não foi possivel preparar a analise. Verifique se todas as posicoes possuem contrato, ativo e preco confirmado validos.";
 
 export function isV2OperationalAnalysisEnabled({
   isV2WorkspaceEnabled,
@@ -2241,7 +2241,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       }
 
       return window.confirm(
-        "Descartar as alteracoes nao aplicadas do Guia e configuracoes?",
+        "Descartar as alterações nao aplicadas do Guia e configurações?",
       );
     },
     [hasGuideDraftChanges, isGuideTransitionPending, v2WorkspaceTab],
@@ -3234,14 +3234,14 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       setV2WorkspaceTab("options");
       setProjectMessage(null);
     } catch (error) {
-      setProjectMessage(error instanceof Error ? error.message : "Nao foi possivel abrir opcoes.");
+      setProjectMessage(error instanceof Error ? error.message : "Não foi possivel abrir opcoes.");
     }
   };
 
   const changeOptionUnderlying = async (ticker: string) => {
     if (blockIfV2CommitPending()) return;
     try { await ensureOptionsForTicker(ticker); setSelectedOptionContractId(null); }
-    catch (error) { setProjectMessage(error instanceof Error ? error.message : "Nao foi possivel trocar o ativo-base."); }
+    catch (error) { setProjectMessage(error instanceof Error ? error.message : "Não foi possivel trocar o ativo-base."); }
   };
 
   const changeOptionExpiration = async (day: number) => {
@@ -3254,7 +3254,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       }
       setOptionExpirationDay(day); setOptionStrike("all"); setSelectedOptionContractId(null);
     } catch (error) {
-      setProjectMessage(error instanceof Error ? error.message : "Nao foi possivel trocar o vencimento.");
+      setProjectMessage(error instanceof Error ? error.message : "Não foi possivel trocar o vencimento.");
     }
   };
 
@@ -3287,7 +3287,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       setOptionOrderQuantity("");
       setProjectMessage("Ordem de opcao simulada registrada.");
     } catch (error) {
-      setProjectMessage(error instanceof Error ? error.message : "Nao foi possivel enviar a ordem de opcao.");
+      setProjectMessage(error instanceof Error ? error.message : "Não foi possivel enviar a ordem de opcao.");
     }
   };
 
@@ -3311,7 +3311,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       setProjectMessage("Carteira operacional criada.");
     } catch (error) {
       const message =
-        error instanceof Error ? error.message : "Nao foi possivel criar a carteira operacional.";
+        error instanceof Error ? error.message : "Não foi possivel criar a carteira operacional.";
       setProjectMessage(message);
     }
   };
@@ -3400,7 +3400,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       );
     } catch (error) {
       const message =
-        error instanceof Error ? error.message : "Nao foi possivel enviar a ordem simulada.";
+        error instanceof Error ? error.message : "Não foi possivel enviar a ordem simulada.";
       setProjectMessage(message);
     }
   };
@@ -3442,7 +3442,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       setMarketSeed(String(createDefaultMarketSeed()));
       setProjectMessage("Segmento de mercado reservado.");
     } catch (error) {
-      const message = error instanceof Error ? error.message : "Nao foi possivel gerar o segmento.";
+      const message = error instanceof Error ? error.message : "Não foi possivel gerar o segmento.";
       setProjectMessage(message);
     }
   };
@@ -3483,7 +3483,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       });
       return result;
     } catch (error) {
-      const message = error instanceof Error ? error.message : "Nao foi possivel revelar o dia.";
+      const message = error instanceof Error ? error.message : "Não foi possivel revelar o dia.";
       setProjectMessage(message);
       return null;
     }
@@ -3517,7 +3517,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       await persistThenApplyV2MarketState({ nextTimelineEvents, nextMarketSegments });
       setProjectMessage("Playback iniciado.");
     } catch (error) {
-      const message = error instanceof Error ? error.message : "Nao foi possivel iniciar playback.";
+      const message = error instanceof Error ? error.message : "Não foi possivel iniciar playback.";
       setProjectMessage(message);
     }
   };
@@ -3542,7 +3542,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       await persistThenApplyV2MarketState({ nextTimelineEvents, nextMarketSegments });
       setProjectMessage("Playback pausado.");
     } catch (error) {
-      const message = error instanceof Error ? error.message : "Nao foi possivel pausar playback.";
+      const message = error instanceof Error ? error.message : "Não foi possivel pausar playback.";
       setProjectMessage(message);
     }
   };
@@ -3576,7 +3576,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       setProjectMessage("Ordem cancelada.");
     } catch (error) {
       const message =
-        error instanceof Error ? error.message : "Nao foi possivel cancelar a ordem.";
+        error instanceof Error ? error.message : "Não foi possivel cancelar a ordem.";
       setProjectMessage(message);
     }
   };
@@ -3611,7 +3611,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       });
       setProjectMessage("Segmento concluido.");
     } catch (error) {
-      const message = error instanceof Error ? error.message : "Nao foi possivel concluir segmento.";
+      const message = error instanceof Error ? error.message : "Não foi possivel concluir segmento.";
       setProjectMessage(message);
     }
   };
@@ -3663,7 +3663,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
         finish: skipV2MarketToEnd,
       },
     }).catch((error) => {
-      const message = error instanceof Error ? error.message : "Nao foi possivel executar o comando de playback.";
+      const message = error instanceof Error ? error.message : "Não foi possivel executar o comando de playback.";
       setProjectMessage(message);
     });
   }, [
@@ -3734,7 +3734,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       });
       setProjectMessage("Dia historico retomado.");
     } catch (error) {
-      const message = error instanceof Error ? error.message : "Nao foi possivel retomar o dia.";
+      const message = error instanceof Error ? error.message : "Não foi possivel retomar o dia.";
       setProjectMessage(message);
     }
   };
@@ -3816,7 +3816,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       setProjectMessage("Checkpoint operacional criado.");
     } catch (error) {
       const message =
-        error instanceof Error ? error.message : "Nao foi possivel criar o checkpoint.";
+        error instanceof Error ? error.message : "Não foi possivel criar o checkpoint.";
       setProjectMessage(message);
     }
   };
@@ -3857,7 +3857,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
 
       updateSimulationWithPortfolios(simulation, nextPortfolios, nextPortfolio.id);
     } catch (error) {
-      const message = error instanceof Error ? error.message : "Nao foi possivel criar carteira.";
+      const message = error instanceof Error ? error.message : "Não foi possivel criar carteira.";
       setProjectMessage(message);
     }
   };
@@ -3872,7 +3872,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       setIsPresetPickerOpen(false);
       setProjectMessage("Estrategia aplicada em uma nova carteira.");
     } catch {
-      setProjectMessage("Nao foi possivel aplicar a estrategia.");
+      setProjectMessage("Não foi possivel aplicar a estrategia.");
     }
   };
 
@@ -3899,7 +3899,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       updateSimulationWithPortfolios(simulation, nextPortfolios, portfolioId);
     } catch (error) {
       const message =
-        error instanceof Error ? error.message : "Nao foi possivel renomear carteira.";
+        error instanceof Error ? error.message : "Não foi possivel renomear carteira.";
       setProjectMessage(message);
     }
   };
@@ -3916,7 +3916,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
 
       updateSimulationWithPortfolios(simulation, nextPortfolios, nextSelectedPortfolioId);
     } catch (error) {
-      const message = error instanceof Error ? error.message : "Nao foi possivel excluir carteira.";
+      const message = error instanceof Error ? error.message : "Não foi possivel excluir carteira.";
       setProjectMessage(message);
     }
   };
@@ -4080,7 +4080,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       setProjectMessage("Estudo removido.");
     } catch (error) {
       const message =
-        error instanceof Error ? error.message : "Nao foi possivel remover o estudo.";
+        error instanceof Error ? error.message : "Não foi possivel remover o estudo.";
 
       setProjectMessage(message);
     }
@@ -4088,7 +4088,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
 
   const saveCurrentTemporalRun = () => {
     if (!portfolio || !temporalRun) {
-      setProjectMessage("Nao ha carteira ativa para salvar a execucao.");
+      setProjectMessage("Não ha carteira ativa para salvar a execucao.");
       return;
     }
 
@@ -4158,7 +4158,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
 
   const addDecisionJournalEntry = ({ status, reason }: DecisionRecorderSavePayload) => {
     if (!portfolio || !validationResult) {
-      setProjectMessage("Nao ha validacao ativa para registrar a decisao.");
+      setProjectMessage("Não ha validacao ativa para registrar a decisao.");
       return;
     }
 
@@ -4219,7 +4219,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       !confirmedReservedFuture
     ) {
       throw new Error(
-        "Confirme o descarte do futuro reservado antes de aplicar as configuracoes.",
+        "Confirme o descarte do futuro reservado antes de aplicar as configurações.",
       );
     }
 
@@ -4229,7 +4229,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       (activeAccount?.currentDay ?? 0) + 1,
     );
     if (resolvedCurrentRevision.id !== activeAssumptionRevision.id) {
-      throw new Error("As configuracoes vigentes mudaram. Revise o rascunho antes de aplicar.");
+      throw new Error("As configurações vigentes mudaram. Revise o rascunho antes de aplicar.");
     }
 
     const parsedValues: AssumptionChangeValues = {
@@ -4285,7 +4285,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
       setProjectMessage(
         error instanceof Error
           ? error.message
-          : "Nao foi possivel aplicar as configuracoes da simulacao.",
+          : "Não foi possivel aplicar as configurações da simulacao.",
       );
       throw error;
     } finally {
@@ -4541,7 +4541,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
               disabled={isGuideTransitionPending || isCompleteResetPending}
               onClick={() => openGuide()}
             >
-              Guia e configuracoes
+              Guia e configurações
             </button>
             {legacyV1Enabled ? (
               <button
@@ -4574,7 +4574,7 @@ function AlphaWorkbench({ legacyV1Enabled, reloadPage }: Required<AppProps>) {
             <Suspense
               fallback={
                 <p className="status-message" role="status">
-                  Carregando Guia e configuracoes...
+                  Carregando Guia e configurações...
                 </p>
               }
             >

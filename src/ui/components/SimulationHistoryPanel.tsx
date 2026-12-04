@@ -6,7 +6,7 @@ import type {
 
 const CATEGORY_CHIPS: Array<{ id: HistoryCategory; label: string }> = [
   { id: "trades", label: "Negocios" },
-  { id: "options", label: "Opcoes" },
+  { id: "options", label: "Opções" },
   { id: "limitOrders", label: "Ordens limitadas" },
   { id: "process", label: "Processo" },
 ];

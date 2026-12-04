@@ -105,7 +105,7 @@ function optionPosition(
     ticker: contract.code,
     name: contract.code,
     assetClass: contract.type,
-    sector: "Opcoes",
+    sector: "Opções",
     quantity: 2,
     averagePrice: 2,
     lastPrice: 2,

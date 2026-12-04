@@ -139,7 +139,7 @@ describe("App option ticket lifecycle", () => {
   it.each(["call", "put"] as const)("clears a confirmed %s sale but preserves cancelled and failed drafts", async (type) => {
     storageHarness.project = buildReservedFutureProject();
     const { container } = await mountApp(false);
-    await clickButton(container, "Opcoes");
+    await clickButton(container, "Opções");
     const sell = [...container.querySelectorAll<HTMLButtonElement>('button[aria-label]')]
       .find((button) => button.getAttribute("aria-label")?.startsWith(`Vender PETR4-${type === "call" ? "C" : "P"}-`));
     expect(sell).toBeDefined();
@@ -180,7 +180,7 @@ describe("App guide and settings integration", () => {
     expect(container.textContent).not.toContain("V1 Beta");
     expect(container.querySelector(".account-onboarding")).not.toBeNull();
 
-    await clickButton(container, "Guia e configuracoes");
+    await clickButton(container, "Guia e configurações");
     await vi.waitFor(() =>
       expect(container.querySelector('[aria-label="Guia e configurações"]')).not.toBeNull(),
     );
@@ -230,7 +230,7 @@ describe("App guide and settings integration", () => {
     await clickButton(container, "Pular apresentação");
     expect(container.querySelector(".guided-onboarding-shell")).toBeNull();
     expect(container.querySelector(".account-onboarding")).not.toBeNull();
-    expect(document.activeElement).toBe(findButton(container, "Guia e configuracoes"));
+    expect(document.activeElement).toBe(findButton(container, "Guia e configurações"));
     expect(window.localStorage.getItem(V2_GUIDED_ONBOARDING_STORAGE_KEY)).toBe(
       JSON.stringify({ version: 1, status: "skipped" }),
     );
@@ -241,7 +241,7 @@ describe("App guide and settings integration", () => {
     window.localStorage.removeItem(V2_GUIDED_ONBOARDING_STORAGE_KEY);
     const { container } = await mountApp();
     await clickButton(container, "Pular apresentação");
-    await clickButton(container, "Guia e configuracoes");
+    await clickButton(container, "Guia e configurações");
     await vi.waitFor(() =>
       expect(container.querySelector('[aria-label="Guia e configurações"]')).not.toBeNull(),
     );
@@ -254,7 +254,7 @@ describe("App guide and settings integration", () => {
   it("keeps a dirty Guide draft visible when manual onboarding restart is cancelled", async () => {
     storageHarness.project = buildReservedFutureProject();
     const { container } = await mountApp();
-    await clickButton(container, "Guia e configuracoes");
+    await clickButton(container, "Guia e configurações");
     await vi.waitFor(() =>
       expect(container.querySelector('[aria-label="Guia e configurações"]')).not.toBeNull(),
     );
@@ -386,7 +386,7 @@ describe("App guide and settings integration", () => {
   it("keeps permanent guide actions in the global topbar and onboarding", async () => {
     const { container } = await mountApp();
     const guideActions = [...container.querySelectorAll<HTMLButtonElement>("button")].filter(
-      (button) => button.textContent === "Guia e configuracoes",
+      (button) => button.textContent === "Guia e configurações",
     );
 
     expect(guideActions).toHaveLength(2);
@@ -418,7 +418,7 @@ describe("App guide and settings integration", () => {
         originSelector: ".v2-operational-workspace",
       },
       {
-        openSurface: async () => clickButton(container, "Opcoes"),
+        openSurface: async () => clickButton(container, "Opções"),
         topicId: "option-chain",
         section: "understand",
         originSelector: ".options-workspace",
@@ -579,7 +579,7 @@ describe("App guide and settings integration", () => {
     await clickButton(container, "Iniciar carteira simulada");
     await vi.waitFor(() => expect(container.textContent).toContain("Controles de mercado"));
     await vi.waitFor(() => expect(storageHarness.updateStoredProjectState).toHaveBeenCalledTimes(3));
-    await clickButton(container, "Opcoes");
+    await clickButton(container, "Opções");
 
     await vi.waitFor(() => expect(storageHarness.updateStoredProjectState).toHaveBeenCalledTimes(4));
     const persistedDayZeroOptions = storageHarness.updateStoredProjectState.mock.calls[3][1] as ProjectState;
@@ -636,7 +636,7 @@ describe("App guide and settings integration", () => {
 
     await returnFromGuide(container);
     await clickButton(container, "Voltar para V2 operacional");
-    await clickButton(container, "Opcoes");
+    await clickButton(container, "Opções");
     await vi.waitFor(() =>
       expect(storageHarness.updateStoredProjectState).toHaveBeenCalledTimes(2),
     );
@@ -844,7 +844,7 @@ describe("App guide and settings integration", () => {
       expect(monteCarloHarness.snapshots.some((snapshot) => snapshot.enabled)).toBe(true),
     );
     await clickButton(container, "Abrir V1 legado");
-    await clickButton(container, "Ajustar em Guia e configuracoes");
+    await clickButton(container, "Ajustar em Guia e configurações");
     await vi.waitFor(() =>
       expect(container.querySelector('[aria-label="Guia e configurações"]')).not.toBeNull(),
     );
@@ -1008,7 +1008,7 @@ async function mountApp(
 
 async function openGuideFromLegacy(container: ParentNode): Promise<void> {
   await clickButton(container, "Abrir V1 legado");
-  await clickButton(container, "Ajustar em Guia e configuracoes");
+  await clickButton(container, "Ajustar em Guia e configurações");
   await vi.waitFor(() =>
     expect(container.querySelector('[aria-label="Guia e configurações"]')).not.toBeNull(),
   );

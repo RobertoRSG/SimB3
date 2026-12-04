@@ -248,7 +248,7 @@ export function OperationalRiskPanel({
         <summary>Configuracoes avancadas</summary>
         <div>
           <label>
-            Simulacoes
+            Simulações
             <select
               value={parameters.simulationCount}
               onChange={(event) =>

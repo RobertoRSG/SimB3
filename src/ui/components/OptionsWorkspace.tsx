@@ -87,7 +87,7 @@ export function OptionsWorkspace({
           </button>
           {onOpenGuideTopic ? (
             <GuideTopicLink topicId="option-chain" onOpen={onOpenGuideTopic}>
-              Guia e configuracoes
+              Guia e configurações
             </GuideTopicLink>
           ) : null}
         </div>

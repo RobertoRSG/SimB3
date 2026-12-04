@@ -76,7 +76,7 @@ const account: SimulatedAccount = {
       ticker: heldContract.code,
       name: heldContract.code,
       assetClass: "call",
-      sector: "Opcoes",
+      sector: "Opções",
       quantity: 2,
       averagePrice: 4,
       lastPrice: 5,

@@ -86,12 +86,12 @@ export function RunHistory({
                 </p>
               </div>
               <dl className="run-preview-grid">
-                <PreviewMetric label="Ativo" value={preview.baseAsset || "Nao informado"} />
+                <PreviewMetric label="Ativo" value={preview.baseAsset || "Não informado"} />
                 <PreviewMetric
                   label="Preco inicial"
                   value={
                     preview.initialPrice === null
-                      ? "Nao informado"
+                      ? "Não informado"
                       : formatCurrency(preview.initialPrice)
                   }
                 />
@@ -99,7 +99,7 @@ export function RunHistory({
                   label="Juros livre de risco"
                   value={
                     preview.riskFreeRate === null
-                      ? "Nao informado"
+                      ? "Não informado"
                       : formatPercent(preview.riskFreeRate)
                   }
                 />
