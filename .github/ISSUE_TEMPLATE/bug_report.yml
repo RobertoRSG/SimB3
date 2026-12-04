@@ -1,0 +1,56 @@
+name: Relato de bug
+description: Reporte um erro ou comportamento inesperado no SimB3.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por reportar um problema. O SimB3 é mantido no tempo livre, sem prazo de resposta, mas detalhes claros ajudam muito na investigação.
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para reproduzir
+      description: Descreva o passo a passo exato para chegar ao problema.
+      placeholder: |
+        1. Acesse a tela...
+        2. Clique em...
+        3. Informe o valor...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamento esperado
+      description: O que você esperava que acontecesse?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Comportamento obtido
+      description: O que aconteceu de fato? Inclua mensagens de erro ou capturas de tela, se ajudar.
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Navegador e sistema operacional
+      description: Informe o navegador, a versão aproximada e o sistema operacional.
+      placeholder: "Ex.: Chrome 130 no Windows 11 / Safari no iOS 18"
+    validations:
+      required: true
+
+  - type: input
+    id: version_or_link
+    attributes:
+      label: Versão ou link utilizado
+      description: Informe o link acessado ou o commit/branch local em que o erro ocorreu.
+      placeholder: "Ex.: ambiente local (main) ou URL acessada"
+    validations:
+      required: false

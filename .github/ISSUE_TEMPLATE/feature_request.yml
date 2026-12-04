@@ -1,0 +1,34 @@
+name: Sugestão de melhoria
+description: Proponha uma melhoria ou nova funcionalidade educacional para o SimB3.
+title: "[Sugestão]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado pela sugestão. Lembre-se de que o SimB3 trabalha apenas com dados sintéticos e teóricos, sem integração com corretoras ou ordens reais, e é mantido no tempo livre.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema ou necessidade
+      description: Qual dificuldade, limitação ou oportunidade de estudo motivou esta sugestão?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposta
+      description: Descreva como você imagina a solução funcionando no aplicativo.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+      description: Você pensou em outras formas de resolver o problema ou contorná-lo hoje?
+    validations:
+      required: false

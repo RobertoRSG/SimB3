@@ -1,0 +1,10 @@
+node_modules/
+dist/
+
+.worktrees/
+.claude/worktrees/
+.playwright-cli/
+output/
+.env
+.env.*
+!.env.example
