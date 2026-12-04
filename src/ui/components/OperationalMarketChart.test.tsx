@@ -71,6 +71,17 @@ describe("buildOperationalMarketChartOption", () => {
     ]);
   });
 
+  it("keeps the Conta axis labels sparse and non-overlapping", () => {
+    const option = buildOperationalMarketChartOption(viewModel);
+    const axes = Array.isArray(option.yAxis) ? option.yAxis : [option.yAxis];
+
+    expect(axes[1]).toMatchObject({
+      name: "Conta",
+      splitNumber: 3,
+      axisLabel: { hideOverlap: true },
+    });
+  });
+
   it("uses one shared day domain and aligns account lines with gaps", () => {
     const option = buildOperationalMarketChartOption({
       ...viewModel,

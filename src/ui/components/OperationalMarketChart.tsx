@@ -174,6 +174,11 @@ export function buildOperationalMarketChartOption(
         gridIndex: 1,
         name: "Conta",
         ...CHART_AXIS_DEFAULTS,
+        splitNumber: 3,
+        axisLabel: {
+          ...CHART_AXIS_DEFAULTS.axisLabel,
+          hideOverlap: true,
+        },
       },
     ],
     series: [
