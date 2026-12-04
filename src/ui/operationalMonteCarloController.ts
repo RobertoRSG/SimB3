@@ -63,8 +63,8 @@ interface CompletedResult {
 
 const DEFAULT_DEBOUNCE_MS = 75;
 const WORKER_FACTORY_ERROR =
-  "Nao foi possivel iniciar o worker da analise operacional.";
-const WORKER_POST_ERROR = "Nao foi possivel enviar a analise ao worker.";
+  "Não foi possivel iniciar o worker da analise operacional.";
+const WORKER_POST_ERROR = "Não foi possivel enviar a analise ao worker.";
 const WORKER_RUNTIME_ERROR = "Worker interrompido durante a analise operacional.";
 const WORKER_MESSAGE_ERROR = "Worker retornou uma mensagem invalida.";
 

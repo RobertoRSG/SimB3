@@ -84,7 +84,7 @@ export function SimulationForm({
           </output>
           {onOpenGuideTopic ? (
             <GuideTopicLink topicId="risk-free-rate" onOpen={onOpenGuideTopic}>
-              Ajustar em Guia e configuracoes
+              Ajustar em Guia e configurações
             </GuideTopicLink>
           ) : null}
         </label>

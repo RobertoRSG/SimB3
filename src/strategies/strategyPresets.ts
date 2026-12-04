@@ -5,7 +5,7 @@ export const STRATEGY_PRESETS: readonly StrategyPreset[] = Object.freeze([
     id: "long-stock",
     name: "Compra simples de acao",
     objective: "Estudar exposicao direta ao movimento do ativo.",
-    warning: "Nao ha protecao teorica contra queda do ativo.",
+    warning: "Não há protecao teorica contra queda do ativo.",
     legs: [
       {
         assetClass: "stock",

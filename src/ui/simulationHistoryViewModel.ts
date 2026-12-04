@@ -247,7 +247,7 @@ function formatMetadataValue(
   value: string | number | boolean,
   format: "currency" | "day" | "raw",
 ): string {
-  if (typeof value === "boolean") return value ? "Sim" : "Nao";
+  if (typeof value === "boolean") return value ? "Sim" : "Não";
   if (typeof value === "number") {
     if (format === "currency") return formatCurrency(value);
     if (format === "day") return `Dia ${value}`;
@@ -294,7 +294,7 @@ function buildHighlightCards(
       tone: "neutral",
     },
     {
-      label: "Opcoes no vencimento",
+      label: "Opções no vencimento",
       value: `${highlights.exercisedCount} x ${highlights.expiredCount}`,
       detail: `${highlights.exercisedCount} exercidas · ${highlights.expiredCount} expiradas`,
       tone: "neutral",

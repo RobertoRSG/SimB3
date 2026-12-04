@@ -116,7 +116,7 @@ export function AccountOnboarding({
       </button>
       {onOpenGuideTopic ? (
         <GuideTopicLink topicId="synthetic-market" onOpen={onOpenGuideTopic}>
-          Guia e configuracoes
+          Guia e configurações
         </GuideTopicLink>
       ) : null}
     </section>

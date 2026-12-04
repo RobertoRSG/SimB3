@@ -24,7 +24,7 @@ export function Sidebar({
       <div className="sidebar-header">
         <div>
           <p className="eyebrow">{legacyV1Enabled ? "V1 Beta" : "V2 Operacional"}</p>
-          <h2>Simulacoes</h2>
+          <h2>Simulações</h2>
         </div>
         <button
           type="button"

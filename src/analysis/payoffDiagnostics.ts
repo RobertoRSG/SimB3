@@ -25,8 +25,8 @@ export function buildPayoffDiagnostics(
       breakevens: [],
       riskProfile: "undefined",
       zones: {
-        profit: ["Nao ha pontos de payoff suficientes para mapear lucro."],
-        loss: ["Nao ha pontos de payoff suficientes para mapear prejuizo."],
+        profit: ["Não há pontos de payoff suficientes para mapear lucro."],
+        loss: ["Não há pontos de payoff suficientes para mapear prejuizo."],
         neutral: [],
       },
     };
@@ -101,12 +101,12 @@ function buildZones(
       profit: [
         hasProfit
           ? `Ha lucro em parte do intervalo analisado ao redor de ${formatCurrency(currentPrice)}.`
-          : "Nao ha zona de lucro no intervalo analisado.",
+          : "Não há zona de lucro no intervalo analisado.",
       ],
       loss: [
         hasLoss
           ? `Ha prejuizo em parte do intervalo analisado ao redor de ${formatCurrency(currentPrice)}.`
-          : "Nao ha zona de prejuizo no intervalo analisado.",
+          : "Não há zona de prejuizo no intervalo analisado.",
       ],
       neutral: [],
     };

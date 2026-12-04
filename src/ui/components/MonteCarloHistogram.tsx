@@ -52,12 +52,12 @@ export function buildMonteCarloHistogramOption({
     },
     yAxis: {
       type: "value",
-      name: "Simulacoes",
+      name: "Simulações",
       ...CHART_AXIS_DEFAULTS,
     },
     series: [
       {
-        name: "Simulacoes",
+        name: "Simulações",
         type: "bar",
         data: bins.map((bin) => [midpoint(bin.min, bin.max), bin.count]),
         markLine: {

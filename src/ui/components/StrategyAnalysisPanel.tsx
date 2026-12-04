@@ -41,7 +41,7 @@ export function StrategyAnalysisPanel({
           value={
             analysis.metrics.breakevens.length > 0
               ? analysis.metrics.breakevens.map(formatCurrency).join(", ")
-              : "Nao identificado"
+              : "Não identificado"
           }
         />
         <Metric label="Perfil de risco" value={formatRiskProfile(analysis.metrics.riskProfile)} />

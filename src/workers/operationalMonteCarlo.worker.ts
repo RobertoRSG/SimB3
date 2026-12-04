@@ -45,7 +45,7 @@ async function runCommand(
         message:
           error instanceof Error
             ? error.message
-            : "Nao foi possivel concluir a analise Monte Carlo operacional.",
+            : "Não foi possivel concluir a analise Monte Carlo operacional.",
       };
       workerScope.postMessage(event);
     }

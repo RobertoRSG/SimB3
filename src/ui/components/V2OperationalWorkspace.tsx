@@ -246,11 +246,11 @@ export function V2OperationalWorkspace({
         <div className="v2-terminal-topbar-actions">
           {onOpenGuideTopic ? (
             <GuideTopicLink topicId="synthetic-market" onOpen={onOpenGuideTopic}>
-              Guia e configuracoes
+              Guia e configurações
             </GuideTopicLink>
           ) : null}
           {onOpenOptions ? (
-            <button type="button" onClick={onOpenOptions}>Opcoes</button>
+            <button type="button" onClick={onOpenOptions}>Opções</button>
           ) : null}
           <div className="v2-terminal-avatar" aria-hidden="true">
             {getAvatarInitials(account.title)}

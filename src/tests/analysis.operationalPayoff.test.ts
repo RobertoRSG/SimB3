@@ -49,7 +49,7 @@ function option(overrides: Partial<SimulatedPosition> = {}): SimulatedPosition {
     ticker: "PETR4-C-30-4500",
     name: "PETR4-C-30-4500",
     assetClass: "call",
-    sector: "Opcoes",
+    sector: "Opções",
     quantity: -100,
     averagePrice: 2,
     lastPrice: 2.5,

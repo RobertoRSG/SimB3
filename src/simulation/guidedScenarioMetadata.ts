@@ -1,5 +1,5 @@
 export const GUIDED_SCENARIO_DISCLAIMER =
-  "Cenario sintetico inspirado em contextos reais. Nao usa dados historicos reais nesta versao.";
+  "Cenario sintetico inspirado em contextos reais. Não usa dados historicos reais nesta versao.";
 
 export interface GuidedScenarioMetadata {
   scenarioId: string;
