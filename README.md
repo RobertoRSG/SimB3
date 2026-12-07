@@ -8,7 +8,7 @@
 
 ![SimB3 em uso](docs/images/simb3-hero.png)
 
-<!-- TODO: GIF de demonstração em docs/images/simb3-demo.gif -->
+![Demonstração: criar a carteira, comprar PETR4, reproduzir 30 dias de mercado sintético e ver o payoff](docs/images/simb3-demo.gif)
 
 ## Usar agora
 
