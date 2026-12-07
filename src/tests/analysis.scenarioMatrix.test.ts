@@ -9,18 +9,18 @@ const forbiddenRecommendationWords = [
   "Rejeitada",
   "Vale a pena",
   "Operar",
-  "Nao operar",
+  "Não operar",
   "Não operar",
 ];
 
 const simulation: Simulation = {
   id: "simulation-1",
-  name: "Matriz de cenarios",
+  name: "Matriz de cenários",
   createdAt: "2026-05-08T00:00:00.000Z",
   updatedAt: "2026-05-08T00:00:00.000Z",
   baseAsset: {
     ticker: "PETR4",
-    name: "PETR4 sintetica",
+    name: "PETR4 sintética",
     initialPrice: 32,
   },
   durationDays: 30,
@@ -35,7 +35,7 @@ const simulation: Simulation = {
 const stockOnlyPortfolio: Portfolio = {
   id: "portfolio-stock",
   simulationId: "simulation-1",
-  name: "PETR4 sintetica comprada",
+  name: "PETR4 sintética comprada",
   legs: [
     {
       id: "stock-1",
@@ -148,9 +148,9 @@ describe("buildScenarioMatrix", () => {
       ...matrix.rows.flatMap((row) => [row.statusLabel, row.interpretation]),
     ].join(" ");
 
-    expect(matrix.rows.map((row) => row.statusLabel)).toContain("Resultado positivo no cenario");
-    expect(matrix.rows.map((row) => row.statusLabel)).toContain("Resultado negativo no cenario");
-    expect(generatedCopy).toContain("cenario");
+    expect(matrix.rows.map((row) => row.statusLabel)).toContain("Resultado positivo no cenário");
+    expect(matrix.rows.map((row) => row.statusLabel)).toContain("Resultado negativo no cenário");
+    expect(generatedCopy).toContain("cenário");
     expect(hasRecommendationLanguage(generatedCopy)).toBe(false);
   });
 
@@ -173,7 +173,7 @@ describe("buildScenarioMatrix", () => {
     expect(hasRecommendationLanguage("operar")).toBe(true);
     expect(hasRecommendationLanguage("REJEITADA")).toBe(true);
     expect(hasRecommendationLanguage("não operar")).toBe(true);
-    expect(hasRecommendationLanguage("nao operar")).toBe(true);
+    expect(hasRecommendationLanguage("não operar")).toBe(true);
   });
 });
 

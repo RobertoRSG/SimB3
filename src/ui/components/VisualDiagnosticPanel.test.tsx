@@ -21,8 +21,8 @@ const diagnostic: StudyDiagnostic = {
   },
   conclusion: {
     status: "validated",
-    title: "Validada no cenario",
-    interpretation: "A estrategia gerou retorno positivo com risco dentro do limite informado.",
+    title: "Validada no cenário",
+    interpretation: "A estratégia gerou retorno positivo com risco dentro do limite informado.",
     recommendedStudyAction: "continue_study",
   },
 };
@@ -36,8 +36,8 @@ describe("VisualDiagnosticPanel", () => {
     expect(markup).toContain("Rentabilidade");
     expect(markup).toContain("12,00%");
     expect(markup).toContain("Retorno mensal projetado");
-    expect(markup).toContain("Ativos acumulaveis");
+    expect(markup).toContain("Ativos acumuláveis");
     expect(markup).toContain("+18");
-    expect(markup).toContain("Validada no cenario");
+    expect(markup).toContain("Validada no cenário");
   });
 });

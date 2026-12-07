@@ -16,8 +16,8 @@ const analysis: StrategyAnalysis = {
   },
   zones: {
     profit: ["Lucro estimado acima de R$ 32,00 no intervalo analisado."],
-    loss: ["Prejuizo estimado abaixo de R$ 32,00 no intervalo analisado."],
-    neutral: ["Equilibrio proximo de R$ 32,00."],
+    loss: ["Prejuízo estimado abaixo de R$ 32,00 no intervalo analisado."],
+    neutral: ["Equilíbrio próximo de R$ 32,00."],
   },
   expirationSummary: {
     hasOptions: false,
@@ -26,10 +26,10 @@ const analysis: StrategyAnalysis = {
     soldOptionCount: 0,
     exerciseVsCloseText: null,
     summaryText:
-      "A carteira nao possui opcoes; vencimento e exercicio nao afetam esta estrutura.",
+      "A carteira não possui opções; vencimento e exercício não afetam esta estrutura.",
   },
   warnings: [
-    "Analise sintetica: nao considera custos, impostos, liquidez, dividendos ou dados reais de mercado.",
+    "Análise sintética: não considera custos, impostos, liquidez, dividendos ou dados reais de mercado.",
   ],
   suggestedAppActions: ["Compare esta carteira com uma estrutura protegida."],
 };
@@ -38,20 +38,20 @@ describe("StrategyAnalysisPanel", () => {
   it("renders the strategy reading, metrics, and analysis sections", () => {
     const markup = renderToStaticMarkup(<StrategyAnalysisPanel analysis={analysis} />);
 
-    expect(markup).toContain("Analise");
-    expect(markup).toContain("Leitura da estrategia");
+    expect(markup).toContain("Análise");
+    expect(markup).toContain("Leitura da estratégia");
     expect(markup).toContain("Custo inicial");
     expect(markup).toContain("R$ 3.200,00");
-    expect(markup).toContain("Resultado no preco atual");
-    expect(markup).toContain("Ganho maximo");
+    expect(markup).toContain("Resultado no preço atual");
+    expect(markup).toContain("Ganho máximo");
     expect(markup).toContain("Ilimitado");
-    expect(markup).toContain("Perda maxima");
-    expect(markup).toContain("Ponto de equilibrio");
+    expect(markup).toContain("Perda máxima");
+    expect(markup).toContain("Ponto de equilíbrio");
     expect(markup).toContain("Perfil de risco");
     expect(markup).toContain("Ilimitado");
-    expect(markup).toContain("Zonas de preco");
-    expect(markup).toContain("Vencimento e exercicio");
+    expect(markup).toContain("Zonas de preço");
+    expect(markup).toContain("Vencimento e exercício");
     expect(markup).toContain("Alertas");
-    expect(markup).toContain("Proximas acoes no app");
+    expect(markup).toContain("Próximas ações no app");
   });
 });

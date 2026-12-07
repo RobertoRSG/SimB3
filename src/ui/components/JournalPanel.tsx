@@ -30,8 +30,8 @@ export function JournalPanel({ entries, simulationId, onAddNote }: JournalPanelP
     <section className="panel journal-panel">
       <div className="panel-header">
         <div>
-          <p className="eyebrow">Diario</p>
-          <h2>Diario da simulacao</h2>
+          <p className="eyebrow">Diário</p>
+          <h2>Diário da simulação</h2>
         </div>
         <p className="muted">Registre teses, dúvidas e eventos relevantes da simulação.</p>
       </div>
@@ -42,7 +42,7 @@ export function JournalPanel({ entries, simulationId, onAddNote }: JournalPanelP
           id="journal-note"
           value={draft}
           onChange={(event) => setDraft(event.currentTarget.value)}
-          placeholder="Registre tese, observacao ou decisao para esta simulacao."
+          placeholder="Registre tese, observação ou decisão para esta simulação."
           rows={3}
         />
         <div className="button-row">
@@ -52,7 +52,7 @@ export function JournalPanel({ entries, simulationId, onAddNote }: JournalPanelP
         </div>
       </form>
 
-      <div className="journal-list" aria-label="Registros do diario">
+      <div className="journal-list" aria-label="Registros do diário">
         {items.length > 0 ? (
           items.map((item) => (
             <article className={`journal-item journal-item-${item.kind}`} key={item.id}>

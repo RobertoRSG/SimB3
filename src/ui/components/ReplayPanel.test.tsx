@@ -6,7 +6,7 @@ import { ReplayPanel } from "./ReplayPanel";
 const temporalRun: TemporalRunViewModel = {
   assumptionRevisionId: "assumption-revision-0",
   riskFreeRate: 0.105,
-  scenarioName: "Crise e recuperacao",
+  scenarioName: "Crise e recuperação",
   pricePath: [
     { day: 0, underlyingPrice: 32, volatilityAnnual: 0.5 },
     { day: 30, underlyingPrice: 35, volatilityAnnual: 0.5 },
@@ -23,7 +23,7 @@ describe("ReplayPanel", () => {
     const markup = renderToStaticMarkup(<ReplayPanel temporalRun={temporalRun} />);
 
     expect(markup).toContain("Replay");
-    expect(markup).toContain("Crise e recuperacao");
+    expect(markup).toContain("Crise e recuperação");
     expect(markup).toContain("Resultado final");
     expect(markup).toContain("R$ 320,00");
     expect(markup).toContain("temporal-chart");

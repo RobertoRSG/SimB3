@@ -32,7 +32,7 @@ const state: ProjectState = {
       name: "Estudo PETR4",
       createdAt: "2026-05-06T12:00:00.000Z",
       updatedAt: "2026-05-06T12:00:00.000Z",
-      baseAsset: { ticker: "PETR4", name: "PETR4 sintetica", initialPrice: 32 },
+      baseAsset: { ticker: "PETR4", name: "PETR4 sintética", initialPrice: 32 },
       initialAssetPrices: { ...buildCatalogInitialAssetPrices(), PETR4: 32 },
       durationDays: 30,
       riskFreeRate: 0.105,
@@ -322,7 +322,7 @@ describe("project export/import", () => {
       ...state.simulations[0],
       id: "sim-2",
       name: "Estudo VALE3",
-      baseAsset: { ticker: "VALE3", name: "VALE3 sintetica", initialPrice: 60 },
+      baseAsset: { ticker: "VALE3", name: "VALE3 sintética", initialPrice: 60 },
       initialAssetPrices: { ...state.simulations[0].initialAssetPrices, VALE3: 60 },
     };
     const json = JSON.stringify({

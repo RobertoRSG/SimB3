@@ -54,7 +54,7 @@ export function useOperationalMonteCarlo({
   enabled,
   fingerprint,
   input,
-  emptyMessage = "Monte uma posicao para executar a analise Monte Carlo operacional.",
+  emptyMessage = "Monte uma posição para executar a análise Monte Carlo operacional.",
   preparationError = null,
 }: UseOperationalMonteCarloInput): UseOperationalMonteCarloResult {
   const controllerRef = useRef<OperationalMonteCarloController | null>(null);

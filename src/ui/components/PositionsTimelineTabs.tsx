@@ -17,7 +17,7 @@ export function PositionsTimelineTabs({
 
   return (
     <section className="positions-timeline-tabs">
-      <div role="tablist" aria-label="Posicoes e timeline">
+      <div role="tablist" aria-label="Posições e timeline">
         <button
           type="button"
           role="tab"
@@ -25,7 +25,7 @@ export function PositionsTimelineTabs({
           aria-selected={tab === "positions"}
           onClick={() => setTab("positions")}
         >
-          Posicoes
+          Posições
         </button>
         <button
           type="button"

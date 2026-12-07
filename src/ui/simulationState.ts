@@ -11,14 +11,14 @@ export function removeSimulationFromProjectState(
   simulationId: string,
 ): RemoveSimulationResult {
   if (project.simulations.length <= 1) {
-    throw new Error("Nao e possivel remover o ultimo estudo.");
+    throw new Error("Não é possível remover o último estudo.");
   }
 
   const nextSimulations = project.simulations.filter((simulation) => simulation.id !== simulationId);
   const nextSimulation = nextSimulations[0];
 
   if (!nextSimulation) {
-    throw new Error("Nao ha estudo disponivel apos a remocao.");
+    throw new Error("Não há estudo disponível após a remoção.");
   }
 
   const nextProject: ProjectState = {

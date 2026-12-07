@@ -8,11 +8,11 @@ export interface WatchlistTableProps {
 
 export function WatchlistTable({ rows, selectedTicker, onSelect }: WatchlistTableProps) {
   return (
-    <section className="watchlist-table" aria-label="Grade de ativos sinteticos">
+    <section className="watchlist-table" aria-label="Grade de ativos sintéticos">
       <div className="watchlist-heading" aria-hidden="true">
         <span>Ticker</span>
-        <span>Preco</span>
-        <span>Variacao</span>
+        <span>Preço</span>
+        <span>Variação</span>
         <span>Volume</span>
         <span />
       </div>

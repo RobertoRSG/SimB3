@@ -67,7 +67,7 @@ export function validateOperation({
   ];
 
   if (hasUnlimitedLossRisk) {
-    warnings.push("Venda de call descoberta detectada: a perda teorica pode ser ilimitada.");
+    warnings.push("Venda de call descoberta detectada: a perda teórica pode ser ilimitada.");
   }
 
   return {

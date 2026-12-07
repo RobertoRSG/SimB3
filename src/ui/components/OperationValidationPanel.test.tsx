@@ -7,7 +7,7 @@ const result: OperationValidationResult = {
   thesisFit: "good",
   riskFit: "good",
   capitalFit: "good",
-  summary: "A operacao parece coerente com a tese e os limites informados.",
+  summary: "A operação parece coerente com a tese e os limites informados.",
   metrics: [
     {
       label: "Resultado no alvo",
@@ -23,10 +23,10 @@ const result: OperationValidationResult = {
       underlyingPrice: 34,
       day: 30,
       payoff: 200,
-      interpretation: "Resultado positivo neste cenario.",
+      interpretation: "Resultado positivo neste cenário.",
     },
   ],
-  warnings: ["Validacao para estudo."],
+  warnings: ["Validação para estudo."],
   nextChecks: ["Compare contra compra simples do ativo."],
 };
 

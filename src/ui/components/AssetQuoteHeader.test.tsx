@@ -4,8 +4,8 @@ import { AssetQuoteHeader } from "./AssetQuoteHeader";
 
 const baseProps = {
   ticker: "PETR4",
-  name: "PETR4 sintetica",
-  exchange: "B3 sintetica",
+  name: "PETR4 sintética",
+  exchange: "B3 sintética",
   price: "R$ 32,10",
   changePercent: "+0,71%",
   positive: true,
@@ -28,8 +28,8 @@ describe("AssetQuoteHeader", () => {
     const markup = renderToStaticMarkup(<AssetQuoteHeader {...baseProps} />);
 
     expect(markup).toContain('class="asset-quote-header"');
-    expect(markup).toContain("PETR4 sintetica");
-    expect(markup).toContain("B3 sintetica");
+    expect(markup).toContain("PETR4 sintética");
+    expect(markup).toContain("B3 sintética");
     expect(markup).toContain("R$ 32,10");
     expect(markup).toContain("+0,71%");
   });
@@ -44,8 +44,8 @@ describe("AssetQuoteHeader", () => {
   it("renders the four day stats with labels", () => {
     const markup = renderToStaticMarkup(<AssetQuoteHeader {...baseProps} />);
 
-    expect(markup).toContain("Minimo");
-    expect(markup).toContain("Maximo");
+    expect(markup).toContain("Mínimo");
+    expect(markup).toContain("Máximo");
     expect(markup).toContain("Melhor compra");
     expect(markup).toContain("Melhor venda");
     expect(markup).toContain("31,40");

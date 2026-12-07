@@ -102,7 +102,7 @@ class TestScheduler {
 
 const PETR4: CatalogAsset = {
   ticker: "PETR4",
-  name: "PETR4 sintetica",
+  name: "PETR4 sintética",
   class: "stock",
   sector: "Energia",
   syntheticPrice: 32,
@@ -356,7 +356,7 @@ describe("operational Monte Carlo controller", () => {
       enabled: false,
       fingerprint: "fingerprint-1",
       input,
-      emptyMessage: "Sem posicoes.",
+      emptyMessage: "Sem posições.",
       preparationError: null,
     });
 
@@ -379,14 +379,14 @@ describe("operational Monte Carlo controller", () => {
       enabled: true,
       fingerprint: "operational-risk-invalid",
       input: null,
-      emptyMessage: "Sem posicoes.",
-      preparationError: "Nao foi possivel preparar a analise.",
+      emptyMessage: "Sem posições.",
+      preparationError: "Não foi possível preparar a analise.",
     });
 
     expect(worker.commands).toHaveLength(commandCount);
     expect(controller.getState()).toEqual({
       status: "error",
-      message: "Nao foi possivel preparar a analise.",
+      message: "Não foi possível preparar a analise.",
       previous,
     });
   });
@@ -404,9 +404,9 @@ describe("operational Monte Carlo controller", () => {
       enabled: true,
       fingerprint: "operational-risk-invalid",
       input: null,
-      emptyMessage: "Sem posicoes.",
+      emptyMessage: "Sem posições.",
       preparationError:
-        "Contrato contract-held nao foi encontrado. Revise ou remova a posicao de opcao e recalcule.",
+        "Contrato contract-held não foi encontrado. Revise ou remova a posição de opção e recalcule.",
     });
 
     expect(workerCreations).toBe(0);
@@ -535,7 +535,7 @@ describe("operational Monte Carlo controller", () => {
     controller.run({ fingerprint: "fingerprint-1", input: buildInput() });
     expect(controller.getState()).toEqual({
       status: "error",
-      message: "Nao foi possivel iniciar o worker da analise operacional.",
+      message: "Não foi possível iniciar o worker da análise operacional.",
       previous: null,
     });
 
@@ -561,7 +561,7 @@ describe("operational Monte Carlo controller", () => {
     controller.run({ fingerprint: "fingerprint-1", input: buildInput() });
     expect(controller.getState()).toEqual({
       status: "error",
-      message: "Nao foi possivel enviar a analise ao worker.",
+      message: "Não foi possível enviar a análise ao worker.",
       previous: null,
     });
     expect(brokenWorker.terminated).toBe(true);
@@ -585,15 +585,15 @@ describe("operational Monte Carlo controller", () => {
 
     expect(controller.getState()).toEqual({
       status: "error",
-      message: "Nao foi possivel enviar a analise ao worker.",
+      message: "Não foi possível enviar a análise ao worker.",
       previous,
     });
     expect(worker.terminated).toBe(true);
   });
 
   it.each([
-    ["error" as const, "Worker interrompido durante a analise operacional."],
-    ["messageerror" as const, "Worker retornou uma mensagem invalida."],
+    ["error" as const, "Worker interrompido durante a análise operacional."],
+    ["messageerror" as const, "Worker retornou uma mensagem inválida."],
   ])("recovers from worker %s by recreating the channel and preserving the last result", (type, message) => {
     const firstWorker = new FakeWorker();
     const replacementWorker = new FakeWorker();

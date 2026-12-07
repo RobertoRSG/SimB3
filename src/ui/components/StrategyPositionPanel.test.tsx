@@ -9,31 +9,31 @@ describe("StrategyPositionPanel", () => {
   it("frames the user-defined strategy as a simulated position with a visible operational editor", () => {
     const markup = renderStrategyPositionPanel();
 
-    expect(markup).toContain("Posicao simulada");
+    expect(markup).toContain("Posição simulada");
     expect(markup).toContain("Boleta-carteira simulada");
-    expect(markup).toContain("Nao envia ordens reais");
-    expect(markup).toContain("Acao + call vendida");
+    expect(markup).toContain("Não envia ordens reais");
+    expect(markup).toContain("Ação + call vendida");
     expect(markup).toContain('class="position-exposure-strip"');
-    expect(markup).toContain('aria-label="Resumo operacional da posicao"');
-    expect(markup).toContain("Exposicao em ativo");
+    expect(markup).toContain('aria-label="Resumo operacional da posição"');
+    expect(markup).toContain("Exposição em ativo");
     expect(markup).toContain("R$ 3.200,00");
-    expect(markup).toContain("Premios recebidos");
+    expect(markup).toContain("Prêmios recebidos");
     expect(markup).toContain("R$ 43,00");
     expect(markup).toContain("Impacto inicial");
     expect(markup).toContain("R$ 3.157,00");
-    expect(markup).toContain("Vencimento mais proximo");
-    expect(markup).toContain("Vencimento mais proximo</span><strong>30 dias");
+    expect(markup).toContain("Vencimento mais próximo");
+    expect(markup).toContain("Vencimento mais próximo</span><strong>30 dias");
     expect(markup).toContain("Ativo");
-    expect(markup).toContain("Operacao");
+    expect(markup).toContain("Operação");
     expect(markup).toContain("Quantidade");
-    expect(markup).toContain('<span role="columnheader">Preco usado</span>');
+    expect(markup).toContain('<span role="columnheader">Preço usado</span>');
     expect(markup).toContain("Strike");
     expect(markup).toContain("Vencimento");
     expect(markup).toContain("Vol.");
-    expect(markup).toContain('<span role="columnheader">Preco teorico</span>');
-    expect(markup).not.toContain("Preco/Premio");
-    expect(markup).not.toContain(">Teorico<");
-    expect(markup).toContain("Acao");
+    expect(markup).toContain('<span role="columnheader">Preço teórico</span>');
+    expect(markup).not.toContain("Preço/Prêmio");
+    expect(markup).not.toContain(">Teórico<");
+    expect(markup).toContain("Ação");
     expect(markup).toContain("Call");
     expect(markup).toContain("Compra");
     expect(markup).toContain("Venda");
@@ -44,10 +44,10 @@ describe("StrategyPositionPanel", () => {
     expect(markup).toContain("28,00%");
     expect(markup).toContain("R$ 0,41");
     expect(markup).toContain('class="position-editor-main"');
-    expect(markup).toContain('aria-label="Editor operacional da posicao"');
+    expect(markup).toContain('aria-label="Editor operacional da posição"');
     expect(markup).not.toContain("<details");
     expect(markup).not.toContain("position-editor-details");
-    expect(markup).not.toContain("Editar estrategia");
+    expect(markup).not.toContain("Editar estratégia");
     expect(markup).toMatch(/Adicionar a..o/);
     expect(markup).toContain("Adicionar call");
     expect(markup).toContain("Adicionar put");
@@ -56,9 +56,9 @@ describe("StrategyPositionPanel", () => {
     expect(markup).not.toContain("Comprar agora");
     expect(markup).not.toContain("Vender agora");
     expect(markup).toContain("Boleta-carteira simulada");
-    expect(markup).toContain("Nao envia ordens reais");
-    expect(markup).toContain("Preco usado");
-    expect(markup).toContain("Preco teorico");
+    expect(markup).toContain("Não envia ordens reais");
+    expect(markup).toContain("Preço usado");
+    expect(markup).toContain("Preço teórico");
     expectNoRecommendationLanguage(markup);
   });
 });
@@ -82,15 +82,15 @@ function renderStrategyPositionPanel() {
     expirationDays: 30,
     volatility: 0.28,
   };
-  const portfolio = createPortfolio("sim-1", "Acao + call vendida", [stock, call]);
+  const portfolio = createPortfolio("sim-1", "Ação + call vendida", [stock, call]);
   const positions: SimplifiedWorkspaceViewModel["positions"] = [
     {
       id: "leg-stock",
-      assetLabel: "Acao",
+      assetLabel: "Ação",
       operationLabel: "Compra",
       quantity: 100,
       usedPrice: 32,
-      usedPriceLabel: "Preco usado",
+      usedPriceLabel: "Preço usado",
       strike: null,
       expirationDays: null,
       volatility: null,
@@ -102,7 +102,7 @@ function renderStrategyPositionPanel() {
       operationLabel: "Venda",
       quantity: 100,
       usedPrice: 0.43,
-      usedPriceLabel: "Premio recebido",
+      usedPriceLabel: "Prêmio recebido",
       strike: 34,
       expirationDays: 30,
       volatility: 0.28,

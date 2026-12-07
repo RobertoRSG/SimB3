@@ -114,7 +114,7 @@ describe("buildSimulationHistoryViewModel", () => {
     expect(viewModel.days).toEqual([]);
   });
 
-  it("agrupa eventos por dia com patrimonio e variacao", () => {
+  it("agrupa eventos por dia com patrimônio e variação", () => {
     const first = tradeEvent({ day: 1, side: "buy", quantity: 100, price: 10 });
     first.portfolioValueAfter = 50_000;
     const second = tradeEvent({ day: 2, side: "sell", quantity: 50, price: 12 });
@@ -133,7 +133,7 @@ describe("buildSimulationHistoryViewModel", () => {
     expect(viewModel.dayRangeLabel).toBe("Dia 0 - Dia 30");
   });
 
-  it("classifica categorias: negocios, opcoes, ordens limitadas e processo", () => {
+  it("classifica categorias: negocios, opções, ordens limitadas e processo", () => {
     const viewModel = buildSimulationHistoryViewModel({
       account: makeAccount(),
       events: [
@@ -150,7 +150,7 @@ describe("buildSimulationHistoryViewModel", () => {
     expect(categories).toEqual(["trades", "options", "limitOrders", "process", "options"]);
   });
 
-  it("linha de negocio traz quantidade x preco, impacto e selo de limitada", () => {
+  it("linha de negocio traz quantidade x preço, impacto e selo de limitada", () => {
     const fill = tradeEvent({ day: 3, side: "buy", quantity: 100, price: 10, kind: "limit_order_filled" });
     fill.cashImpact = -1000;
     fill.portfolioValueAfter = 49_000;
@@ -167,10 +167,10 @@ describe("buildSimulationHistoryViewModel", () => {
     expect(row.cashImpact.tone).toBe("neg");
     expect(row.badge).toBe("limitada");
     expect(row.glyph.shape).toBe("triangle");
-    expect(row.details.some((item) => item.label === "Patrimonio apos")).toBe(true);
+    expect(row.details.some((item) => item.label === "Patrimônio após")).toBe(true);
   });
 
-  it("opcao sem contrato resolvido degrada para losango sem aro", () => {
+  it("opção sem contrato resolvido degrada para losango sem aro", () => {
     const viewModel = buildSimulationHistoryViewModel({
       account: makeAccount(),
       events: [tradeEvent({ day: 1, optionContractId: "ghost", side: "sell", quantity: 1, price: 2 })],
@@ -213,7 +213,7 @@ describe("buildSimulationHistoryViewModel", () => {
     expect(sellRow.realized?.tone).toBe("pos");
   });
 
-  it("carrega o patrimonio anterior atraves de dias sem valor e aplica tons de variacao", () => {
+  it("carrega o patrimônio anterior através de dias sem valor e aplica tons de variação", () => {
     const first = tradeEvent({ day: 1, side: "buy", quantity: 10, price: 10 });
     first.portfolioValueAfter = 50_000;
     const second = makeEvent({ day: 2, kind: "playback_started", metadata: {} });
@@ -264,10 +264,10 @@ describe("buildSimulationHistoryViewModel", () => {
     expect(byLabel.get("Strike")).toBe("R$ 28,00");
     expect(byLabel.get("Vencimento")).toBe("Dia 30");
     expect(byLabel.get("Exercida")).toBe("Sim");
-    expect(byLabel.get("Preco")).toBe("R$ 1,50");
+    expect(byLabel.get("Preço")).toBe("R$ 1,50");
   });
 
-  it("ordena tickerOptions alfabeticamente com acoes e codigos de opcao", () => {
+  it("ordena tickerOptions alfabeticamente com ações e codigos de opção", () => {
     const viewModel = buildSimulationHistoryViewModel({
       account: makeAccount(),
       events: [
@@ -280,7 +280,7 @@ describe("buildSimulationHistoryViewModel", () => {
     expect(viewModel.tickerOptions).toEqual(["PETR4", "VALEC60"]);
   });
 
-  it("preenche destaques de maior ganho, maior perda e opcoes no vencimento", () => {
+  it("preenche destaques de maior ganho, maior perda e opções no vencimento", () => {
     const viewModel = buildSimulationHistoryViewModel({
       account: makeAccount(),
       events: [
@@ -308,7 +308,7 @@ describe("buildSimulationHistoryViewModel", () => {
     const loss = viewModel.highlights.find((card) => card.label === "Maior perda realizada");
     expect(loss?.value).toBe("-R$ 6,00");
     expect(loss?.detail).toBe("VALEC60 · Dia 30");
-    const expirations = viewModel.highlights.find((card) => card.label === "Opcoes no vencimento");
+    const expirations = viewModel.highlights.find((card) => card.label === "Opções no vencimento");
     expect(expirations?.value).toBe("0 x 2");
     expect(expirations?.detail).toBe("0 exercidas · 2 expiradas");
   });

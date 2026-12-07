@@ -7,7 +7,7 @@ import type { CatalogAsset } from "../catalog/assetCatalog";
 
 const PETR4: CatalogAsset = {
   ticker: "PETR4",
-  name: "PETR4 sintetica",
+  name: "PETR4 sintética",
   class: "stock",
   sector: "Energia",
   syntheticPrice: 32,

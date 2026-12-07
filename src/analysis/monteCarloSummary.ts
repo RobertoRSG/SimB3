@@ -57,7 +57,7 @@ export function buildMonteCarloSummary(input: MonteCarloSummaryInput): MonteCarl
       averageFinalUnderlyingPrice: 0,
       histogramBins: [],
       status: "empty",
-      reading: "Monte a estrategia para estimar a distribuicao de resultados.",
+      reading: "Monte a estratégia para estimar a distribuição de resultados.",
     };
   }
 
@@ -190,17 +190,17 @@ function buildReading({
   percentile95: number;
   status: MonteCarloStatus;
 }): string {
-  const base = `Em ${simulationCount.toLocaleString("pt-BR")} simulacoes sinteticas, a estrategia terminou positiva em ${formatPercent(profitProbability)} dos caminhos. A faixa ruim ficou perto de ${formatCurrency(percentile5)} e a faixa boa perto de ${formatCurrency(percentile95)}.`;
+  const base = `Em ${simulationCount.toLocaleString("pt-BR")} simulações sintéticas, a estratégia terminou positiva em ${formatPercent(profitProbability)} dos caminhos. A faixa ruim ficou perto de ${formatCurrency(percentile5)} e a faixa boa perto de ${formatCurrency(percentile95)}.`;
 
   if (status === "risk_elevated") {
-    return `${base} Use esta leitura para revisar risco e premissas, nao como recomendacao.`;
+    return `${base} Use esta leitura para revisar risco e premissas, não como recomendação.`;
   }
 
   if (status === "favorable") {
-    return `${base} Use esta leitura como estudo de probabilidade, nao como recomendacao.`;
+    return `${base} Use esta leitura como estudo de probabilidade, não como recomendação.`;
   }
 
-  return `${base} Compare com outros cenarios antes de concluir o estudo.`;
+  return `${base} Compare com outros cenários antes de concluir o estudo.`;
 }
 
 function mean(values: number[]): number {

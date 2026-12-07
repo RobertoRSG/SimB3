@@ -68,8 +68,8 @@ export function PortfolioComparison({
   return (
     <section className="panel comparison-panel" aria-labelledby="portfolio-comparison-title">
       <div>
-        <p className="eyebrow">Comparacao</p>
-        <h2 id="portfolio-comparison-title">Carteiras da simulacao</h2>
+        <p className="eyebrow">Comparação</p>
+        <h2 id="portfolio-comparison-title">Carteiras da simulação</h2>
         <p className="muted">
           Compara as carteiras sob as mesmas premissas de preço, cenário e volatilidade.
         </p>
@@ -90,7 +90,7 @@ export function PortfolioComparison({
                 <tr>
                   <th scope="col">Carteira</th>
                   <th scope="col">Custo inicial</th>
-                  <th scope="col">Payoff no preco atual</th>
+                  <th scope="col">Payoff no preço atual</th>
                   <th scope="col">Min. no intervalo</th>
                   <th scope="col">Max. no intervalo</th>
                 </tr>
@@ -148,7 +148,7 @@ function PortfolioComparisonChart({ priceRange, series }: PortfolioComparisonCha
       xAxis: {
         type: "category",
         data: priceRange.map((price) => price.toFixed(2)),
-        name: "Preco no vencimento",
+        name: "Preço no vencimento",
         ...CHART_AXIS_DEFAULTS,
       },
       yAxis: {

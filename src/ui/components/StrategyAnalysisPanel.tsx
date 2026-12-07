@@ -18,12 +18,12 @@ export function StrategyAnalysisPanel({
       aria-labelledby="strategy-analysis-title"
     >
       <div>
-        <p className="eyebrow">Analise</p>
-        <h2 id="strategy-analysis-title">Leitura da estrategia</h2>
+        <p className="eyebrow">Análise</p>
+        <h2 id="strategy-analysis-title">Leitura da estratégia</h2>
         <p className="analysis-summary">{analysis.summary}</p>
         {onOpenGuideTopic ? (
           <GuideTopicLink topicId="breakeven-max-gain-loss" onOpen={onOpenGuideTopic}>
-            Entenda equilibrio e limites
+            Entenda equilíbrio e limites
           </GuideTopicLink>
         ) : null}
       </div>
@@ -31,17 +31,17 @@ export function StrategyAnalysisPanel({
       <div className="metric-grid">
         <Metric label="Custo inicial" value={formatCurrency(analysis.metrics.initialCost)} />
         <Metric
-          label="Resultado no preco atual"
+          label="Resultado no preço atual"
           value={formatCurrency(analysis.metrics.payoffAtCurrentPrice)}
         />
-        <Metric label="Ganho maximo" value={formatBound(analysis.metrics.maxGain)} />
-        <Metric label="Perda maxima" value={formatBound(analysis.metrics.maxLoss)} />
+        <Metric label="Ganho máximo" value={formatBound(analysis.metrics.maxGain)} />
+        <Metric label="Perda máxima" value={formatBound(analysis.metrics.maxLoss)} />
         <Metric
-          label="Ponto de equilibrio"
+          label="Ponto de equilíbrio"
           value={
             analysis.metrics.breakevens.length > 0
               ? analysis.metrics.breakevens.map(formatCurrency).join(", ")
-              : "Nao identificado"
+              : "Não identificado"
           }
         />
         <Metric label="Perfil de risco" value={formatRiskProfile(analysis.metrics.riskProfile)} />
@@ -49,11 +49,11 @@ export function StrategyAnalysisPanel({
 
       <div className="analysis-grid">
         <AnalysisSection
-          title="Zonas de preco"
+          title="Zonas de preço"
           items={[...analysis.zones.profit, ...analysis.zones.loss, ...analysis.zones.neutral]}
         />
         <AnalysisSection
-          title="Vencimento e exercicio"
+          title="Vencimento e exercício"
           items={[
             analysis.expirationSummary.summaryText,
             ...(analysis.expirationSummary.exerciseVsCloseText
@@ -63,7 +63,7 @@ export function StrategyAnalysisPanel({
         />
         <AnalysisSection title="Alertas" items={analysis.warnings} />
         <AnalysisSection
-          title="Proximas acoes no app"
+          title="Próximas ações no app"
           items={analysis.suggestedAppActions}
         />
       </div>

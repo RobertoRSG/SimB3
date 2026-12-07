@@ -64,7 +64,7 @@ describe("buildStrategyAnalysis", () => {
     expect(analysis.metrics.payoffAtCurrentPrice).toBe(0);
     expect(analysis.expirationSummary.hasOptions).toBe(false);
     expect(analysis.warnings).toContain(
-      "Analise sintetica: nao considera custos, impostos, liquidez, dividendos ou dados reais de mercado.",
+      "Análise sintética: não considera custos, impostos, liquidez, dividendos ou dados reais de mercado.",
     );
   });
 
@@ -82,12 +82,12 @@ describe("buildStrategyAnalysis", () => {
     });
 
     expect(analysis.summary).toBe(
-      "Esta estrategia combina ativo comprado com opcao vendida: pode reduzir parte da perda pelo premio, mas limita ganhos acima do strike.",
+      "Esta estratégia combina ativo comprado com opção vendida: pode reduzir parte da perda pelo prêmio, mas limita ganhos acima do strike.",
     );
     expect(analysis.expirationSummary.hasOptions).toBe(true);
     expect(analysis.expirationSummary.soldOptionCount).toBe(1);
     expect(analysis.warnings).toContain(
-      "Venda de opcao detectada: pode haver obrigacao teorica no vencimento.",
+      "Venda de opção detectada: pode haver obrigação teórica no vencimento.",
     );
   });
 });

@@ -48,11 +48,11 @@ describe("MarketPlaybackControls", () => {
     expect(markup).toContain("market-playback-status");
     expect(markup).toContain("market-playback-primary-action");
     expect(markup).toContain("Configurar segmento");
-    expect(markup).toContain("Avancar dia");
+    expect(markup).toContain("Avançar dia");
     expect(markup).toContain("Final");
     expect(markup).toContain("Seed");
-    expect(markup).toContain("Cenario");
-    expect(markup).toContain("Duracao");
+    expect(markup).toContain("Cenário");
+    expect(markup).toContain("Duração");
     expect(markup).toContain("1x");
     expect(markup).toContain("2x");
     expect(markup).toContain("5x");
@@ -94,7 +94,7 @@ describe("MarketPlaybackControls", () => {
     const buttons = findAllByType(tree, "button");
 
     expect(findByText(buttons, "Pausar").props.disabled).toBe(false);
-    expect(findByText(buttons, "Avancar dia").props.disabled).toBe(false);
+    expect(findByText(buttons, "Avançar dia").props.disabled).toBe(false);
     expect(findByText(buttons, "Final").props.disabled).toBe(false);
   });
 
@@ -107,7 +107,7 @@ describe("MarketPlaybackControls", () => {
     const buttons = findAllByType(tree, "button");
 
     expect(findByText(buttons, "Pausar").props.disabled).toBe(false);
-    expect(findByText(buttons, "Avancar dia").props.disabled).toBe(false);
+    expect(findByText(buttons, "Avançar dia").props.disabled).toBe(false);
     expect(findByText(buttons, "Final").props.disabled).toBe(false);
   });
 
@@ -153,10 +153,10 @@ describe("MarketPlaybackControls", () => {
 
     expect(findByText(completedButtons, "Gerar segmento").props.disabled).toBe(true);
     expect(findByText(pausedButtons, "Reproduzir").props.disabled).toBe(true);
-    expect(findByText(pausedButtons, "Avancar dia").props.disabled).toBe(true);
+    expect(findByText(pausedButtons, "Avançar dia").props.disabled).toBe(true);
     expect(findByText(pausedButtons, "Final").props.disabled).toBe(true);
     expect(findByText(reservedButtons, "Reproduzir").props.disabled).toBe(true);
-    expect(findByText(reservedButtons, "Avancar dia").props.disabled).toBe(true);
+    expect(findByText(reservedButtons, "Avançar dia").props.disabled).toBe(true);
     expect(findByText(reservedButtons, "Final").props.disabled).toBe(true);
   });
 
@@ -172,7 +172,7 @@ describe("MarketPlaybackControls", () => {
 
     expect(controls.every((control) => control.props.disabled === true)).toBe(true);
     expect(findByText(buttons, "Final").props.disabled).toBe(true);
-    expect(findByText(buttons, "Avancar dia").props.disabled).toBe(false);
+    expect(findByText(buttons, "Avançar dia").props.disabled).toBe(false);
   });
 
   it("supports a granular tutorial policy without changing the default availability", () => {
@@ -188,13 +188,13 @@ describe("MarketPlaybackControls", () => {
     const normalButtons = findAllByType(normalTree, "button");
 
     expect(findByText(restrictedButtons, "Reproduzir").props.disabled).toBe(true);
-    expect(findByText(restrictedButtons, "Avancar dia").props.disabled).toBe(true);
+    expect(findByText(restrictedButtons, "Avançar dia").props.disabled).toBe(true);
     for (const speed of ["1x", "2x", "5x", "10x"]) {
       expect(findByText(restrictedButtons, speed).props.disabled).toBe(true);
       expect(findByText(normalButtons, speed).props.disabled).toBeUndefined();
     }
     expect(findByText(normalButtons, "Reproduzir").props.disabled).toBe(false);
-    expect(findByText(normalButtons, "Avancar dia").props.disabled).toBe(false);
+    expect(findByText(normalButtons, "Avançar dia").props.disabled).toBe(false);
   });
 
   it.each(["completed", "none"] as const)("disables navigation commands when the segment is %s", (segmentStatus) => {
@@ -205,7 +205,7 @@ describe("MarketPlaybackControls", () => {
     });
     const buttons = findAllByType(tree, "button");
 
-    expect(findByText(buttons, "Avancar dia").props.disabled).toBe(true);
+    expect(findByText(buttons, "Avançar dia").props.disabled).toBe(true);
     expect(findByText(buttons, "Final").props.disabled).toBe(true);
   });
 
@@ -235,7 +235,7 @@ describe("MarketPlaybackControls", () => {
     inputs[1].props.onChange({ target: { value: "123" } });
     findByText(buttons, "10x").props.onClick();
     findByText(buttons, "Reproduzir").props.onClick();
-    findByText(buttons, "Avancar dia").props.onClick();
+    findByText(buttons, "Avançar dia").props.onClick();
     findByText(buttons, "Final").props.onClick();
     findByText(completedButtons, "Gerar segmento").props.onClick();
     findByText(playingButtons, "Pausar").props.onClick();

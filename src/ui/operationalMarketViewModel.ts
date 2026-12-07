@@ -182,8 +182,8 @@ function resolveOptionType(
 
 function optionCode(event: TimelineEvent, contractsById: Map<string, OptionContract>): string {
   const contractId = readString(event.metadata, "optionContractId");
-  if (!contractId) return "opcao";
-  return contractsById.get(contractId)?.code ?? "opcao";
+  if (!contractId) return "opção";
+  return contractsById.get(contractId)?.code ?? "opção";
 }
 
 export function buildTimelineEventMarker(
@@ -199,8 +199,8 @@ export function buildTimelineEventMarker(
       fill: CHART_MARKER_EXERCISE_FILL,
       ring: CHART_MARKER_EXERCISE_RING,
       anchor: "high",
-      label: "Exercicio",
-      tooltip: `Dia ${event.day} — Exercicio de ${code} com entrega do ativo.`,
+      label: "Exercício",
+      tooltip: `Dia ${event.day} — Exercício de ${code} com entrega do ativo.`,
       kind: event.kind,
     };
   }
@@ -232,7 +232,7 @@ export function buildTimelineEventMarker(
       const quantity = readNumber(event.metadata, "quantity") ?? 0;
       const price = readNumber(event.metadata, "price") ?? 0;
       const sideLabel = isBuy ? "Compra" : "Venda";
-      const typeLabel = optionType === "put" ? "put" : optionType === "call" ? "call" : "opcao";
+      const typeLabel = optionType === "put" ? "put" : optionType === "call" ? "call" : "opção";
       const ring =
         optionType === "put" ? CHART_PUT_ORANGE : optionType === "call" ? CHART_CALL_BLUE : null;
       return {
@@ -260,7 +260,7 @@ export function buildTimelineEventMarker(
         fill: isBuy ? CHART_MARKER_BUY : CHART_MARKER_SELL,
         ring: null,
         anchor: isBuy ? "low" : "high",
-        label: isBuy ? "Compra de acao" : "Venda de acao",
+        label: isBuy ? "Compra de ação" : "Venda de ação",
         tooltip: `Dia ${event.day} — ${sideLabel} de ${quantity} ${ticker} a ${formatCurrency(price)}.`,
         kind: event.kind,
       };

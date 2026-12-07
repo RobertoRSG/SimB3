@@ -49,14 +49,14 @@ export function OperationalRiskPanel({
     <section className="operational-risk-panel" aria-labelledby="operational-risk-title">
       <header className="operational-risk-header">
         <div>
-          <p className="v2-section-kicker">Analise probabilistica da carteira</p>
-          <h2 id="operational-risk-title">Risco e sobrevivencia</h2>
+          <p className="v2-section-kicker">Análise probabilística da carteira</p>
+          <h2 id="operational-risk-title">Risco e sobrevivência</h2>
         </div>
         <div className="operational-risk-status" aria-live="polite">
           <span>{viewModel.baseDayLabel}</span>
           <strong>{viewModel.statusLabel}</strong>
         </div>
-        <div className="operational-risk-horizons" aria-label="Horizonte da projecao">
+        <div className="operational-risk-horizons" aria-label="Horizonte da projeção">
           {OPERATIONAL_MONTE_CARLO_HORIZONS.map((durationDays) => (
             <button
               type="button"
@@ -81,19 +81,19 @@ export function OperationalRiskPanel({
       {onOpenGuideTopic ? (
         <div>
           <GuideTopicLink topicId="operational-risk-paths" onOpen={onOpenGuideTopic}>
-            Entenda os caminhos possiveis da carteira
+            Entenda os caminhos possíveis da carteira
           </GuideTopicLink>
           <GuideTopicLink topicId="risk-loss-bands" onOpen={onOpenGuideTopic}>
             Entenda as faixas de perda
           </GuideTopicLink>
           <GuideTopicLink topicId="risk-percentiles-p5" onOpen={onOpenGuideTopic}>
-            Entenda P5, mediana e distribuicao terminal
+            Entenda P5, mediana e distribuição terminal
           </GuideTopicLink>
           <GuideTopicLink topicId="expected-shortfall" onOpen={onOpenGuideTopic}>
             Entenda o expected shortfall
           </GuideTopicLink>
           <GuideTopicLink topicId="survival-corridor" onOpen={onOpenGuideTopic}>
-            Entenda o corredor de sobrevivencia
+            Entenda o corredor de sobrevivência
           </GuideTopicLink>
           {hasPendingOrders ? (
             <GuideTopicLink topicId="pending-orders-risk-exclusion" onOpen={onOpenGuideTopic}>
@@ -107,7 +107,7 @@ export function OperationalRiskPanel({
         <div
           className="operational-risk-progress"
           role="progressbar"
-          aria-label="Progresso da analise"
+          aria-label="Progresso da análise"
           aria-valuemin={0}
           aria-valuemax={100}
           aria-valuenow={viewModel.progress.value * 100}
@@ -142,7 +142,7 @@ export function OperationalRiskPanel({
                 </header>
                 <strong className="operational-risk-band-touch">{band.touch}</strong>
                 <p>
-                  {band.touch} das trajetorias tocaram {band.label.toLocaleLowerCase("pt-BR")}
+                  {band.touch} das trajetórias tocaram {band.label.toLocaleLowerCase("pt-BR")}
                 </p>
                 <dl>
                   <div>
@@ -150,7 +150,7 @@ export function OperationalRiskPanel({
                     <dd>{band.endBelow}</dd>
                   </div>
                   <div>
-                    <dt>Recuperacao entre trajetorias que tocaram a faixa</dt>
+                    <dt>Recuperação entre trajetórias que tocaram a faixa</dt>
                     <dd>{band.recovery}</dd>
                   </div>
                   <div>
@@ -175,7 +175,7 @@ export function OperationalRiskPanel({
           </div>
 
           <div className="operational-risk-secondary-tabs">
-            <div role="tablist" aria-label="Leituras secundarias de risco">
+            <div role="tablist" aria-label="Leituras secundárias de risco">
               <button
                 type="button"
                 role="tab"
@@ -193,7 +193,7 @@ export function OperationalRiskPanel({
                   })
                 }
               >
-                Distribuicao final
+                Distribuição final
               </button>
               <button
                 type="button"
@@ -245,10 +245,10 @@ export function OperationalRiskPanel({
       ) : null}
 
       <details className="operational-risk-advanced">
-        <summary>Configuracoes avancadas</summary>
+        <summary>Configurações avançadas</summary>
         <div>
           <label>
-            Simulacoes
+            Simulações
             <select
               value={parameters.simulationCount}
               onChange={(event) =>
@@ -280,13 +280,13 @@ export function OperationalRiskPanel({
             />
           </label>
           <p>
-            A projecao usa a carteira confirmada, correlacao sintetica e precificacao teorica das opcoes.
+            A projeção usa a carteira confirmada, correlação sintética e precificação teórica das opções.
           </p>
         </div>
       </details>
 
       <p className="operational-risk-disclaimer">
-        Dados e trajetorias sinteticos para estudo. Esta leitura nao recomenda operacoes ou investimentos.
+        Dados e trajetórias sintéticos para estudo. Esta leitura não recomenda operações ou investimentos.
       </p>
     </section>
   );
@@ -300,7 +300,7 @@ function RiskBandsTable({ bands }: { bands: OperationalRiskViewModel["bands"] })
           <th>Faixa</th>
           <th>Toque</th>
           <th>Terminou abaixo</th>
-          <th>Recuperacao entre trajetorias que tocaram a faixa</th>
+          <th>Recuperação entre trajetórias que tocaram a faixa</th>
           <th>Primeiro toque</th>
         </tr>
       </thead>

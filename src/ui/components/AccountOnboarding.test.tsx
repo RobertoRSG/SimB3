@@ -26,7 +26,7 @@ describe("AccountOnboarding", () => {
       />,
     );
 
-    expect(markup).toContain("Quanto voce quer simular?");
+    expect(markup).toContain("Quanto você quer simular?");
     expect(markup).toContain("Capital inicial");
     expect(markup).toContain("Preço inicial de cada ativo");
     expect(markup).toContain('aria-label="Ativo para configurar"');
@@ -38,7 +38,7 @@ describe("AccountOnboarding", () => {
     expect(markup).toContain("VALE3");
     expect(markup).toContain("R$ 79,11");
     expect(markup).toContain("Iniciar carteira simulada");
-    expect(markup).toContain(">Guia e configuracoes<");
+    expect(markup).toContain(">Guia e configurações<");
     expect(markup).toContain("synthetic-market");
   });
 });

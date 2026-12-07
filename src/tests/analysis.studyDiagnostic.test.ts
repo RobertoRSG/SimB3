@@ -132,7 +132,7 @@ describe("buildStudyDiagnostic", () => {
     expect(diagnostic.worstPoint?.day).toBe(0);
     expect(diagnostic.worstPoint?.pnl).toBe(0);
     expect(diagnostic.conclusion.status).toBe("rejected");
-    expect(diagnostic.conclusion.title).toBe("Resultado neutro neste cenario");
+    expect(diagnostic.conclusion.title).toBe("Resultado neutro neste cenário");
   });
 
   it("normalizes invalid reinvestment display values", () => {
@@ -181,7 +181,7 @@ describe("buildStudyDiagnostic", () => {
     expect(diagnostic.reinvestment.additionalQuantity).toBe(0);
     expect(diagnostic.reinvestment.finalQuantity).toBe(100);
     expect(diagnostic.conclusion.status).toBe("rejected");
-    expect(diagnostic.conclusion.title).toBe("Resultado negativo neste cenario");
+    expect(diagnostic.conclusion.title).toBe("Resultado negativo neste cenário");
   });
 
   it("uses neutral analytical language when the result is exactly zero", () => {
@@ -199,7 +199,7 @@ describe("buildStudyDiagnostic", () => {
 
     expect(diagnostic.totalResult).toBe(0);
     expect(diagnostic.conclusion.status).toBe("rejected");
-    expect(diagnostic.conclusion.title).toBe("Resultado neutro neste cenario");
+    expect(diagnostic.conclusion.title).toBe("Resultado neutro neste cenário");
     expect(diagnostic.conclusion.recommendedStudyAction).toBe("reject_in_scenario");
   });
 

@@ -42,10 +42,10 @@ export function DecisionRecorder({ onSave }: DecisionRecorderProps) {
     <section className="panel decision-recorder">
       <div className="panel-header">
         <div>
-          <p className="eyebrow">Diario</p>
+          <p className="eyebrow">Diário</p>
           <h2>Registrar decisão de estudo</h2>
         </div>
-        <p className="muted">Salve a leitura da validacao como registro de estudo.</p>
+        <p className="muted">Salve a leitura da validação como registro de estudo.</p>
       </div>
 
       <form className="journal-form" onSubmit={submitDecision}>
@@ -62,13 +62,13 @@ export function DecisionRecorder({ onSave }: DecisionRecorderProps) {
         <textarea
           id="decision-reason"
           name="decisionReason"
-          placeholder="Registre o motivo da decisao de estudo."
+          placeholder="Registre o motivo da decisão de estudo."
           rows={3}
           required
         />
 
         <div className="button-row">
-          <button type="submit">Salvar decisao</button>
+          <button type="submit">Salvar decisão</button>
         </div>
       </form>
     </section>

@@ -28,10 +28,10 @@ export function OptionsChainGrid({
       {onOpenGuideTopic ? (
         <div>
           <GuideTopicLink topicId="option-chain" onOpen={onOpenGuideTopic}>
-            Entenda a cadeia de opcoes
+            Entenda a cadeia de opções
           </GuideTopicLink>
           <GuideTopicLink topicId="option-theoretical-market-price" onOpen={onOpenGuideTopic}>
-            Entenda mercado, teorico e diferenca
+            Entenda mercado, teórico e diferença
           </GuideTopicLink>
         </div>
       ) : null}

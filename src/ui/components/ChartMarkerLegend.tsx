@@ -18,7 +18,7 @@ export function ChartMarkerLegend({ markers }: ChartMarkerLegendProps) {
   }
 
   return (
-    <ul className="chart-marker-legend" aria-label="Legenda dos marcadores do grafico">
+    <ul className="chart-marker-legend" aria-label="Legenda dos marcadores do gráfico">
       {entries.map((entry) => {
         const isTriangle = entry.shape === "triangle" || entry.shape === "triangle-down";
         return (

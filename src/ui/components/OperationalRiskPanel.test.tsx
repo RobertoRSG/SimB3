@@ -104,7 +104,7 @@ describe("OperationalRiskPanel", () => {
       />,
     );
 
-    expect(markup).toContain("Risco e sobrevivencia");
+    expect(markup).toContain("Risco e sobrevivência");
     expect(markup).toContain('class="operational-risk-bands"');
     expect(markup).toContain('class="operational-risk-band is-attention"');
     expect(markup).toContain('class="operational-risk-tail"');
@@ -118,19 +118,19 @@ describe("OperationalRiskPanel", () => {
     expect(markup).toContain("Perda de 5%");
     expect(markup).toContain("Perda de 10%");
     expect(markup).toContain("Perda de 20%");
-    expect(markup).toContain("28,00% das trajetorias tocaram perda de 10%");
-    expect(markup).toContain("Recuperacao entre trajetorias que tocaram a faixa");
-    expect(markup).toContain("Distribuicao final");
+    expect(markup).toContain("28,00% das trajetórias tocaram perda de 10%");
+    expect(markup).toContain("Recuperação entre trajetórias que tocaram a faixa");
+    expect(markup).toContain("Distribuição final");
     expect(markup).toContain("Detalhes das faixas");
     expect(markup).toContain("<table");
     expect(markup).toContain("<details");
-    expect(markup).toContain("Configuracoes avancadas");
+    expect(markup).toContain("Configurações avançadas");
     expect(markup).toContain("operational-risk-paths");
     expect(markup).toContain("risk-loss-bands");
     expect(markup).toContain("expected-shortfall");
     expect(markup).toContain("risk-percentiles-p5");
     expect(markup).toContain("pending-orders-risk-exclusion");
-    expect(markup).toContain("Dados e trajetorias sinteticos");
+    expect(markup).toContain("Dados e trajetórias sintéticos");
     expect(markup).toContain("ordens pendentes");
     expect(markup).toContain('data-testid="operational-risk-histogram"');
   });
@@ -203,7 +203,7 @@ describe("OperationalRiskPanel", () => {
   it("renders a directed empty state without charts or histogram", () => {
     const markup = renderToStaticMarkup(
       <OperationalRiskPanel
-        state={{ status: "empty", message: "Monte uma posicao para analisar a carteira." }}
+        state={{ status: "empty", message: "Monte uma posição para analisar a carteira." }}
         input={input}
         hasPendingOrders={false}
         parameters={input.parameters}
@@ -213,7 +213,7 @@ describe("OperationalRiskPanel", () => {
       />,
     );
 
-    expect(markup).toContain("Monte uma posicao para analisar a carteira.");
+    expect(markup).toContain("Monte uma posição para analisar a carteira.");
     expect(markup).not.toContain('data-testid="operational-risk-chart"');
     expect(markup).not.toContain('data-testid="operational-risk-histogram"');
   });
@@ -222,7 +222,7 @@ describe("OperationalRiskPanel", () => {
     const markup = renderRiskPanel({ status: "idle" });
 
     expect(markup).toContain("Aguardando");
-    expect(markup).toContain("Inicie a analise para projetar o risco da carteira.");
+    expect(markup).toContain("Inicie a análise para projetar o risco da carteira.");
     expect(markup).not.toContain('role="progressbar"');
     expect(markup).not.toContain('data-testid="operational-risk-chart"');
     expect(markup).not.toContain('data-testid="operational-risk-histogram"');
@@ -265,13 +265,13 @@ describe("OperationalRiskPanel", () => {
   ])("announces a detailed error $label", ({ previous, showsResult }) => {
     const markup = renderRiskPanel({
       status: "error",
-      message: "Worker interrompido durante a analise operacional.",
+      message: "Worker interrompido durante a análise operacional.",
       previous,
     });
 
     expect(markup).toContain('role="alert"');
     expect(markup).toContain('aria-live="assertive"');
-    expect(markup).toContain("Worker interrompido durante a analise operacional.");
+    expect(markup).toContain("Worker interrompido durante a análise operacional.");
     expect(markup.includes('data-testid="operational-risk-chart"')).toBe(showsResult);
     expect(markup.includes('data-testid="operational-risk-histogram"')).toBe(showsResult);
   });

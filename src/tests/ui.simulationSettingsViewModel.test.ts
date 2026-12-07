@@ -31,7 +31,7 @@ describe("simulation settings view model", () => {
       ),
     };
     const viewModel = buildSimulationSettingsViewModel({
-      simulation: { ...createDefaultSimulation(), id: "simulation-a", name: "Simulacao A" },
+      simulation: { ...createDefaultSimulation(), id: "simulation-a", name: "Simulação A" },
       account: null,
       initialRevision: initial,
       currentRevision: current,
@@ -45,7 +45,7 @@ describe("simulation settings view model", () => {
 
     expect(viewModel).toMatchObject({
       simulationId: "simulation-a",
-      simulationName: "Simulacao A",
+      simulationName: "Simulação A",
       currentDay: 0,
       hasReservedFuture: false,
       canEdit: true,
@@ -60,7 +60,7 @@ describe("simulation settings view model", () => {
   it("formats catalog decimal ratios as clean percentage display values", () => {
     const revision = createRevision("revision-current");
     const viewModel = buildSimulationSettingsViewModel({
-      simulation: { ...createDefaultSimulation(), id: "simulation-a", name: "Simulacao A" },
+      simulation: { ...createDefaultSimulation(), id: "simulation-a", name: "Simulação A" },
       account: null,
       initialRevision: revision,
       currentRevision: revision,
@@ -83,7 +83,7 @@ describe("simulation settings view model", () => {
   it("keeps pre-account settings editable even when an orphan segment is playing", () => {
     const revision = createRevision("revision-current");
     const viewModel = buildSimulationSettingsViewModel({
-      simulation: { ...createDefaultSimulation(), id: "simulation-a", name: "Simulacao A" },
+      simulation: { ...createDefaultSimulation(), id: "simulation-a", name: "Simulação A" },
       account: null,
       initialRevision: revision,
       currentRevision: revision,
@@ -101,7 +101,7 @@ describe("simulation settings view model", () => {
   it("collects every used ticker, deduplicates it, and catalog-sorts used and other cards", () => {
     const revision = createRevision("revision-current");
     const viewModel = buildSimulationSettingsViewModel({
-      simulation: { ...createDefaultSimulation(), id: "simulation-a", name: "Simulacao A" },
+      simulation: { ...createDefaultSimulation(), id: "simulation-a", name: "Simulação A" },
       account: {
         id: "account-a", simulationId: "simulation-a", name: "Conta", initialCapital: 50_000,
         cashBalance: 40_000, currentDay: 12, positions: [

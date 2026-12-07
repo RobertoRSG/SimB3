@@ -13,7 +13,7 @@ describe("AssetCatalogPanel", () => {
       />,
     );
 
-    expect(markup).toContain("Ativos sinteticos");
+    expect(markup).toContain("Ativos sintéticos");
     expect(markup).toContain("PETR4");
     expect(markup).toContain("BOVA11");
   });

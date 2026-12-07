@@ -122,11 +122,11 @@ function calculateInitialAssetQuantity(portfolio: Portfolio): number {
 function describeScenarioBehavior(kind: ScenarioKind): string {
   switch (kind) {
     case "gradual_up":
-      return "Alta gradual do ativo sintetico";
+      return "Alta gradual do ativo sintético";
     case "explosive_up":
-      return "Alta rapida com choque positivo";
+      return "Alta rápida com choque positivo";
     case "gradual_down":
-      return "Queda gradual do ativo sintetico";
+      return "Queda gradual do ativo sintético";
     case "sharp_drop":
       return "Queda brusca com choque negativo";
     case "calm_sideways":
@@ -134,9 +134,9 @@ function describeScenarioBehavior(kind: ScenarioKind): string {
     case "volatile_sideways":
       return "Lateralidade com volatilidade elevada";
     case "crisis_recovery":
-      return "Estresse inicial seguido de recuperacao";
+      return "Estresse inicial seguido de recuperação";
     case "vol_crush":
-      return "Reducao de volatilidade implicita";
+      return "Redução de volatilidade implícita";
   }
 }
 
@@ -155,22 +155,22 @@ function buildAnalyticalCopy({
     return {
       statusLabel:
         maxDrawdownAmount > 0
-          ? "Resultado positivo com oscilacao"
-          : "Resultado positivo no cenario",
-      interpretation: `O cenario encerrou com resultado positivo de ${formatCurrency(finalResult)}, com melhor ponto em ${formatCurrency(bestPnl)} e pior ponto em ${formatCurrency(worstPnl)}.`,
+          ? "Resultado positivo com oscilação"
+          : "Resultado positivo no cenário",
+      interpretation: `O cenário encerrou com resultado positivo de ${formatCurrency(finalResult)}, com melhor ponto em ${formatCurrency(bestPnl)} e pior ponto em ${formatCurrency(worstPnl)}.`,
     };
   }
 
   if (finalResult < 0) {
     return {
-      statusLabel: "Resultado negativo no cenario",
-      interpretation: `O cenario encerrou com resultado negativo de ${formatCurrency(finalResult)}, com recuo maximo observado de ${formatCurrency(maxDrawdownAmount)}.`,
+      statusLabel: "Resultado negativo no cenário",
+      interpretation: `O cenário encerrou com resultado negativo de ${formatCurrency(finalResult)}, com recuo máximo observado de ${formatCurrency(maxDrawdownAmount)}.`,
     };
   }
 
   return {
-    statusLabel: "Resultado neutro no cenario",
-    interpretation: "O cenario encerrou proximo de zero, sem resultado direcional relevante.",
+    statusLabel: "Resultado neutro no cenário",
+    interpretation: "O cenário encerrou próximo de zero, sem resultado direcional relevante.",
   };
 }
 
@@ -239,18 +239,18 @@ function describeDominantPattern({
   neutralScenarios: number;
 }): string {
   if (positiveScenarios > negativeScenarios && positiveScenarios > neutralScenarios) {
-    return "Predominio de resultados positivos nos cenarios sinteticos.";
+    return "Predomínio de resultados positivos nos cenários sintéticos.";
   }
 
   if (negativeScenarios > positiveScenarios && negativeScenarios > neutralScenarios) {
-    return "Predominio de resultados negativos nos cenarios sinteticos.";
+    return "Predomínio de resultados negativos nos cenários sintéticos.";
   }
 
   if (neutralScenarios > positiveScenarios && neutralScenarios > negativeScenarios) {
-    return "Predominio de resultados neutros nos cenarios sinteticos.";
+    return "Predomínio de resultados neutros nos cenários sintéticos.";
   }
 
-  return "Distribuicao mista de resultados nos cenarios sinteticos.";
+  return "Distribuição mista de resultados nos cenários sintéticos.";
 }
 
 function buildSummaryText({
@@ -269,7 +269,7 @@ function buildSummaryText({
   largestDrawdownScenario: ScenarioMatrixRow | null;
 }): string {
   return [
-    `${positiveScenarios} cenarios positivos, ${negativeScenarios} negativos e ${neutralScenarios} neutros.`,
+    `${positiveScenarios} cenários positivos, ${negativeScenarios} negativos e ${neutralScenarios} neutros.`,
     bestScenario
       ? `Melhor resultado em ${bestScenario.scenarioName}: ${formatCurrency(bestScenario.finalResult)}.`
       : null,
@@ -277,7 +277,7 @@ function buildSummaryText({
       ? `Pior resultado em ${worstScenario.scenarioName}: ${formatCurrency(worstScenario.finalResult)}.`
       : null,
     largestDrawdownScenario
-      ? `Maior oscilacao negativa em ${largestDrawdownScenario.scenarioName}: ${formatCurrency(largestDrawdownScenario.maxDrawdownAmount)}.`
+      ? `Maior oscilação negativa em ${largestDrawdownScenario.scenarioName}: ${formatCurrency(largestDrawdownScenario.maxDrawdownAmount)}.`
       : null,
   ]
     .filter((part): part is string => part !== null)

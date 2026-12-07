@@ -107,7 +107,7 @@ export function MarketPlaybackControls({
     >
       <div className="market-playback-status">
         <div>
-          <p className="eyebrow">Mercado sintetico</p>
+          <p className="eyebrow">Mercado sintético</p>
           <h2 id="market-playback-controls-title">Controles de mercado</h2>
         </div>
         {hasSegment ? <strong>Dia {currentDay} de {endDay}</strong> : <strong>Sem segmento</strong>}
@@ -133,7 +133,7 @@ export function MarketPlaybackControls({
           {primaryLabel}
         </button>
         <button type="button" onClick={onStep} disabled={!canStep}>
-          Avancar dia
+          Avançar dia
         </button>
         <button
           type="button"
@@ -162,7 +162,7 @@ export function MarketPlaybackControls({
         <summary>Configurar segmento</summary>
         <div className="market-playback-form">
           <label className="inline-control">
-            Cenario
+            Cenário
             <select
               value={scenarioKind}
               disabled={isConfigurationLocked}
@@ -182,7 +182,7 @@ export function MarketPlaybackControls({
           </label>
 
           <label className="inline-control">
-            Duracao
+            Duração
             <input
               inputMode="numeric"
               value={durationDays}

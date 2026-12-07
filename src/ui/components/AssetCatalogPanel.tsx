@@ -16,8 +16,8 @@ export function AssetCatalogPanel({
     <section className="asset-catalog-panel" aria-labelledby="asset-catalog-title">
       <div className="panel-header">
         <div>
-          <p className="eyebrow">Catalogo</p>
-          <h2 id="asset-catalog-title">Ativos sinteticos</h2>
+          <p className="eyebrow">Catálogo</p>
+          <h2 id="asset-catalog-title">Ativos sintéticos</h2>
         </div>
       </div>
 

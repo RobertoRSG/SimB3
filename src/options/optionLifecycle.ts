@@ -132,9 +132,9 @@ export function settleExpiredOptions(
       accountId: nextAccount.id,
       day: input.day,
       kind: item.exercised ? "option_exercised" : "option_expired",
-      label: item.exercised ? "Opcao exercida" : "Opcao expirada",
+      label: item.exercised ? "Opção exercida" : "Opção expirada",
       detail: item.exercised
-        ? `${item.contract.code} exercida com entrega fisica de ${item.underlyingDelta} ${item.contract.underlyingTicker}.`
+        ? `${item.contract.code} exercida com entrega física de ${item.underlyingDelta} ${item.contract.underlyingTicker}.`
         : `${item.contract.code} expirou sem valor.`,
       cashImpact,
       portfolioValueAfter: calculateAccountEquity(nextAccount),

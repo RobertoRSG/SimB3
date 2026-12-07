@@ -22,29 +22,29 @@ export function StrategyPositionPanel({
       <div className="panel-header">
         <div>
           <p className="eyebrow">Boleta-carteira simulada</p>
-          <h2 id="strategy-position-title">Posicao simulada</h2>
+          <h2 id="strategy-position-title">Posição simulada</h2>
           <p className="muted">
-            Estrategia definida pelo usuario para estudo local. Nao envia ordens reais.
+            Estratégia definida pelo usuário para estudo local. Não envia ordens reais.
           </p>
         </div>
         <strong>{portfolio.name}</strong>
       </div>
 
-      <div className="position-exposure-strip" aria-label="Resumo operacional da posicao">
+      <div className="position-exposure-strip" aria-label="Resumo operacional da posição">
         <ExposureItem
-          label="Exposicao em ativo"
+          label="Exposição em ativo"
           value={formatCurrency(positionExposure.stockExposure)}
         />
         <ExposureItem
-          label="Premios pagos"
+          label="Prêmios pagos"
           value={formatCurrency(positionExposure.premiumsPaid)}
         />
         <ExposureItem
-          label="Premios recebidos"
+          label="Prêmios recebidos"
           value={formatCurrency(positionExposure.premiumsReceived)}
         />
         <ExposureItem
-          label="Premio liquido"
+          label="Prêmio líquido"
           value={formatCurrency(positionExposure.netPremium)}
         />
         <ExposureItem
@@ -52,7 +52,7 @@ export function StrategyPositionPanel({
           value={formatCurrency(positionExposure.netInitialCashImpact)}
         />
         <ExposureItem
-          label="Vencimento mais proximo"
+          label="Vencimento mais próximo"
           value={formatExpiration(positionExposure.nearestExpirationDays)}
         />
       </div>
@@ -60,13 +60,13 @@ export function StrategyPositionPanel({
       <div className="position-summary-table" role="table" aria-label="Resumo das pernas">
         <div className="position-summary-row position-summary-header" role="row">
           <span role="columnheader">Ativo</span>
-          <span role="columnheader">Operacao</span>
+          <span role="columnheader">Operação</span>
           <span role="columnheader">Quantidade</span>
-          <span role="columnheader">Preco usado</span>
+          <span role="columnheader">Preço usado</span>
           <span role="columnheader">Strike</span>
           <span role="columnheader">Vencimento</span>
           <span role="columnheader">Vol.</span>
-          <span role="columnheader">Preco teorico</span>
+          <span role="columnheader">Preço teórico</span>
         </div>
 
         {positions.map((position) => (
@@ -86,7 +86,7 @@ export function StrategyPositionPanel({
         ))}
       </div>
 
-      <div className="position-editor-main" aria-label="Editor operacional da posicao">
+      <div className="position-editor-main" aria-label="Editor operacional da posição">
         <LegEditor portfolio={portfolio} onChange={onPortfolioChange} />
       </div>
     </section>

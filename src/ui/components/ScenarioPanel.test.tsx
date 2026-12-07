@@ -20,11 +20,11 @@ describe("ScenarioPanel", () => {
 
     expect(markup).toContain("Choque de mercado tipo Covid");
     expect(markup).toContain(
-      "Preco cai com forca, volatilidade sobe e o caminho tenta se recuperar.",
+      "Preço cai com força, volatilidade sobe e o caminho tenta se recuperar.",
     );
     expect(markup).toContain(
-      "Volatilidade sobe no estresse e ajuda a revelar drawdown teorico.",
+      "Volatilidade sobe no estresse e ajuda a revelar drawdown teórico.",
     );
-    expect(markup).toContain("Choque negativo no inicio do periodo.");
+    expect(markup).toContain("Choque negativo no início do período.");
   });
 });

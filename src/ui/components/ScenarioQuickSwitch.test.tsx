@@ -17,22 +17,22 @@ describe("ScenarioQuickSwitch", () => {
       <ScenarioQuickSwitch
         selectedScenarioId={selectedPreset?.id ?? null}
         scenario={{
-          title: "Crise e recuperacao",
-          context: "Queda rapida e recuperacao parcial.",
-          usefulFor: "Testar resistencia.",
+          title: "Crise e recuperação",
+          context: "Queda rápida e recuperação parcial.",
+          usefulFor: "Testar resistência.",
           syntheticWarning:
-            "Cenario sintetico inspirado em contextos reais. Nao usa dados historicos reais nesta versao.",
+            "Cenário sintético inspirado em contextos reais. Não usa dados históricos reais nesta versão.",
         }}
         onScenarioChange={vi.fn()}
       />,
     );
 
-    expect(markup).toContain("Cenario");
-    expect(markup).toContain("Crise e recuperacao");
+    expect(markup).toContain("Cenário");
+    expect(markup).toContain("Crise e recuperação");
     expect(markup).toContain("Alta gradual");
     expect(markup).toContain("Queda de volatilidade");
-    expect(markup).toContain("Testar resistencia.");
-    expect(markup).toContain("Nao usa dados historicos reais");
+    expect(markup).toContain("Testar resistência.");
+    expect(markup).toContain("Não usa dados históricos reais");
     expect(markup).not.toContain("Executar ordem");
     expect(markup).not.toContain("recomendamos");
   });
@@ -47,7 +47,7 @@ describe("ScenarioQuickSwitch", () => {
     );
 
     expect(markupWithNull).not.toContain(
-      '<option value="" disabled="" selected="">Selecione um cenario</option>',
+      '<option value="" disabled="" selected="">Selecione um cenário</option>',
     );
     expect(markupWithNull).toContain(
       '<option value="scenario-calm_sideways" selected="">Lateral calmo</option>',
@@ -64,7 +64,7 @@ describe("ScenarioQuickSwitch", () => {
     );
 
     expect(markupWithInvalidId).toContain(
-      '<option value="" disabled="" selected="">Selecione um cenario</option>',
+      '<option value="" disabled="" selected="">Selecione um cenário</option>',
     );
   });
 
@@ -91,11 +91,11 @@ describe("ScenarioQuickSwitch", () => {
 });
 
 const scenario = {
-  title: "Crise e recuperacao",
-  context: "Queda rapida e recuperacao parcial.",
-  usefulFor: "Testar resistencia.",
+  title: "Crise e recuperação",
+  context: "Queda rápida e recuperação parcial.",
+  usefulFor: "Testar resistência.",
   syntheticWarning:
-    "Cenario sintetico inspirado em contextos reais. Nao usa dados historicos reais nesta versao.",
+    "Cenário sintético inspirado em contextos reais. Não usa dados históricos reais nesta versão.",
 };
 
 function findElementByType(

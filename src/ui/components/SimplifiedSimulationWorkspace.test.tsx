@@ -11,7 +11,7 @@ const simulation: Simulation = {
   updatedAt: "2026-05-22T00:00:00.000Z",
   baseAsset: {
     ticker: "PETR4",
-    name: "PETR4 sintetica",
+    name: "PETR4 sintética",
     initialPrice: 32,
   },
   durationDays: 30,
@@ -26,7 +26,7 @@ const simulation: Simulation = {
 const portfolio: Portfolio = {
   id: "portfolio-1",
   simulationId: "simulation-1",
-  name: "Acao + call vendida",
+  name: "Ação + call vendida",
   createdAt: "2026-05-22T00:00:00.000Z",
   updatedAt: "2026-05-22T00:00:00.000Z",
   legs: [
@@ -50,10 +50,10 @@ const viewModel: SimplifiedWorkspaceViewModel = {
     studyName: "Estudo PETR4",
     assetTicker: "PETR4",
     initialPrice: 32,
-    strategyName: "Acao + call vendida",
-    scenarioName: "Choque sintetico",
+    strategyName: "Ação + call vendida",
+    scenarioName: "Choque sintético",
     durationDays: 30,
-    dataStatus: "Simulacao local com dados sinteticos",
+    dataStatus: "Simulação local com dados sintéticos",
   },
   metrics: {
     totalResult: 150,
@@ -66,18 +66,18 @@ const viewModel: SimplifiedWorkspaceViewModel = {
   },
   insight: {
     status: "promising",
-    title: "Promissora com atencao",
+    title: "Promissora com atenção",
     interpretation: "Gerou lucro, mas sofreu perda no caminho.",
   },
   scenario: {
-    title: "Choque sintetico",
-    context: "Queda rapida e recuperacao parcial.",
-    usefulFor: "Testar resistencia.",
+    title: "Choque sintético",
+    context: "Queda rápida e recuperação parcial.",
+    usefulFor: "Testar resistência.",
     syntheticWarning:
-      "Cenario sintetico inspirado em contextos reais. Nao usa dados historicos reais nesta versao.",
+      "Cenário sintético inspirado em contextos reais. Não usa dados históricos reais nesta versão.",
   },
   mainChart: {
-    scenarioName: "Choque sintetico",
+    scenarioName: "Choque sintético",
     pricePath: [{ day: 0, underlyingPrice: 32, volatilityAnnual: 0.28 }],
     portfolioValuations: [{ day: 0, portfolioId: "portfolio-1", value: 3200, pnl: 0 }],
     bestPoint: { day: 2, portfolioId: "portfolio-1", value: 3350, pnl: 150 },
@@ -86,9 +86,9 @@ const viewModel: SimplifiedWorkspaceViewModel = {
   },
   scenarioMatrix: {
     portfolioId: "portfolio-1",
-    portfolioName: "Acao + call vendida",
+    portfolioName: "Ação + call vendida",
     baseAssetTicker: "PETR4",
-    baseAssetName: "PETR4 sintetica",
+    baseAssetName: "PETR4 sintética",
     rows: [
       {
         scenarioId: "scenario-calm_sideways",
@@ -101,13 +101,13 @@ const viewModel: SimplifiedWorkspaceViewModel = {
         bestPnl: 180,
         worstPnl: -200,
         finalUnderlyingPrice: 32,
-        statusLabel: "Resultado positivo com oscilacao",
-        interpretation: "O cenario encerrou com resultado positivo.",
+        statusLabel: "Resultado positivo com oscilação",
+        interpretation: "O cenário encerrou com resultado positivo.",
       },
       {
         scenarioId: "scenario-crisis_recovery",
-        scenarioName: "Crise e recuperacao",
-        scenarioBehavior: "Estresse inicial seguido de recuperacao",
+        scenarioName: "Crise e recuperação",
+        scenarioBehavior: "Estresse inicial seguido de recuperação",
         finalResult: -300,
         returnPercent: -0.09375,
         maxDrawdownAmount: 550,
@@ -115,8 +115,8 @@ const viewModel: SimplifiedWorkspaceViewModel = {
         bestPnl: 20,
         worstPnl: -550,
         finalUnderlyingPrice: 28,
-        statusLabel: "Resultado negativo no cenario",
-        interpretation: "O cenario encerrou com resultado negativo.",
+        statusLabel: "Resultado negativo no cenário",
+        interpretation: "O cenário encerrou com resultado negativo.",
       },
     ],
     summary: {
@@ -127,8 +127,8 @@ const viewModel: SimplifiedWorkspaceViewModel = {
       bestScenario: null,
       worstScenario: null,
       largestDrawdownScenario: null,
-      dominantPattern: "Distribuicao mista de resultados nos cenarios sinteticos.",
-      summaryText: "1 cenario positivo, 1 negativo e 0 neutros.",
+      dominantPattern: "Distribuição mista de resultados nos cenários sintéticos.",
+      summaryText: "1 cenário positivo, 1 negativo e 0 neutros.",
     },
   },
   positionExposure: {
@@ -151,9 +151,9 @@ describe("SimplifiedSimulationWorkspace", () => {
         simulation={simulation}
         portfolio={portfolio}
         selectedScenarioId="scenario-covid_shock"
-        monteCarloPanel={<p>Probabilidade da estrategia</p>}
-        strategyPanel={<p>Posicao simulada</p>}
-        advancedDrawer={<p>Avancado tecnico</p>}
+        monteCarloPanel={<p>Probabilidade da estratégia</p>}
+        strategyPanel={<p>Posição simulada</p>}
+        advancedDrawer={<p>Avançado técnico</p>}
         onScenarioChange={() => undefined}
         onScenarioSelect={() => undefined}
         onDurationDaysChange={vi.fn()}
@@ -161,25 +161,25 @@ describe("SimplifiedSimulationWorkspace", () => {
       />,
     );
 
-    const mainChartIndex = markup.indexOf("Evolucao da simulacao");
-    const advancedIndex = markup.indexOf("Avancado tecnico");
+    const mainChartIndex = markup.indexOf("Evolução da simulação");
+    const advancedIndex = markup.indexOf("Avançado técnico");
 
     expect(mainChartIndex).toBeGreaterThanOrEqual(0);
     expect(advancedIndex).toBeGreaterThanOrEqual(0);
     expect(mainChartIndex).toBeLessThan(advancedIndex);
     expect(markup).toContain("Estudo PETR4");
-    expect(markup).toContain("Leitura da simulacao");
+    expect(markup).toContain("Leitura da simulação");
     expect(markup).toContain("Replay operacional");
     const replayIndex = markup.indexOf("Replay operacional");
-    const scenarioComparisonIndex = markup.indexOf("Comparacao de cenarios");
-    const simulatedScenariosIndex = markup.indexOf("Cenarios simulados");
-    const monteCarloIndex = markup.indexOf("Probabilidade da estrategia");
+    const scenarioComparisonIndex = markup.indexOf("Comparação de cenários");
+    const simulatedScenariosIndex = markup.indexOf("Cenários simulados");
+    const monteCarloIndex = markup.indexOf("Probabilidade da estratégia");
 
     expect(replayIndex).toBeGreaterThanOrEqual(0);
     expect(scenarioComparisonIndex).toBeGreaterThanOrEqual(0);
     expect(simulatedScenariosIndex).toBeGreaterThanOrEqual(0);
     expect(monteCarloIndex).toBeGreaterThanOrEqual(0);
-    const positionIndex = markup.indexOf("Posicao simulada");
+    const positionIndex = markup.indexOf("Posição simulada");
 
     expect(positionIndex).toBeGreaterThanOrEqual(0);
     expect(positionIndex).toBeLessThan(replayIndex);
@@ -189,19 +189,19 @@ describe("SimplifiedSimulationWorkspace", () => {
     expect(markup).toContain('class="operational-station-grid"');
     expect(markup).toContain('class="operational-chart-stack"');
     expect(markup).toContain('class="operational-results-stack"');
-    expect(markup).toContain("Comparacao de cenarios");
-    expect(markup).toContain("Cenarios simulados");
-    expect(markup).toContain("Posicao simulada");
-    expect(markup).toContain("Cenario");
+    expect(markup).toContain("Comparação de cenários");
+    expect(markup).toContain("Cenários simulados");
+    expect(markup).toContain("Posição simulada");
+    expect(markup).toContain("Cenário");
     expect(markup).toContain("Resultado");
     expect(markup).toContain("Rentabilidade");
     expect(markup).toContain("Pior queda");
     expect(markup).toContain("Ativos acumulados");
-    expect(markup.indexOf("Leitura da simulacao")).toBeLessThan(
+    expect(markup.indexOf("Leitura da simulação")).toBeLessThan(
       markup.indexOf("Replay operacional"),
     );
     expect(markup.indexOf("Replay operacional")).toBeLessThan(
-      markup.indexOf("Comparacao de cenarios"),
+      markup.indexOf("Comparação de cenários"),
     );
     expectNoRecommendationLanguage(markup);
   });
@@ -213,9 +213,9 @@ describe("SimplifiedSimulationWorkspace", () => {
         simulation={simulation}
         portfolio={portfolio}
         selectedScenarioId={null}
-        monteCarloPanel={<p>Probabilidade da estrategia</p>}
-        strategyPanel={<p>Posicao simulada</p>}
-        advancedDrawer={<p>Avancado tecnico</p>}
+        monteCarloPanel={<p>Probabilidade da estratégia</p>}
+        strategyPanel={<p>Posição simulada</p>}
+        advancedDrawer={<p>Avançado técnico</p>}
         onScenarioChange={() => undefined}
         onScenarioSelect={() => undefined}
         onDurationDaysChange={vi.fn()}

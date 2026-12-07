@@ -32,7 +32,7 @@ function createPosition(
     id: "position-1",
     accountId: "account-1",
     ticker: "PETR4",
-    name: "PETR4 sintetica",
+    name: "PETR4 sintética",
     assetClass: "stock",
     sector: "Energia",
     quantity: 1,
@@ -438,6 +438,6 @@ describe("account order simulator", () => {
         ],
         createdAt: CREATED_AT,
       }),
-    ).toThrow("Quantidade disponivel insuficiente.");
+    ).toThrow("Quantidade disponível insuficiente.");
   });
 });

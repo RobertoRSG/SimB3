@@ -22,7 +22,7 @@ const thesis = createDefaultTradeThesis(simulation);
 const temporalRun: TemporalRunViewModel = {
   assumptionRevisionId: "assumption-revision-0",
   riskFreeRate: simulation.riskFreeRate,
-  scenarioName: "Crise e recuperacao",
+  scenarioName: "Crise e recuperação",
   pricePath: [
     { day: 0, underlyingPrice: 32, volatilityAnnual: 0.5 },
     { day: 30, underlyingPrice: 35, volatilityAnnual: 0.5 },
@@ -44,12 +44,12 @@ describe("buildStudyViewModel", () => {
       initialAssetQuantity: 100,
     });
 
-    expect(viewModel.studyName).toBe("Estudo PETR4 sintetica");
+    expect(viewModel.studyName).toBe("Estudo PETR4 sintética");
     expect(viewModel.strategyName).toBe("Carteira teste");
     expect(viewModel.scenario.title).toBe("Choque de mercado tipo Covid");
     expect(viewModel.diagnostic.totalResult).toBe(320);
     expect(viewModel.replay.bestPoint?.day).toBe(30);
-    expect(viewModel.syntheticWarning).toContain("Nao usa dados historicos reais");
+    expect(viewModel.syntheticWarning).toContain("Não usa dados históricos reais");
   });
 
   it("keeps projections empty when capital used is zero", () => {

@@ -9,7 +9,7 @@ describe("SimulationDayIndicator", () => {
     );
 
     expect(markup).toContain("simulation-day-indicator");
-    expect(markup).toContain("Dia da simulacao");
+    expect(markup).toContain("Dia da simulação");
     expect(markup).toContain("18");
     expect(markup).toContain("30");
     expect(markup).toContain('aria-valuenow="18"');

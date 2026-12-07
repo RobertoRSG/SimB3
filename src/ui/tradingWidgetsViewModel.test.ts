@@ -12,7 +12,7 @@ import {
 
 const petr: CatalogAsset = {
   ticker: "PETR4",
-  name: "PETR4 sintetica",
+  name: "PETR4 sintética",
   class: "stock",
   sector: "Energia",
   syntheticPrice: 32.5,
@@ -23,7 +23,7 @@ const petr: CatalogAsset = {
 
 const vale: CatalogAsset = {
   ticker: "VALE3",
-  name: "VALE3 sintetica",
+  name: "VALE3 sintética",
   class: "stock",
   sector: "Mineracao",
   syntheticPrice: 74.0,
@@ -111,7 +111,7 @@ describe("buildAssetQuoteBoard", () => {
     const board = buildAssetQuoteBoard(petr, candles);
 
     expect(board.ticker).toBe("PETR4");
-    expect(board.exchange).toBe("B3 sintetica");
+    expect(board.exchange).toBe("B3 sintética");
     expect(board.price).toBe("R$ 30,60");
     expect(board.changePercent).toBe("+2,00%");
     expect(board.positive).toBe(true);

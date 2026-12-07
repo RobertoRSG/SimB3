@@ -18,7 +18,7 @@ export interface CatalogAsset {
 export const ASSET_CATALOG: readonly Readonly<CatalogAsset>[] = Object.freeze([
   Object.freeze({
     ticker: "PETR4",
-    name: "PETR4 sintetica",
+    name: "PETR4 sintética",
     class: "stock",
     sector: "Energia",
     syntheticPrice: 42.7,
@@ -28,9 +28,9 @@ export const ASSET_CATALOG: readonly Readonly<CatalogAsset>[] = Object.freeze([
   }),
   Object.freeze({
     ticker: "VALE3",
-    name: "VALE3 sintetica",
+    name: "VALE3 sintética",
     class: "stock",
-    sector: "Materiais basicos",
+    sector: "Materiais básicos",
     syntheticPrice: 79.11,
     volatilityAnnual: 0.34,
     driftAnnual: 0.05,
@@ -38,7 +38,7 @@ export const ASSET_CATALOG: readonly Readonly<CatalogAsset>[] = Object.freeze([
   }),
   Object.freeze({
     ticker: "ITUB4",
-    name: "ITUB4 sintetica",
+    name: "ITUB4 sintética",
     class: "stock",
     sector: "Financeiro",
     syntheticPrice: 39.1,
@@ -48,7 +48,7 @@ export const ASSET_CATALOG: readonly Readonly<CatalogAsset>[] = Object.freeze([
   }),
   Object.freeze({
     ticker: "BBDC4",
-    name: "BBDC4 sintetica",
+    name: "BBDC4 sintética",
     class: "stock",
     sector: "Financeiro",
     syntheticPrice: 16.93,
@@ -58,9 +58,9 @@ export const ASSET_CATALOG: readonly Readonly<CatalogAsset>[] = Object.freeze([
   }),
   Object.freeze({
     ticker: "BOVA11",
-    name: "BOVA11 sintetico",
+    name: "BOVA11 sintético",
     class: "etf",
-    sector: "Indice Brasil",
+    sector: "Índice Brasil",
     syntheticPrice: 172.4,
     volatilityAnnual: 0.21,
     driftAnnual: 0.055,
@@ -68,7 +68,7 @@ export const ASSET_CATALOG: readonly Readonly<CatalogAsset>[] = Object.freeze([
   }),
   Object.freeze({
     ticker: "SMAL11",
-    name: "SMAL11 sintetico",
+    name: "SMAL11 sintético",
     class: "etf",
     sector: "Small caps",
     syntheticPrice: 105.17,
@@ -78,7 +78,7 @@ export const ASSET_CATALOG: readonly Readonly<CatalogAsset>[] = Object.freeze([
   }),
   Object.freeze({
     ticker: "IVVB11",
-    name: "IVVB11 sintetico",
+    name: "IVVB11 sintético",
     class: "etf",
     sector: "Exterior",
     syntheticPrice: 450,
@@ -88,7 +88,7 @@ export const ASSET_CATALOG: readonly Readonly<CatalogAsset>[] = Object.freeze([
   }),
   Object.freeze({
     ticker: "HASH11",
-    name: "HASH11 sintetico",
+    name: "HASH11 sintético",
     class: "etf",
     sector: "Criptoativos",
     syntheticPrice: 53.77,

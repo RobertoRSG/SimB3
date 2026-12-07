@@ -26,11 +26,11 @@ export function buildStrategyNarrative({
     (leg) => leg.assetClass === "put" && leg.side === "buy",
   );
   const warnings = [
-    "Analise sintetica: nao considera custos, impostos, liquidez, dividendos ou dados reais de mercado.",
+    "Análise sintética: não considera custos, impostos, liquidez, dividendos ou dados reais de mercado.",
   ];
 
   if (expirationSummary.soldOptionCount > 0) {
-    warnings.push("Venda de opcao detectada: pode haver obrigacao teorica no vencimento.");
+    warnings.push("Venda de opção detectada: pode haver obrigação teórica no vencimento.");
   }
 
   if (soldCalls.length > 0) {
@@ -40,12 +40,12 @@ export function buildStrategyNarrative({
   if (hasStockBuy && soldCalls.length > 0) {
     return {
       summary:
-        "Esta estrategia combina ativo comprado com opcao vendida: pode reduzir parte da perda pelo premio, mas limita ganhos acima do strike.",
+        "Esta estratégia combina ativo comprado com opção vendida: pode reduzir parte da perda pelo prêmio, mas limita ganhos acima do strike.",
       warnings,
       suggestedAppActions: [
-        "Compare esta carteira com uma compra simples de acao.",
-        "Teste um cenario de alta forte para observar o limite de ganho.",
-        "Salve a execucao no historico se quiser comparar depois.",
+        "Compare esta carteira com uma compra simples de ação.",
+        "Teste um cenário de alta forte para observar o limite de ganho.",
+        "Salve a execução no histórico se quiser comparar depois.",
       ],
     };
   }
@@ -53,12 +53,12 @@ export function buildStrategyNarrative({
   if (hasStockBuy && boughtPuts.length > 0) {
     return {
       summary:
-        "Esta estrategia combina ativo comprado com put comprada: busca manter exposicao de alta com protecao teorica em queda.",
+        "Esta estratégia combina ativo comprado com put comprada: busca manter exposição de alta com proteção teórica em queda.",
       warnings,
       suggestedAppActions: [
-        "Compare esta carteira com uma compra simples de acao.",
-        "Teste um cenario de queda brusca.",
-        "Observe o custo do premio na aba de payoff.",
+        "Compare esta carteira com uma compra simples de ação.",
+        "Teste um cenário de queda brusca.",
+        "Observe o custo do prêmio na aba de payoff.",
       ],
     };
   }
@@ -70,19 +70,19 @@ export function buildStrategyNarrative({
       warnings,
       suggestedAppActions: [
         "Compare esta carteira com uma estrutura protegida.",
-        "Teste cenarios de alta e queda.",
-        "Use uma carteira duplicada para experimentar opcoes.",
+        "Teste cenários de alta e queda.",
+        "Use uma carteira duplicada para experimentar opções.",
       ],
     };
   }
 
   return {
     summary:
-      "Esta carteira usa derivativos ou posicoes vendidas; analise payoff, vencimento e obrigacoes teoricas com atencao.",
+      "Esta carteira usa derivativos ou posições vendidas; analise payoff, vencimento e obrigações teóricas com atenção.",
     warnings,
     suggestedAppActions: [
-      "Revise strikes e vencimentos das opcoes.",
-      "Teste cenarios extremos.",
+      "Revise strikes e vencimentos das opções.",
+      "Teste cenários extremos.",
       "Compare com uma carteira mais simples.",
     ],
   };
