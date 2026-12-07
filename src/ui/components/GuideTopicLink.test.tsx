@@ -34,7 +34,7 @@ describe("GuideTopicLink", () => {
     const button = container.querySelector("button");
     expect(button?.type).toBe("button");
     expect(button?.getAttribute("aria-label")).toBe(
-      "Entenda a taxa livre de risco no Guia e configuracoes",
+      "Entenda a taxa livre de risco no Guia e configurações",
     );
     expect(button?.getAttribute("aria-label")).not.toContain("risk-free-rate");
     expect(button?.getAttribute("data-topic-id")).toBe("risk-free-rate");

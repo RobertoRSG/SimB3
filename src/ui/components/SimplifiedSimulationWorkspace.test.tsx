@@ -74,7 +74,7 @@ const viewModel: SimplifiedWorkspaceViewModel = {
     context: "Queda rapida e recuperacao parcial.",
     usefulFor: "Testar resistencia.",
     syntheticWarning:
-      "Cenario sintetico inspirado em contextos reais. Nao usa dados historicos reais nesta versao.",
+      "Cenario sintetico inspirado em contextos reais. Não usa dados históricos reais nesta versao.",
   },
   mainChart: {
     scenarioName: "Choque sintetico",

@@ -26,7 +26,7 @@ export function buildPayoffDiagnostics(
       riskProfile: "undefined",
       zones: {
         profit: ["Não há pontos de payoff suficientes para mapear lucro."],
-        loss: ["Não há pontos de payoff suficientes para mapear prejuizo."],
+        loss: ["Não há pontos de payoff suficientes para mapear prejuízo."],
         neutral: [],
       },
     };
@@ -106,7 +106,7 @@ function buildZones(
       loss: [
         hasLoss
           ? `Ha prejuizo em parte do intervalo analisado ao redor de ${formatCurrency(currentPrice)}.`
-          : "Não há zona de prejuizo no intervalo analisado.",
+          : "Não há zona de prejuízo no intervalo analisado.",
       ],
       neutral: [],
     };

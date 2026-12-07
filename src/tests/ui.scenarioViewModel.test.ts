@@ -38,7 +38,7 @@ describe("scenarioViewModel", () => {
         "Preco cai com forca, volatilidade sobe e o caminho tenta se recuperar.",
       volatilityRead: "Volatilidade sobe no estresse e ajuda a revelar drawdown teorico.",
       eventMarker: "Choque negativo no inicio do periodo.",
-      disclaimer: expect.stringContaining("Nao usa dados historicos reais"),
+      disclaimer: expect.stringContaining("Não usa dados históricos reais"),
     });
   });
 

@@ -61,7 +61,7 @@ describe("MonteCarloPanel", () => {
     );
 
     expect(markup).toContain("Premissas do Monte Carlo");
-    expect(markup).toContain("Simulacoes");
+    expect(markup).toContain("Simulações");
     expect(markup).toContain("Seed");
     expect(markup).toContain("Drift anual");
     expect(markup).toContain("Volatilidade anual");

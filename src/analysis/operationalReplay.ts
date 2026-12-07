@@ -286,7 +286,7 @@ function buildExerciseSummary(
 function noOptionsExerciseSummary(): ReplayExerciseSummary {
   return {
     status: "no-options",
-    label: "Não há opcoes validas nesta carteira",
+    label: "Não há opções válidas nesta carteira",
     exerciseValue: 0,
     closeValue: 0,
     difference: 0,

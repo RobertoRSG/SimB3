@@ -308,7 +308,7 @@ describe("buildSimulationHistoryViewModel", () => {
     const loss = viewModel.highlights.find((card) => card.label === "Maior perda realizada");
     expect(loss?.value).toBe("-R$ 6,00");
     expect(loss?.detail).toBe("VALEC60 · Dia 30");
-    const expirations = viewModel.highlights.find((card) => card.label === "Opcoes no vencimento");
+    const expirations = viewModel.highlights.find((card) => card.label === "Opções no vencimento");
     expect(expirations?.value).toBe("0 x 2");
     expect(expirations?.detail).toBe("0 exercidas · 2 expiradas");
   });

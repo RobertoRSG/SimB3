@@ -11,7 +11,7 @@ describe("StrategyPositionPanel", () => {
 
     expect(markup).toContain("Posicao simulada");
     expect(markup).toContain("Boleta-carteira simulada");
-    expect(markup).toContain("Nao envia ordens reais");
+    expect(markup).toContain("Não envia ordens reais");
     expect(markup).toContain("Acao + call vendida");
     expect(markup).toContain('class="position-exposure-strip"');
     expect(markup).toContain('aria-label="Resumo operacional da posicao"');
@@ -56,7 +56,7 @@ describe("StrategyPositionPanel", () => {
     expect(markup).not.toContain("Comprar agora");
     expect(markup).not.toContain("Vender agora");
     expect(markup).toContain("Boleta-carteira simulada");
-    expect(markup).toContain("Nao envia ordens reais");
+    expect(markup).toContain("Não envia ordens reais");
     expect(markup).toContain("Preco usado");
     expect(markup).toContain("Preco teorico");
     expectNoRecommendationLanguage(markup);

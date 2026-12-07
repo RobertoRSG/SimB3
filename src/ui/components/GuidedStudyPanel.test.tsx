@@ -15,9 +15,9 @@ const study = {
     volatilityRead: "Volatilidade sobe no estresse e ajuda a revelar drawdown teorico.",
     usefulFor: "Testar drawdown.",
     eventMarker: "Choque negativo no inicio do periodo.",
-    disclaimer: "Cenario sintetico inspirado em contextos reais. Nao usa dados historicos reais nesta versao.",
+    disclaimer: "Cenario sintetico inspirado em contextos reais. Não usa dados históricos reais nesta versao.",
   },
-  syntheticWarning: "Cenario sintetico inspirado em contextos reais. Nao usa dados historicos reais nesta versao.",
+  syntheticWarning: "Cenario sintetico inspirado em contextos reais. Não usa dados históricos reais nesta versao.",
   diagnostic: {
     totalResult: 320,
     returnPercent: 0.1,
@@ -53,6 +53,6 @@ describe("GuidedStudyPanel", () => {
     expect(markup).toContain("Carteira teste");
     expect(markup).toContain("Choque de mercado tipo Covid");
     expect(markup).toContain("Validada no cenario");
-    expect(markup).toContain("Nao usa dados historicos reais");
+    expect(markup).toContain("Não usa dados históricos reais");
   });
 });

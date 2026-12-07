@@ -21,7 +21,7 @@ describe("ScenarioQuickSwitch", () => {
           context: "Queda rapida e recuperacao parcial.",
           usefulFor: "Testar resistencia.",
           syntheticWarning:
-            "Cenario sintetico inspirado em contextos reais. Nao usa dados historicos reais nesta versao.",
+            "Cenario sintetico inspirado em contextos reais. Não usa dados históricos reais nesta versao.",
         }}
         onScenarioChange={vi.fn()}
       />,
@@ -32,7 +32,7 @@ describe("ScenarioQuickSwitch", () => {
     expect(markup).toContain("Alta gradual");
     expect(markup).toContain("Queda de volatilidade");
     expect(markup).toContain("Testar resistencia.");
-    expect(markup).toContain("Nao usa dados historicos reais");
+    expect(markup).toContain("Não usa dados históricos reais");
     expect(markup).not.toContain("Executar ordem");
     expect(markup).not.toContain("recomendamos");
   });
@@ -95,7 +95,7 @@ const scenario = {
   context: "Queda rapida e recuperacao parcial.",
   usefulFor: "Testar resistencia.",
   syntheticWarning:
-    "Cenario sintetico inspirado em contextos reais. Nao usa dados historicos reais nesta versao.",
+    "Cenario sintetico inspirado em contextos reais. Não usa dados históricos reais nesta versao.",
 };
 
 function findElementByType(

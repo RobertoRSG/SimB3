@@ -69,7 +69,7 @@ export function buildMonteCarloViewModel({
 }: MonteCarloViewModelInput): MonteCarloViewModel {
   const base = {
     title: "Probabilidade da estrategia",
-    subtitle: "Simulações sinteticas para estudar resultado provavel e risco.",
+    subtitle: "Simulações sintéticas para estudar resultado provável e risco.",
     cards: buildCards(summary),
     reading: summary.reading,
     parameterSummary: buildParameterSummary(parameters),
