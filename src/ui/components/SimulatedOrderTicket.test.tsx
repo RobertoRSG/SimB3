@@ -55,7 +55,7 @@ describe("SimulatedOrderTicket", () => {
     );
 
     expect(markup).toContain("Limitada");
-    expect(markup).toContain("Preco limite");
+    expect(markup).toContain("Preço limite");
     expect(markup).not.toContain("readOnly");
     expect(markup).toContain("Enviar ordem limitada");
   });

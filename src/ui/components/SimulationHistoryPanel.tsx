@@ -6,7 +6,7 @@ import type {
 
 const CATEGORY_CHIPS: Array<{ id: HistoryCategory; label: string }> = [
   { id: "trades", label: "Negocios" },
-  { id: "options", label: "Opcoes" },
+  { id: "options", label: "Opções" },
   { id: "limitOrders", label: "Ordens limitadas" },
   { id: "process", label: "Processo" },
 ];
@@ -48,11 +48,11 @@ function SimulationHistoryPanelComponent({ viewModel }: SimulationHistoryPanelPr
         <header className="simulation-history-header">
           <div>
             <p className="eyebrow">Ledger</p>
-            <h2 id="simulation-history-title">Historico da simulacao</h2>
+            <h2 id="simulation-history-title">Histórico da simulação</h2>
           </div>
         </header>
         <p className="simulation-history-empty">
-          Crie uma conta simulada para acompanhar o historico completo das movimentacoes.
+          Crie uma conta simulada para acompanhar o histórico completo das movimentações.
         </p>
       </section>
     );
@@ -72,7 +72,7 @@ function SimulationHistoryPanelComponent({ viewModel }: SimulationHistoryPanelPr
       <header className="simulation-history-header">
         <div>
           <p className="eyebrow">Ledger</p>
-          <h2 id="simulation-history-title">Historico da simulacao</h2>
+          <h2 id="simulation-history-title">Histórico da simulação</h2>
           <p className="simulation-history-range">{viewModel.dayRangeLabel}</p>
         </div>
         <div className="simulation-history-filters">
@@ -123,8 +123,8 @@ function SimulationHistoryPanelComponent({ viewModel }: SimulationHistoryPanelPr
                   <th scope="col">Ativo</th>
                   <th scope="col">Comprado</th>
                   <th scope="col">Vendido</th>
-                  <th scope="col">Preco medio</th>
-                  <th scope="col">Posicao</th>
+                  <th scope="col">Preço médio</th>
+                  <th scope="col">Posição</th>
                   <th scope="col">Realizado</th>
                 </tr>
               </thead>
@@ -145,7 +145,7 @@ function SimulationHistoryPanelComponent({ viewModel }: SimulationHistoryPanelPr
         </div>
       ) : null}
 
-      <div className="simulation-history-chronology" role="region" aria-label="Cronologia da simulacao">
+      <div className="simulation-history-chronology" role="region" aria-label="Cronologia da simulação">
         {visibleDays.length === 0 ? (
           <p className="simulation-history-empty">Nenhum evento nas categorias selecionadas.</p>
         ) : (

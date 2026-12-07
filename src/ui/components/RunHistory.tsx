@@ -33,8 +33,8 @@ export function RunHistory({
     <section className="panel run-history-panel">
       <div className="panel-header">
         <div>
-          <p className="eyebrow">Historico</p>
-          <h2>Historico de execucoes</h2>
+          <p className="eyebrow">Histórico</p>
+          <h2>Histórico de execuções</h2>
           <p className="muted">
             Salve execuções temporais para consultar premissas e resultados depois.
           </p>
@@ -46,13 +46,13 @@ export function RunHistory({
             </GuideTopicLink>
           ) : null}
           <button type="button" onClick={onSaveRun} disabled={!canSaveRun}>
-            Salvar execucao
+            Salvar execução
           </button>
         </div>
       </div>
 
       <div className="run-history-grid">
-        <div className="run-history-list" aria-label="Execucoes salvas">
+        <div className="run-history-list" aria-label="Execuções salvas">
           {items.length > 0 ? (
             items.map((item) => (
               <button
@@ -86,12 +86,12 @@ export function RunHistory({
                 </p>
               </div>
               <dl className="run-preview-grid">
-                <PreviewMetric label="Ativo" value={preview.baseAsset || "Nao informado"} />
+                <PreviewMetric label="Ativo" value={preview.baseAsset || "Não informado"} />
                 <PreviewMetric
-                  label="Preco inicial"
+                  label="Preço inicial"
                   value={
                     preview.initialPrice === null
-                      ? "Nao informado"
+                      ? "Não informado"
                       : formatCurrency(preview.initialPrice)
                   }
                 />
@@ -99,7 +99,7 @@ export function RunHistory({
                   label="Juros livre de risco"
                   value={
                     preview.riskFreeRate === null
-                      ? "Nao informado"
+                      ? "Não informado"
                       : formatPercent(preview.riskFreeRate)
                   }
                 />
@@ -108,16 +108,16 @@ export function RunHistory({
               {preview.summary ? (
                 <div className="metric-grid">
                   <RunMetric label="Resultado final" value={preview.summary.finalPnl} />
-                  <RunMetric label="Resultado minimo" value={preview.summary.minPnl} />
-                  <RunMetric label="Resultado maximo" value={preview.summary.maxPnl} />
+                  <RunMetric label="Resultado mínimo" value={preview.summary.minPnl} />
+                  <RunMetric label="Resultado máximo" value={preview.summary.maxPnl} />
                 </div>
               ) : (
-                <p className="muted">Resumo indisponivel para esta execucao.</p>
+                <p className="muted">Resumo indisponível para esta execução.</p>
               )}
             </>
           ) : (
             <p className="muted">
-              Selecione uma execucao salva para pre-visualizar premissas e resultados.
+              Selecione uma execução salva para pré-visualizar premissas e resultados.
             </p>
           )}
         </div>

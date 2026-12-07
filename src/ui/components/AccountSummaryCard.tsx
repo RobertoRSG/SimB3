@@ -10,7 +10,7 @@ export function AccountSummaryCard({
 }) {
   return (
     <section className="account-summary-card" aria-label="Resumo da carteira simulada">
-      <span className="account-summary-label">Saldo disponivel</span>
+      <span className="account-summary-label">Saldo disponível</span>
       <strong className="account-summary-hero">{viewModel.cashBalance}</strong>
       <dl className="account-summary-context">
         <div>
@@ -18,7 +18,7 @@ export function AccountSummaryCard({
           <dd>{viewModel.initialCapital}</dd>
         </div>
         <div>
-          <dt>Patrimonio</dt>
+          <dt>Patrimônio</dt>
           <dd>{viewModel.equity}</dd>
         </div>
         <div>
@@ -36,7 +36,7 @@ export function AccountSummaryCard({
       </dl>
       {onOpenGuideTopic ? (
         <GuideTopicLink topicId="account-equity-result" onOpen={onOpenGuideTopic}>
-          Entenda saldo, patrimonio e resultado
+          Entenda saldo, patrimônio e resultado
         </GuideTopicLink>
       ) : null}
     </section>

@@ -86,7 +86,7 @@ export function requireAvailableQuantityForOrder({
   const availableQuantity = reservations.availableQuantityByTicker[ticker] ?? 0;
 
   if (quantity > availableQuantity) {
-    throw new Error("Quantidade disponivel insuficiente.");
+    throw new Error("Quantidade disponível insuficiente.");
   }
 }
 

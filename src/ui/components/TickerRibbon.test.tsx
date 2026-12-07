@@ -28,6 +28,6 @@ describe("TickerRibbon", () => {
   it("labels the strip as synthetic quotes for accessibility", () => {
     const markup = renderToStaticMarkup(<TickerRibbon items={items} />);
 
-    expect(markup).toContain('aria-label="Fita de cotacoes sinteticas"');
+    expect(markup).toContain('aria-label="Fita de cotações sintéticas"');
   });
 });

@@ -30,7 +30,7 @@ describe("buildMonteCarloHistogramOption", () => {
     const [series] = Array.isArray(option.series) ? option.series : [];
 
     expect(series).toMatchObject({
-      name: "Simulacoes",
+      name: "Simulações",
       type: "bar",
       data: [
         [-250, 3],

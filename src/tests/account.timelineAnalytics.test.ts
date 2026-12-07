@@ -93,7 +93,7 @@ function makePosition(overrides: Partial<SimulatedPosition> & { ticker: string }
 }
 
 describe("buildTimelineAnalytics", () => {
-  it("acumula preco medio em compras e realiza venda parcial contra a base", () => {
+  it("acumula preço médio em compras e realiza venda parcial contra a base", () => {
     const analytics = buildTimelineAnalytics({
       events: [
         tradeEvent({ day: 1, side: "buy", quantity: 100, price: 10 }),
@@ -119,7 +119,7 @@ describe("buildTimelineAnalytics", () => {
     expect(analytics.highlights.totalRealizedResult).toBe(150);
   });
 
-  it("cruza zero realizando a parcela fechada e reabrindo base no preco do negocio", () => {
+  it("cruza zero realizando a parcela fechada e reabrindo base no preço do negocio", () => {
     const analytics = buildTimelineAnalytics({
       events: [
         tradeEvent({ day: 1, optionContractId: "opt-1", side: "buy", quantity: 1, price: 5 }),
@@ -136,7 +136,7 @@ describe("buildTimelineAnalytics", () => {
     expect(option?.optionType).toBe("call");
   });
 
-  it("expiracao sem valor realiza o premio: perda do comprador e ganho do vendedor", () => {
+  it("expiracao sem valor realiza o prêmio: perda do comprador e ganho do vendedor", () => {
     const analytics = buildTimelineAnalytics({
       events: [
         tradeEvent({ day: 1, optionContractId: "opt-long", side: "buy", quantity: 2, price: 3 }),
@@ -166,7 +166,7 @@ describe("buildTimelineAnalytics", () => {
     expect(analytics.highlights.worstRealized?.eventId).toBe("exp-long");
   });
 
-  it("exercicio fecha a opcao pelo premio e entrega o subjacente ao strike", () => {
+  it("exercício fecha a opção pelo prêmio e entrega o subjacente ao strike", () => {
     const analytics = buildTimelineAnalytics({
       events: [
         tradeEvent({ day: 1, optionContractId: "opt-1", side: "buy", quantity: 100, price: 5 }),
@@ -199,7 +199,7 @@ describe("buildTimelineAnalytics", () => {
     expect(analytics.highlights.exercisedCount).toBe(1);
   });
 
-  it("exercicio de put longa vende o subjacente ao strike realizando contra a base da acao", () => {
+  it("exercício de put longa vende o subjacente ao strike realizando contra a base da ação", () => {
     const analytics = buildTimelineAnalytics({
       events: [
         tradeEvent({ day: 1, ticker: "PETR4", side: "buy", quantity: 100, price: 30 }),
@@ -261,7 +261,7 @@ describe("buildTimelineAnalytics", () => {
     expect(analytics.instruments[0]?.boughtQuantity).toBe(10);
   });
 
-  it("opcao sem contrato resolvivel usa o id como codigo e tipo nulo", () => {
+  it("opção sem contrato resolvivel usa o id como código e tipo nulo", () => {
     const analytics = buildTimelineAnalytics({
       events: [tradeEvent({ day: 1, optionContractId: "ghost", side: "buy", quantity: 1, price: 2 })],
       contracts: [],
@@ -273,7 +273,7 @@ describe("buildTimelineAnalytics", () => {
     expect(option?.optionType).toBeNull();
   });
 
-  it("nao conta exercicio ou expiracao com metadata invalida", () => {
+  it("não conta exercício ou expiracao com metadata inválida", () => {
     const analytics = buildTimelineAnalytics({
       events: [
         makeEvent({ day: 30, kind: "option_exercised", metadata: {} }),

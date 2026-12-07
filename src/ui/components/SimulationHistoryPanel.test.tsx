@@ -101,7 +101,7 @@ const twoTickerViewModel: SimulationHistoryViewModel = {
 };
 
 describe("SimulationHistoryPanel", () => {
-  it("renderiza destaques, resumo e cronologia sem eventos de processo por padrao", async () => {
+  it("renderiza destaques, resumo e cronologia sem eventos de processo por padrão", async () => {
     const mounted = await mount(<SimulationHistoryPanel viewModel={viewModel} />);
     const text = mounted.container.textContent ?? "";
     expect(text).toContain("Resultado realizado");
@@ -140,7 +140,7 @@ describe("SimulationHistoryPanel", () => {
     await mounted.unmount();
   });
 
-  it("filtra por ticker e ignora selecao obsoleta", async () => {
+  it("filtra por ticker e ignora seleção obsoleta", async () => {
     const mounted = await mount(<SimulationHistoryPanel viewModel={twoTickerViewModel} />);
     const select = mounted.container.querySelector("select");
     if (!select) throw new Error("Missing ticker select");

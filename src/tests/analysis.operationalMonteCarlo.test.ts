@@ -20,7 +20,7 @@ const CREATED_AT = "2026-07-17T12:00:00.000Z";
 
 const PETR4: CatalogAsset = {
   ticker: "PETR4",
-  name: "PETR4 sintetica",
+  name: "PETR4 sintética",
   class: "stock",
   sector: "Energia",
   syntheticPrice: 32,
@@ -31,9 +31,9 @@ const PETR4: CatalogAsset = {
 
 const VALE3: CatalogAsset = {
   ticker: "VALE3",
-  name: "VALE3 sintetica",
+  name: "VALE3 sintética",
   class: "stock",
-  sector: "Materiais basicos",
+  sector: "Materiais básicos",
   syntheticPrice: 62,
   volatilityAnnual: 0.34,
   driftAnnual: 0.05,
@@ -42,7 +42,7 @@ const VALE3: CatalogAsset = {
 
 const ITUB4: CatalogAsset = {
   ticker: "ITUB4",
-  name: "ITUB4 sintetica",
+  name: "ITUB4 sintética",
   class: "stock",
   sector: "Financeiro",
   syntheticPrice: 34,
@@ -105,7 +105,7 @@ function optionPosition(
     ticker: contract.code,
     name: contract.code,
     assetClass: contract.type,
-    sector: "Opcoes",
+    sector: "Opções",
     quantity: 2,
     averagePrice: 2,
     lastPrice: 2,
@@ -470,7 +470,7 @@ describe("operational Monte Carlo", () => {
           id: `other-${contract.id}`,
           accountId: "renamed-account",
           simulationId: "renamed-simulation",
-          code: "CODIGO-SEM-EFEITO",
+          code: "CÓDIGO-SEM-EFEITO",
           source: "manual",
           createdAt: "2030-01-03T00:00:00.000Z",
         })),

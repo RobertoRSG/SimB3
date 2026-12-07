@@ -32,9 +32,9 @@ export function AccountOnboarding({
     <section className="account-onboarding" aria-labelledby="account-onboarding-title">
       <div>
         <p className="eyebrow">Simulador operacional</p>
-        <h2 id="account-onboarding-title">Quanto voce quer simular?</h2>
+        <h2 id="account-onboarding-title">Quanto você quer simular?</h2>
         <p className="muted">
-          Defina um capital ficticio para montar uma carteira e testar decisoes sem ordens reais.
+          Defina um capital fictício para montar uma carteira e testar decisões sem ordens reais.
         </p>
       </div>
 
@@ -116,7 +116,7 @@ export function AccountOnboarding({
       </button>
       {onOpenGuideTopic ? (
         <GuideTopicLink topicId="synthetic-market" onOpen={onOpenGuideTopic}>
-          Guia e configuracoes
+          Guia e configurações
         </GuideTopicLink>
       ) : null}
     </section>

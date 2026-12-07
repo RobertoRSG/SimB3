@@ -17,7 +17,7 @@ const CREATED_AT = "2026-07-17T12:00:00.000Z";
 
 const PETR4: CatalogAsset = {
   ticker: "PETR4",
-  name: "PETR4 sintetica",
+  name: "PETR4 sintética",
   class: "stock",
   sector: "Energia",
   syntheticPrice: 32,
@@ -28,9 +28,9 @@ const PETR4: CatalogAsset = {
 
 const VALE3: CatalogAsset = {
   ticker: "VALE3",
-  name: "VALE3 sintetica",
+  name: "VALE3 sintética",
   class: "stock",
-  sector: "Materiais basicos",
+  sector: "Materiais básicos",
   syntheticPrice: 62,
   volatilityAnnual: 0.34,
   driftAnnual: 0.05,
@@ -91,7 +91,7 @@ function optionPosition(
     ticker: optionContract.code,
     name: optionContract.code,
     assetClass: optionContract.type,
-    sector: "Opcoes",
+    sector: "Opções",
     quantity: 2,
     averagePrice: 2,
     lastPrice: 2,

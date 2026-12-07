@@ -3,13 +3,13 @@ import { describe, expect, it } from "vitest";
 import { MainSimulationView } from "./MainSimulationView";
 
 describe("MainSimulationView", () => {
-  it("renders the dominant simulation result area and highlights", () => {
+  it("renders the dominant simulation result área and highlights", () => {
     const markup = renderToStaticMarkup(
       <MainSimulationView
         selectedDay={10}
         onDaySelect={() => undefined}
         chart={{
-          scenarioName: "Crise e recuperacao",
+          scenarioName: "Crise e recuperação",
           pricePath: [{ day: 0, underlyingPrice: 32, volatilityAnnual: 0.28 }],
           portfolioValuations: [{ portfolioId: "portfolio-1", day: 0, value: 3200, pnl: 0 }],
           bestPoint: { portfolioId: "portfolio-1", day: 2, value: 3350, pnl: 150 },
@@ -19,8 +19,8 @@ describe("MainSimulationView", () => {
       />,
     );
 
-    expect(markup).toContain("Evolucao da simulacao");
-    expect(markup).toContain("Crise e recuperacao");
+    expect(markup).toContain("Evolução da simulação");
+    expect(markup).toContain("Crise e recuperação");
     expect(markup).toContain("Ponto final");
     expect(markup).toContain("Melhor ponto");
     expect(markup).toContain("Pior ponto");

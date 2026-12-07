@@ -57,7 +57,7 @@ export function buildOperationalRiskHistogramOption({
     },
     xAxis: {
       type: "value",
-      name: "Patrimonio final",
+      name: "Patrimônio final",
       ...CHART_AXIS_DEFAULTS,
       axisLabel: {
         ...CHART_AXIS_DEFAULTS.axisLabel,
@@ -66,11 +66,11 @@ export function buildOperationalRiskHistogramOption({
     },
     yAxis: {
       type: "value",
-      name: "Trajetorias",
+      name: "Trajetórias",
       ...CHART_AXIS_DEFAULTS,
     },
     series: {
-      name: "Distribuicao final",
+      name: "Distribuição final",
       type: "bar",
       data: bins.map((bin) => [(bin.min + bin.max) / 2, bin.count]),
       itemStyle: { color: CHART_RISK_MEDIAN, opacity: 0.72 },
@@ -123,7 +123,7 @@ export function OperationalRiskHistogram(
       className="operational-risk-histogram"
       data-testid="operational-risk-histogram"
       role="img"
-      aria-label="Distribuicao do patrimonio final projetado"
+      aria-label="Distribuição do patrimônio final projetado"
       ref={chartRef}
     />
   );

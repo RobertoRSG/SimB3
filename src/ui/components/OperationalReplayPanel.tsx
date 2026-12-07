@@ -64,7 +64,7 @@ export function OperationalReplayPanel({
           label="Carteira no dia"
           value={formatCurrency(replay.selectedPortfolioValue)}
         />
-        <ReplayMetric label="Resultado ate o dia" value={formatCurrency(replay.selectedPnl)} />
+        <ReplayMetric label="Resultado até o dia" value={formatCurrency(replay.selectedPnl)} />
         <ReplayMetric
           label="Rentabilidade"
           value={
@@ -92,11 +92,11 @@ export function OperationalReplayPanel({
       </div>
 
       <details className="replay-details">
-        <summary>Ver detalhes da posicao</summary>
+        <summary>Ver detalhes da posição</summary>
         <div className="replay-leg-table" role="table" aria-label="Detalhe das pernas no replay">
           <div className="replay-leg-row replay-leg-header" role="row">
             <span role="columnheader">Ativo</span>
-            <span role="columnheader">Operacao</span>
+            <span role="columnheader">Operação</span>
             <span role="columnheader">Qtd.</span>
             <span role="columnheader">Valor no dia</span>
             <span role="columnheader">PnL da perna</span>
@@ -125,15 +125,15 @@ export function OperationalReplayPanel({
         {replay.exerciseSummary.status === "has-options" ? (
           <div className="replay-exercise-grid">
             <ReplayMetric
-              label="Exercicio teorico"
+              label="Exercício teórico"
               value={formatCurrency(replay.exerciseSummary.exerciseValue)}
             />
             <ReplayMetric
-              label="Encerramento teorico"
+              label="Encerramento teórico"
               value={formatCurrency(replay.exerciseSummary.closeValue)}
             />
             <ReplayMetric
-              label="Diferenca"
+              label="Diferença"
               value={formatCurrency(replay.exerciseSummary.difference)}
             />
           </div>

@@ -14,24 +14,24 @@ export function AdvancedDrawer({
   return (
     <details className="advanced-drawer">
       <summary>
-        <span>Avancado</span>
-        <small>Carteira, tese, cenario completo e calculos tecnicos</small>
+        <span>Avançado</span>
+        <small>Carteira, tese, cenário completo e cálculos técnicos</small>
       </summary>
       <div className="advanced-drawer-grid">
         <section>
-          <h3>Posicao completa</h3>
+          <h3>Posição completa</h3>
           {strategy}
         </section>
         <section>
-          <h3>Cenario completo</h3>
+          <h3>Cenário completo</h3>
           {scenario}
         </section>
         <section>
-          <h3>Tese e validacao</h3>
+          <h3>Tese e validação</h3>
           {thesis}
         </section>
         <section>
-          <h3>Detalhes tecnicos</h3>
+          <h3>Detalhes técnicos</h3>
           {details}
         </section>
       </div>

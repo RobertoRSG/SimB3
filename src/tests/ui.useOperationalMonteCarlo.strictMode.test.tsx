@@ -145,7 +145,7 @@ function Harness({ enabled }: { enabled: boolean }) {
 function buildInput(): OperationalMonteCarloInput {
   const asset = {
     ticker: "PETR4",
-    name: "PETR4 sintetica",
+    name: "PETR4 sintética",
     class: "stock" as const,
     sector: "Energia",
     syntheticPrice: 32,

@@ -46,7 +46,7 @@ const BAND_PRESENTATION: Record<
 };
 
 const PENDING_ORDERS_NOTICE =
-  "As ordens pendentes nao entram nesta projecao; somente saldos e posicoes confirmados sao considerados.";
+  "As ordens pendentes não entram nesta projeção; somente saldos e posições confirmados são considerados.";
 
 export function buildOperationalRiskViewModel(
   state: OperationalAnalysisState,
@@ -76,11 +76,11 @@ export function buildOperationalRiskViewModel(
           endBelow: formatPercent(band.endBelowProbability),
           recovery:
             band.recoveryRate === null
-              ? "Nao observado"
+              ? "Não observado"
               : formatPercent(band.recoveryRate),
           firstTouch:
             band.medianFirstTouchDay === null
-              ? "Nao observado"
+              ? "Não observado"
               : `Dia ${formatDay(band.medianFirstTouchDay)}`,
           tone: presentation.tone,
         };
@@ -141,13 +141,13 @@ function statusLabel(status: OperationalAnalysisState["status"]): string {
 function messageForState(state: OperationalAnalysisState): string | null {
   switch (state.status) {
     case "idle":
-      return "Inicie a analise para projetar o risco da carteira.";
+      return "Inicie a análise para projetar o risco da carteira.";
     case "empty":
       return state.message;
     case "running":
       return state.previous === null
-        ? "Calculando trajetorias da carteira."
-        : "Atualizando a projecao; o resultado anterior permanece visivel.";
+        ? "Calculando trajetórias da carteira."
+        : "Atualizando a projeção; o resultado anterior permanece visível.";
     case "ready":
       return null;
     case "stale":
@@ -164,20 +164,20 @@ function buildTailCards(
     {
       label: "P5 terminal",
       value: formatCurrency(summary.terminal.p5),
-      detail: "Patrimonio final no percentil 5.",
+      detail: "Patrimônio final no percentil 5.",
     },
     {
       label: "Expected shortfall 5%",
       value: formatCurrency(summary.expectedShortfall5),
-      detail: "Resultado medio das 5% piores trajetorias.",
+      detail: "Resultado médio das 5% piores trajetórias.",
     },
     {
-      label: "Patrimonio minimo mediano",
+      label: "Patrimônio mínimo mediano",
       value: formatCurrency(summary.medianMinimumEquity),
-      detail: `Perda mediana no ponto minimo: ${formatCurrency(summary.medianMinimumLoss)}.`,
+      detail: `Perda mediana no ponto mínimo: ${formatCurrency(summary.medianMinimumLoss)}.`,
     },
     {
-      label: "Patrimonio final mediano",
+      label: "Patrimônio final mediano",
       value: formatCurrency(summary.medianFinalEquity),
       detail: `Resultado final mediano: ${formatCurrency(summary.medianFinalResult)}.`,
     },

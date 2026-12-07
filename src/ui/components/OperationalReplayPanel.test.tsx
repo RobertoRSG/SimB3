@@ -22,7 +22,7 @@ const replay: OperationalReplayViewModel = {
   },
   exerciseSummary: {
     status: "has-options",
-    label: "Encerramento teorico acima do exercicio",
+    label: "Encerramento teórico acima do exercício",
     exerciseValue: 0,
     closeValue: -25,
     difference: -25,
@@ -37,14 +37,14 @@ const replay: OperationalReplayViewModel = {
     ],
   },
   markers: [
-    { id: "start", label: "Inicio", day: 0 },
+    { id: "start", label: "Início", day: 0 },
     { id: "worst", label: "Pior ponto", day: 10 },
     { id: "final", label: "Final", day: 30 },
   ],
   legRows: [
     {
       legId: "stock-1",
-      assetLabel: "Acao",
+      assetLabel: "Ação",
       operationLabel: "Compra",
       quantity: 100,
       entryValue: 3200,
@@ -68,7 +68,7 @@ const replay: OperationalReplayViewModel = {
     },
   ],
   reading:
-    "Dia 10: a estrategia mostra resultado negativo no cenario, com o ativo abaixo do strike e 20 dias ate o vencimento mais proximo.",
+    "Dia 10: a estratégia mostra resultado negativo no cenário, com o ativo abaixo do strike e 20 dias até o vencimento mais próximo.",
 };
 
 describe("OperationalReplayPanel", () => {
@@ -85,24 +85,24 @@ describe("OperationalReplayPanel", () => {
     expect(markup).toContain("Navegar no tempo");
     expect(markup).toContain("Ativo no dia");
     expect(markup).toContain("Carteira no dia");
-    expect(markup).toContain("Resultado ate o dia");
+    expect(markup).toContain("Resultado até o dia");
     expect(markup).toContain("Vencimento relevante");
     expect(markup).toContain("R$ 31,00");
     expect(markup).toContain("-R$ 110,00");
     expect(markup).toContain("Abaixo do strike");
     expect(markup).toContain("20 dias");
     expect(markup).toContain('type="range"');
-    expect(markup).toContain("Inicio");
+    expect(markup).toContain("Início");
     expect(markup).toContain("Pior ponto");
     expect(markup).toContain("Final");
     expect(markup).toContain("<details");
-    expect(markup).toContain("Ver detalhes da posicao");
+    expect(markup).toContain("Ver detalhes da posição");
     expect(markup).toContain("Leitura de vencimento");
     expect(markup).toContain("Call");
     expect(markup).toContain("Venda");
     expect(markup).toContain("Replay do dia 10");
     expect(markup).toContain("Navegar no tempo");
-    expect(markup).toContain("Ver detalhes da posicao");
+    expect(markup).toContain("Ver detalhes da posição");
     expect(markup).toContain("Leitura de vencimento");
     expectNoRecommendationLanguage(markup);
   });

@@ -63,7 +63,7 @@ describe("buildOperationalMarketChartOption", () => {
     expect(Array.isArray(option.xAxis) ? option.xAxis : [option.xAxis]).toHaveLength(2);
     expect(Array.isArray(option.yAxis) ? option.yAxis : [option.yAxis]).toHaveLength(2);
     expect(series).toHaveLength(3);
-    expect(series.map((item) => item?.name)).toEqual(["PETR4", "Patrimonio", "Resultado"]);
+    expect(series.map((item) => item?.name)).toEqual(["PETR4", "Patrimônio", "Resultado"]);
     expect(series.map((item) => item?.type)).toEqual(["candlestick", "line", "line"]);
     expect(series[0]?.data).toEqual([
       [31, 32, 30.5, 32.5],
@@ -186,8 +186,8 @@ describe("buildOperationalMarketChartOption", () => {
           fill: "rgba(139, 147, 248, 0.14)",
           ring: "#8b93f8",
           anchor: "high",
-          label: "Cenario alterado",
-          tooltip: "Dia 2 — Cenario alterado.",
+          label: "Cenário alterado",
+          tooltip: "Dia 2 — Cenário alterado.",
           kind: "scenario_changed",
         },
         {
@@ -222,7 +222,7 @@ describe("buildOperationalMarketChartOption", () => {
     expect(candlestick.markPoint?.data).toEqual([
       expect.objectContaining({ name: "Compra no dia zero", xAxis: "1" }),
       expect.objectContaining({ name: "Ordem executada", xAxis: "1" }),
-      expect.objectContaining({ name: "Cenario alterado", xAxis: "2" }),
+      expect.objectContaining({ name: "Cenário alterado", xAxis: "2" }),
       expect.objectContaining({ name: "Compra limitada executada", xAxis: "2" }),
     ]);
     expect(candlestick.markPoint?.data).not.toEqual(
@@ -247,7 +247,7 @@ describe("buildOperationalMarketChartOption", () => {
 
     const text = formatter([
       { seriesName: "PETR4", value: [32, 33, 31.5, 33.5], axisValue: "2" },
-      { seriesName: "Patrimonio", value: 10000, axisValue: "2" },
+      { seriesName: "Patrimônio", value: 10000, axisValue: "2" },
       { seriesName: "Resultado", value: 150, axisValue: "2" },
     ]);
 
@@ -267,7 +267,7 @@ describe("buildOperationalMarketChartOption", () => {
     expect(text).toContain("Máxima: R$ 33,50");
     expect(text).toContain("Mínima: R$ 31,50");
     expect(text).toContain("Fechamento: R$ 33,00");
-    expect(text).toContain("Patrimonio: R$ 10.000,00");
+    expect(text).toContain("Patrimônio: R$ 10.000,00");
   });
 
   it("uses a larger market grid and subtler account grid for cockpit readability", () => {
@@ -282,7 +282,7 @@ describe("buildOperationalMarketChartOption", () => {
   });
 });
 
-describe("marcadores e overlays de opcao", () => {
+describe("marcadores e overlays de opção", () => {
   const overlayViewModel: OperationalMarketViewModel = {
     ...viewModel,
     candles: [
@@ -305,7 +305,7 @@ describe("marcadores e overlays de opcao", () => {
         fill: "#22c55e",
         ring: null,
         anchor: "low",
-        label: "Compra de acao",
+        label: "Compra de ação",
         tooltip: "Dia 1 — Compra de 100 PETR4 a R$ 30,00.",
         kind: "order_executed",
       },
@@ -469,7 +469,7 @@ describe("OperationalMarketChart", () => {
       />,
     );
 
-    expect(markup).toContain("Grafico operacional");
+    expect(markup).toContain("Gráfico operacional");
     expect(markup).toContain("aria-label=\"Ticker\"");
     expect(markup).toContain("<option value=\"PETR4\" selected=\"\">PETR4</option>");
     expect(markup).toContain("Sincronizar ticket");
@@ -570,7 +570,7 @@ describe("OperationalMarketChart", () => {
     expect(historicalMarkup).toContain('class="operational-market-resume-action"');
     expect(historicalMarkup).toContain('class="operational-market-resume-button"');
     expect(historicalMarkup).toContain(
-      'aria-label="Retomar deste dia — retomar simulacao a partir do dia selecionado"',
+      'aria-label="Retomar deste dia — retomar simulação a partir do dia selecionado"',
     );
 
     const stylesSource = readFileSync(new URL("../../styles.css", import.meta.url), "utf8");

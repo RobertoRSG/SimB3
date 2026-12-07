@@ -10,11 +10,11 @@ export function VisualDiagnosticPanel({ diagnostic }: VisualDiagnosticPanelProps
     <section className="panel visual-diagnostic-panel">
       <div className="panel-header">
         <div>
-          <p className="eyebrow">Diagnostico</p>
-          <h2>Desempenho da estrategia</h2>
+          <p className="eyebrow">Diagnóstico</p>
+          <h2>Desempenho da estratégia</h2>
           <p className="muted">
-            Projecoes calculadas por dias corridos. Elas mostram equivalencia matematica, nao
-            previsao de retorno.
+            Projeções calculadas por dias corridos. Elas mostram equivalência matemática, não
+            previsão de retorno.
           </p>
         </div>
         <strong className={`diagnostic-status ${diagnostic.conclusion.status}`}>
@@ -34,7 +34,7 @@ export function VisualDiagnosticPanel({ diagnostic }: VisualDiagnosticPanelProps
           value={formatNullablePercent(diagnostic.annualProjectedReturn)}
         />
         <MetricCard
-          label="Drawdown maximo"
+          label="Drawdown máximo"
           value={formatCurrency(diagnostic.maxDrawdown.amount)}
           detail={
             diagnostic.maxDrawdown.percent === null
@@ -43,9 +43,9 @@ export function VisualDiagnosticPanel({ diagnostic }: VisualDiagnosticPanelProps
           }
         />
         <MetricCard
-          label="Ativos acumulaveis"
+          label="Ativos acumuláveis"
           value={`+${formatNumber(diagnostic.reinvestment.additionalQuantity)}`}
-          detail={`Posicao: ${formatNumber(diagnostic.reinvestment.initialQuantity)} -> ${formatNumber(
+          detail={`Posição: ${formatNumber(diagnostic.reinvestment.initialQuantity)} -> ${formatNumber(
             diagnostic.reinvestment.finalQuantity,
           )}`}
         />
@@ -63,11 +63,11 @@ export function VisualDiagnosticPanel({ diagnostic }: VisualDiagnosticPanelProps
         <section className="analysis-section">
           <h3>Capacidade de reinvestimento</h3>
           <p>
-            Lucro reinvestivel: {formatCurrency(diagnostic.reinvestment.reinvestableProfit)}.
-            Preco de referencia: {formatCurrency(diagnostic.reinvestment.referencePrice)}.
+            Lucro reinvestível: {formatCurrency(diagnostic.reinvestment.reinvestableProfit)}.
+            Preço de referência: {formatCurrency(diagnostic.reinvestment.referencePrice)}.
           </p>
           <p>
-            Caixa restante apos reinvestimento:{" "}
+            Caixa restante após reinvestimento:{" "}
             {formatCurrency(diagnostic.reinvestment.remainingCash)}.
           </p>
         </section>

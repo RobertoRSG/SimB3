@@ -61,7 +61,7 @@ describe("OperationalPayoffChart", () => {
     );
   });
 
-  it("formats one clear scenario tooltip instead of duplicate area-series values", () => {
+  it("formats one clear scenario tooltip instead of duplicate área-series values", () => {
     const option = buildOperationalPayoffChartOption(analysis);
     const tooltip = Array.isArray(option.tooltip) ? option.tooltip[0] : option.tooltip;
     const formatter = tooltip?.formatter as (params: unknown) => string;

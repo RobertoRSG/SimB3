@@ -42,7 +42,7 @@ describe("initial asset prices", () => {
     delete simulation.initialAssetPrices;
     simulation.baseAsset = {
       ticker: "PETR4",
-      name: "PETR4 sintetica",
+      name: "PETR4 sintética",
       initialPrice: 31.25,
     };
 

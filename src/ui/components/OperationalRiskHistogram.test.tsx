@@ -14,10 +14,10 @@ describe("buildOperationalRiskHistogramOption", () => {
     const yAxis = Array.isArray(option.yAxis) ? option.yAxis[0] : option.yAxis;
     const series = Array.isArray(option.series) ? option.series[0] : option.series;
 
-    expect(xAxis).toMatchObject({ type: "value", name: "Patrimonio final" });
-    expect(yAxis).toMatchObject({ type: "value", name: "Trajetorias" });
+    expect(xAxis).toMatchObject({ type: "value", name: "Patrimônio final" });
+    expect(yAxis).toMatchObject({ type: "value", name: "Trajetórias" });
     expect(series).toMatchObject({
-      name: "Distribuicao final",
+      name: "Distribuição final",
       type: "bar",
       data: [
         [80_000, 11],

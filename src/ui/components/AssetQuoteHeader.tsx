@@ -52,11 +52,11 @@ export function AssetQuoteHeader({
       </div>
       <dl className="asset-quote-stats">
         <div>
-          <dt>Minimo</dt>
+          <dt>Mínimo</dt>
           <dd>{dayLow}</dd>
         </div>
         <div>
-          <dt>Maximo</dt>
+          <dt>Máximo</dt>
           <dd>{dayHigh}</dd>
         </div>
         <div>
@@ -70,7 +70,7 @@ export function AssetQuoteHeader({
       </dl>
       {onOpenGuideTopic ? (
         <GuideTopicLink topicId="synthetic-book-volume" onOpen={onOpenGuideTopic}>
-          Entenda cotacao e livro sinteticos
+          Entenda cotação e livro sintéticos
         </GuideTopicLink>
       ) : null}
     </div>

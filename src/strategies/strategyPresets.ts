@@ -3,9 +3,9 @@ import type { StrategyPreset } from "./strategyPresetTypes";
 export const STRATEGY_PRESETS: readonly StrategyPreset[] = Object.freeze([
   {
     id: "long-stock",
-    name: "Compra simples de acao",
-    objective: "Estudar exposicao direta ao movimento do ativo.",
-    warning: "Nao ha protecao teorica contra queda do ativo.",
+    name: "Compra simples de ação",
+    objective: "Estudar exposição direta ao movimento do ativo.",
+    warning: "Não há proteção teórica contra queda do ativo.",
     legs: [
       {
         assetClass: "stock",
@@ -21,8 +21,8 @@ export const STRATEGY_PRESETS: readonly StrategyPreset[] = Object.freeze([
   {
     id: "covered-call",
     name: "Venda coberta",
-    objective: "Estudar alta moderada com recebimento de premio e ganho limitado.",
-    warning: "Pode limitar ganhos acima do strike e nao elimina risco de queda do ativo.",
+    objective: "Estudar alta moderada com recebimento de prêmio e ganho limitado.",
+    warning: "Pode limitar ganhos acima do strike e não elimina risco de queda do ativo.",
     legs: [
       {
         assetClass: "stock",
@@ -47,8 +47,8 @@ export const STRATEGY_PRESETS: readonly StrategyPreset[] = Object.freeze([
   {
     id: "protective-put",
     name: "Put protetora",
-    objective: "Estudar compra de ativo com protecao teorica em queda.",
-    warning: "A protecao tem custo de premio e pode reduzir o resultado em alta.",
+    objective: "Estudar compra de ativo com proteção teórica em queda.",
+    warning: "A proteção tem custo de prêmio e pode reduzir o resultado em alta.",
     legs: [
       {
         assetClass: "stock",
@@ -73,7 +73,7 @@ export const STRATEGY_PRESETS: readonly StrategyPreset[] = Object.freeze([
   {
     id: "collar",
     name: "Collar",
-    objective: "Estudar protecao parcial em queda com ganho limitado em alta.",
+    objective: "Estudar proteção parcial em queda com ganho limitado em alta.",
     warning: "A estrutura limita ganhos acima da call vendida e depende dos strikes escolhidos.",
     legs: [
       {
@@ -109,7 +109,7 @@ export const STRATEGY_PRESETS: readonly StrategyPreset[] = Object.freeze([
     id: "bull-call-spread",
     name: "Trava de alta com call",
     objective: "Estudar alta limitada usando compra e venda de calls.",
-    warning: "Ganho e perda tendem a ser limitados, mas dependem dos premios teoricos.",
+    warning: "Ganho e perda tendem a ser limitados, mas dependem dos prêmios teóricos.",
     legs: [
       {
         assetClass: "call",
@@ -135,7 +135,7 @@ export const STRATEGY_PRESETS: readonly StrategyPreset[] = Object.freeze([
     id: "bear-put-spread",
     name: "Trava de baixa com put",
     objective: "Estudar queda limitada usando compra e venda de puts.",
-    warning: "Ganho e perda tendem a ser limitados, mas dependem dos premios teoricos.",
+    warning: "Ganho e perda tendem a ser limitados, mas dependem dos prêmios teóricos.",
     legs: [
       {
         assetClass: "put",

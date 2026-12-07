@@ -34,13 +34,13 @@ describe("OperationalTimelinePanel", () => {
     );
 
     expect(markup).toContain("Timeline operacional");
-    expect(markup).not.toContain("Avancar tempo");
+    expect(markup).not.toContain("Avançar tempo");
     expect(markup).not.toContain("<input");
-    expect(markup).not.toContain("Avancar</button>");
+    expect(markup).not.toContain("Avançar</button>");
     expect(markup).toContain("Capital inicial definido");
   });
 
-  it("mostra o botao Expandir quando onExpand e informado e dispara o callback", async () => {
+  it("mostra o botão Expandir quando onExpand e informado e dispara o callback", async () => {
     let expanded = 0;
     const mounted = await mount(
       <OperationalTimelinePanel
@@ -61,7 +61,7 @@ describe("OperationalTimelinePanel", () => {
     await mounted.unmount();
   });
 
-  it("nao mostra o botao Expandir sem onExpand", async () => {
+  it("não mostra o botão Expandir sem onExpand", async () => {
     const mounted = await mount(<OperationalTimelinePanel viewModel={{ events: [] }} />);
     const button = [...mounted.container.querySelectorAll("button")].find(
       (item) => item.textContent === "Expandir",

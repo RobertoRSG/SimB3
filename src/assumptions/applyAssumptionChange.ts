@@ -202,7 +202,7 @@ export function applyAssumptionChange(
     day: confirmedDay,
     kind: "assumptions_changed",
     label: "Premissas alteradas",
-    detail: `Premissas alteradas com vigencia a partir do dia ${effectiveFromDay}: ${changedFields
+    detail: `Premissas alteradas com vigência a partir do dia ${effectiveFromDay}: ${changedFields
       .map((field) => `${field.label}: ${formatPercent(field.previous)} -> ${formatPercent(field.next)}`)
       .join("; ")}.`,
     cashImpact: 0,

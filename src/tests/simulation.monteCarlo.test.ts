@@ -5,7 +5,7 @@ import { runMonteCarloSimulation } from "../simulation/monteCarlo";
 const stockOnlyPortfolio: Portfolio = {
   id: "portfolio-stock",
   simulationId: "simulation-1",
-  name: "Acao",
+  name: "Ação",
   createdAt: "2026-05-26T00:00:00.000Z",
   updatedAt: "2026-05-26T00:00:00.000Z",
   legs: [

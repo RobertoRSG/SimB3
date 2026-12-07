@@ -67,7 +67,7 @@ export function OptionOrderTicket({
         {onOpenGuideTopic ? (
           <div>
             <GuideTopicLink topicId="option-intrinsic-time-value" onOpen={onOpenGuideTopic}>
-              Entenda valor intrinseco e temporal
+              Entenda valor intrínseco e temporal
             </GuideTopicLink>
           </div>
         ) : null}

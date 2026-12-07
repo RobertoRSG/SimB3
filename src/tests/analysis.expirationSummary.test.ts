@@ -41,7 +41,7 @@ describe("buildExpirationSummary", () => {
       optionLegCount: 0,
       soldOptionCount: 0,
       exerciseVsCloseText: null,
-      summaryText: "A carteira nao possui opcoes; vencimento e exercicio nao afetam esta estrutura.",
+      summaryText: "A carteira não possui opções; vencimento e exercício não afetam esta estrutura.",
     });
   });
 
@@ -68,9 +68,9 @@ describe("buildExpirationSummary", () => {
       optionLegCount: 2,
       soldOptionCount: 1,
       exerciseVsCloseText:
-        "No ponto temporal atual, o encerramento teorico esta R$ 30,00 acima do exercicio teorico.",
+        "No ponto temporal atual, o encerramento teórico está R$ 30,00 acima do exercício teórico.",
       summaryText:
-        "A carteira possui 2 opcoes, com vencimento mais proximo em 30 dias. Ha 1 opcao vendida que pode gerar obrigacao teorica se ficar dentro do dinheiro.",
+        "A carteira possui 2 opções, com vencimento mais próximo em 30 dias. Há 1 opção vendida que pode gerar obrigação teórica se ficar dentro do dinheiro.",
     });
   });
 
@@ -87,7 +87,7 @@ describe("buildExpirationSummary", () => {
     );
 
     expect(summary.exerciseVsCloseText).toBe(
-      "No ponto temporal atual, encerramento teorico e exercicio teorico estao equivalentes.",
+      "No ponto temporal atual, encerramento teórico e exercício teórico estão equivalentes.",
     );
   });
 

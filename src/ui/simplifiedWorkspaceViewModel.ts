@@ -98,7 +98,7 @@ export function buildSimplifiedWorkspaceViewModel({
       strategyName: portfolio.name,
       scenarioName: study.scenario.title,
       durationDays: simulation.durationDays,
-      dataStatus: "Simulacao local com dados sinteticos",
+      dataStatus: "Simulação local com dados sintéticos",
     },
     metrics: {
       totalResult: study.diagnostic.totalResult,
@@ -136,20 +136,20 @@ export function buildSimplifiedWorkspaceViewModel({
 
 function buildInsightTitle(totalResult: number): string {
   if (totalResult > 0) {
-    return "Resultado positivo neste cenario";
+    return "Resultado positivo neste cenário";
   }
 
   if (totalResult < 0) {
-    return "Resultado negativo neste cenario";
+    return "Resultado negativo neste cenário";
   }
 
-  return "Resultado neutro neste cenario";
+  return "Resultado neutro neste cenário";
 }
 
 function toPositionRow(leg: Leg): SimplifiedPositionRow {
   const isOption = leg.assetClass === "call" || leg.assetClass === "put";
   const assetLabelByClass: Record<Leg["assetClass"], string> = {
-    stock: "Acao",
+    stock: "Ação",
     etf: "ETF",
     call: "Call",
     put: "Put",
@@ -163,9 +163,9 @@ function toPositionRow(leg: Leg): SimplifiedPositionRow {
     usedPrice: leg.manualPriceOverride ?? leg.entryPrice,
     usedPriceLabel: isOption
       ? leg.side === "buy"
-        ? "Premio pago"
-        : "Premio recebido"
-      : "Preco usado",
+        ? "Prêmio pago"
+        : "Prêmio recebido"
+      : "Preço usado",
     strike: leg.strike,
     expirationDays: leg.expirationDays,
     volatility: leg.volatility,

@@ -50,7 +50,7 @@ function optionPosition(overrides: Partial<SimulatedPosition> = {}): SimulatedPo
     ticker: c.code,
     name: c.code,
     assetClass: c.type,
-    sector: "Opcoes",
+    sector: "Opções",
     quantity: 2,
     averagePrice: 2,
     lastPrice: 2,
@@ -71,7 +71,7 @@ function spotPosition(overrides: Partial<SimulatedPosition> = {}): SimulatedPosi
     id: "spot-position",
     accountId: "account-1",
     ticker: "PETR4",
-    name: "PETR4 sintetica",
+    name: "PETR4 sintética",
     assetClass: "stock",
     sector: "Energia",
     quantity: 10,
@@ -111,7 +111,7 @@ function quote(overrides: Partial<OptionQuote> = {}): OptionQuote {
 
 const asset: CatalogAsset = {
   ticker: "PETR4",
-  name: "PETR4 sintetica",
+  name: "PETR4 sintética",
   class: "stock",
   sector: "Energia",
   syntheticPrice: 32,

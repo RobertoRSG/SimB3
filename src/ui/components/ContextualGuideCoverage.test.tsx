@@ -139,7 +139,7 @@ const account: OperationalAccountViewModel = {
   positions: [{
     id: "position-1",
     ticker: "PETR4",
-    name: "PETR4 sintetica",
+    name: "PETR4 sintética",
     sector: "Energia",
     quantity: "100,00",
     averagePrice: "R$ 32,00",
@@ -166,7 +166,7 @@ function renderV2Workspace(onOpenGuideTopic: OpenGuideTopic): ReactNode {
       orderQuantity="100"
       orderPrice="32"
       checkpointName=""
-      marketChart={<p>Grafico</p>}
+      marketChart={<p>Gráfico</p>}
       playbackControls={<p>Playback</p>}
       analysisMode="market"
       onAnalysisModeChange={() => {}}
@@ -175,8 +175,8 @@ function renderV2Workspace(onOpenGuideTopic: OpenGuideTopic): ReactNode {
       watchlistRows={[]}
       quoteBoard={{
         ticker: "PETR4",
-        name: "PETR4 sintetica",
-        exchange: "B3 sintetica",
+        name: "PETR4 sintética",
+        exchange: "B3 sintética",
         price: "R$ 32,00",
         changePercent: "+0,00%",
         positive: true,
@@ -213,7 +213,7 @@ function renderV2Workspace(onOpenGuideTopic: OpenGuideTopic): ReactNode {
 }
 
 const strategyAnalysis: StrategyAnalysis = {
-  summary: "Leitura sintetica.",
+  summary: "Leitura sintética.",
   metrics: {
     initialCost: 3200,
     payoffAtCurrentPrice: 0,
@@ -222,17 +222,17 @@ const strategyAnalysis: StrategyAnalysis = {
     breakevens: [32],
     riskProfile: "unlimited",
   },
-  zones: { profit: ["Acima"], loss: ["Abaixo"], neutral: ["Equilibrio"] },
+  zones: { profit: ["Acima"], loss: ["Abaixo"], neutral: ["Equilíbrio"] },
   expirationSummary: {
     hasOptions: false,
     nearestExpirationDays: null,
     optionLegCount: 0,
     soldOptionCount: 0,
     exerciseVsCloseText: null,
-    summaryText: "Sem opcoes.",
+    summaryText: "Sem opções.",
   },
-  warnings: ["Estudo sintetico."],
-  suggestedAppActions: ["Compare cenarios no app."],
+  warnings: ["Estudo sintético."],
+  suggestedAppActions: ["Compare cenários no app."],
 };
 
 const mainChart = {
@@ -256,15 +256,15 @@ const replay: OperationalReplayViewModel = {
   relevantStrike: null,
   exerciseSummary: {
     status: "no-options",
-    label: "Sem opcoes.",
+    label: "Sem opções.",
     exerciseValue: 0,
     closeValue: 0,
     difference: 0,
     rows: [],
   },
-  markers: [{ id: "start", label: "Inicio", day: 0 }],
+  markers: [{ id: "start", label: "Início", day: 0 }],
   legRows: [],
-  reading: "Inicio da simulacao.",
+  reading: "Inicio da simulação.",
 };
 
 const savedRun: SimulationRun = {

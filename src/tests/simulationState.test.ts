@@ -157,7 +157,7 @@ describe("removeSimulationFromProjectState", () => {
           day: 0,
           kind: "account_created",
           label: "Capital inicial definido",
-          detail: "Saldo inicial da primeira simulacao.",
+          detail: "Saldo inicial da primeira simulação.",
           cashImpact: 50000,
           portfolioValueAfter: 50000,
           createdAt: "2026-06-08T12:02:00.000Z",
@@ -170,7 +170,7 @@ describe("removeSimulationFromProjectState", () => {
           day: 0,
           kind: "account_created",
           label: "Capital inicial definido",
-          detail: "Saldo inicial da segunda simulacao.",
+          detail: "Saldo inicial da segunda simulação.",
           cashImpact: 60000,
           portfolioValueAfter: 60000,
           createdAt: "2026-06-08T12:07:00.000Z",
@@ -183,7 +183,7 @@ describe("removeSimulationFromProjectState", () => {
           simulationId: "simulation-first",
           accountId: "account-first",
           day: 0,
-          name: "Inicio",
+          name: "Início",
           cashBalance: 50000,
           equity: 50000,
           positionsValue: 0,
@@ -195,7 +195,7 @@ describe("removeSimulationFromProjectState", () => {
           simulationId: "simulation-second",
           accountId: "account-second",
           day: 0,
-          name: "Inicio",
+          name: "Início",
           cashBalance: 60000,
           equity: 60000,
           positionsValue: 0,
@@ -380,6 +380,6 @@ describe("removeSimulationFromProjectState", () => {
 
     expect(() =>
       removeSimulationFromProjectState(singleStudyProject, "simulation-first"),
-    ).toThrow("Nao e possivel remover o ultimo estudo.");
+    ).toThrow("Não é possível remover o último estudo.");
   });
 });

@@ -20,7 +20,7 @@ export function OrderBookLadder({
   }));
 
   return (
-    <section className="order-book-ladder" aria-label="Livro de ofertas sintetico">
+    <section className="order-book-ladder" aria-label="Livro de ofertas sintético">
       <div className="order-book-depth" aria-hidden="true">
         <div className="order-book-depth-bid">{bidDepthPercent}%</div>
         <div className="order-book-depth-ask">{askDepthPercent}%</div>

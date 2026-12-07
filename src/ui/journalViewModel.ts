@@ -59,7 +59,7 @@ export function createRunSavedJournalEntry({
   now,
   id,
 }: CreateRunSavedJournalEntryInput): JournalEntry {
-  const scenarioName = getStringParameter(run, "scenarioName") ?? "Execucao temporal";
+  const scenarioName = getStringParameter(run, "scenarioName") ?? "Execução temporal";
   const portfolioNames = getPortfolioNames(run);
   const portfolioSuffix = portfolioNames.length > 0 ? ` (${portfolioNames.join(", ")}).` : ".";
 
@@ -68,7 +68,7 @@ export function createRunSavedJournalEntry({
     simulationId,
     createdAt: now.toISOString(),
     kind: "system",
-    content: `Execucao temporal salva: ${scenarioName}${portfolioSuffix}`,
+    content: `Execução temporal salva: ${scenarioName}${portfolioSuffix}`,
   };
 }
 
@@ -87,7 +87,7 @@ export function createDecisionJournalEntry({
     createdAt: now.toISOString(),
     kind: "decision",
     content: [
-      `Decisao de estudo: ${decisionLabel}`,
+      `Decisão de estudo: ${decisionLabel}`,
       `Carteira: ${portfolioName}`,
       `Resumo: ${validationSummary}`,
       `Motivo: ${reason.trim()}`,
@@ -115,7 +115,7 @@ function getKindLabel(kind: JournalEntry["kind"]): string {
   const labels: Record<JournalEntry["kind"], string> = {
     note: "Nota",
     system: "Sistema",
-    decision: "Decisao",
+    decision: "Decisão",
     exercise: "Leitura de vencimento",
     close: "Encerramento",
   };

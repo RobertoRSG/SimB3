@@ -23,21 +23,21 @@ describe("AccountSummaryCard", () => {
     expect(markup).toContain("account-equity-result");
   });
 
-  it("mostra o saldo disponivel como numero principal", () => {
+  it("mostra o saldo disponível como numero principal", () => {
     const markup = renderToStaticMarkup(<AccountSummaryCard viewModel={viewModel} />);
 
     expect(markup).toContain("account-summary-card");
-    expect(markup).toContain("Saldo disponivel");
+    expect(markup).toContain("Saldo disponível");
     expect(markup).toContain("account-summary-hero");
     expect(markup).toContain("R$ 46.800,00");
   });
 
-  it("mostra capital inicial, patrimonio e resultado com tom", () => {
+  it("mostra capital inicial, patrimônio e resultado com tom", () => {
     const markup = renderToStaticMarkup(<AccountSummaryCard viewModel={viewModel} />);
 
     expect(markup).toContain("Capital inicial");
     expect(markup).toContain("R$ 50.000,00");
-    expect(markup).toContain("Patrimonio");
+    expect(markup).toContain("Patrimônio");
     expect(markup).toContain("R$ 50.096,00");
     expect(markup).toContain("Resultado");
     expect(markup).toContain("account-summary-result is-positive");

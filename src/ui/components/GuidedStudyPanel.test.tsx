@@ -4,20 +4,20 @@ import type { StudyViewModel } from "../studyViewModel";
 import { GuidedStudyPanel } from "./GuidedStudyPanel";
 
 const study = {
-  studyName: "Estudo PETR4 sintetica",
+  studyName: "Estudo PETR4 sintética",
   strategyName: "Carteira teste",
   scenario: {
     scenarioId: "scenario-crisis_recovery",
     title: "Choque de mercado tipo Covid",
-    context: "Ambiente inspirado em queda forte seguida de recuperacao parcial.",
-    expectedBehavior: "Preco cai com forca, volatilidade sobe e o caminho tenta se recuperar.",
-    marketBehavior: "Preco cai com forca, volatilidade sobe e o caminho tenta se recuperar.",
-    volatilityRead: "Volatilidade sobe no estresse e ajuda a revelar drawdown teorico.",
+    context: "Ambiente inspirado em queda forte seguida de recuperação parcial.",
+    expectedBehavior: "Preço cai com força, volatilidade sobe e o caminho tenta se recuperar.",
+    marketBehavior: "Preço cai com força, volatilidade sobe e o caminho tenta se recuperar.",
+    volatilityRead: "Volatilidade sobe no estresse e ajuda a revelar drawdown teórico.",
     usefulFor: "Testar drawdown.",
-    eventMarker: "Choque negativo no inicio do periodo.",
-    disclaimer: "Cenario sintetico inspirado em contextos reais. Nao usa dados historicos reais nesta versao.",
+    eventMarker: "Choque negativo no início do período.",
+    disclaimer: "Cenário sintético inspirado em contextos reais. Não usa dados históricos reais nesta versão.",
   },
-  syntheticWarning: "Cenario sintetico inspirado em contextos reais. Nao usa dados historicos reais nesta versao.",
+  syntheticWarning: "Cenário sintético inspirado em contextos reais. Não usa dados históricos reais nesta versão.",
   diagnostic: {
     totalResult: 320,
     returnPercent: 0.1,
@@ -36,8 +36,8 @@ const study = {
     },
     conclusion: {
       status: "validated",
-      title: "Validada no cenario",
-      interpretation: "A estrategia gerou retorno positivo.",
+      title: "Validada no cenário",
+      interpretation: "A estratégia gerou retorno positivo.",
       recommendedStudyAction: "continue_study",
     },
   },
@@ -49,10 +49,10 @@ describe("GuidedStudyPanel", () => {
   it("summarizes the study, scenario, conclusion, and synthetic warning", () => {
     const markup = renderToStaticMarkup(<GuidedStudyPanel study={study} />);
 
-    expect(markup).toContain("Estudo PETR4 sintetica");
+    expect(markup).toContain("Estudo PETR4 sintética");
     expect(markup).toContain("Carteira teste");
     expect(markup).toContain("Choque de mercado tipo Covid");
-    expect(markup).toContain("Validada no cenario");
-    expect(markup).toContain("Nao usa dados historicos reais");
+    expect(markup).toContain("Validada no cenário");
+    expect(markup).toContain("Não usa dados históricos reais");
   });
 });

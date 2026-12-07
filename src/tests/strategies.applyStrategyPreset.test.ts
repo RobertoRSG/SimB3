@@ -8,7 +8,7 @@ const simulation: Simulation = {
   name: "Estudo",
   createdAt: "2026-05-12T00:00:00.000Z",
   updatedAt: "2026-05-12T00:00:00.000Z",
-  baseAsset: { ticker: "PETR4", name: "PETR4 sintetica", initialPrice: 32 },
+  baseAsset: { ticker: "PETR4", name: "PETR4 sintética", initialPrice: 32 },
   durationDays: 30,
   riskFreeRate: 0.105,
   defaultVolatility: 0.31,

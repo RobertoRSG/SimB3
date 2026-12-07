@@ -30,7 +30,7 @@ export function ChartPanelChrome({
     <div className="chart-panel-chrome">
       <div className="chart-panel-chrome-header">
         <strong className="chart-panel-ticker">{ticker}</strong>
-        <div className="chart-range-pills" role="group" aria-label="Janela de dias do grafico">
+        <div className="chart-range-pills" role="group" aria-label="Janela de dias do gráfico">
           {CHART_RANGE_OPTIONS.map((option) => (
             <button
               type="button"

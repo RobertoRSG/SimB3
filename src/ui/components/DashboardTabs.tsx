@@ -16,8 +16,8 @@ interface DashboardTabsProps {
 
 export function DashboardTabs({ activeTab, tabs, onChange, children }: DashboardTabsProps) {
   return (
-    <section className="dashboard" aria-label="Dashboard da simulacao">
-      <div className="dashboard-tabs" role="tablist" aria-label="Visualizacoes do dashboard">
+    <section className="dashboard" aria-label="Dashboard da simulação">
+      <div className="dashboard-tabs" role="tablist" aria-label="Visualizações do dashboard">
         {tabs.map((tab) => {
           const tabId = `dashboard-tab-${tab.id}`;
           const panelId = `dashboard-panel-${tab.id}`;
