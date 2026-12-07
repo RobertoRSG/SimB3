@@ -7,7 +7,7 @@ export function SimulationDayIndicator({ currentDay, endDay }: SimulationDayIndi
   if (endDay === null || endDay <= 0) {
     return (
       <div className="simulation-day-indicator">
-        <span>Dia da simulacao</span>
+        <span>Dia da simulação</span>
         <strong>Dia {currentDay}</strong>
       </div>
     );
@@ -17,7 +17,7 @@ export function SimulationDayIndicator({ currentDay, endDay }: SimulationDayIndi
 
   return (
     <div className="simulation-day-indicator">
-      <span>Dia da simulacao</span>
+      <span>Dia da simulação</span>
       <strong>
         {currentDay} <small>/ {endDay}</small>
       </strong>

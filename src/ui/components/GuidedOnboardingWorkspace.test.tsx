@@ -36,6 +36,6 @@ describe("GuidedOnboardingWorkspace", () => {
     expect(markup).toContain('value="17061"');
     expect(markup).toContain("Gerar segmento");
     expect(markup).not.toContain("Risco da carteira");
-    expect(markup).not.toContain("Opcoes");
+    expect(markup).not.toContain("Opções");
   });
 });

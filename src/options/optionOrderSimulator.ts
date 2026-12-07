@@ -395,7 +395,7 @@ function createOptionOrderEvent(
     accountId: account.id,
     day: account.currentDay,
     kind: "order_executed",
-    label: order.side === "buy" ? "Compra de opcao executada" : "Venda de opcao executada",
+    label: order.side === "buy" ? "Compra de opção executada" : "Venda de opção executada",
     detail: `${order.side === "buy" ? "Compra" : "Venda"} de ${order.quantity} ${order.ticker} a ${order.price.toFixed(2)}.`,
     cashImpact,
     portfolioValueAfter: calculateAccountEquity(account),

@@ -117,7 +117,7 @@ export function SimulatedOrderTicket({
       </label>
 
       <label className="ticket-field">
-        {orderKind === "limit" ? "Preco limite" : "Fechamento confirmado"}
+        {orderKind === "limit" ? "Preço limite" : "Fechamento confirmado"}
         <input
           value={price}
           inputMode="decimal"

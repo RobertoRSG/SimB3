@@ -33,7 +33,7 @@ function createPosition(
     id: "position-1",
     accountId: "account-1",
     ticker: "PETR4",
-    name: "PETR4 sintetica",
+    name: "PETR4 sintética",
     assetClass: "stock",
     sector: "Energia",
     quantity: 1,
@@ -59,7 +59,7 @@ function createCheckpoint(
     simulationId: "simulation-1",
     accountId: "account-1",
     day: 0,
-    name: "Inicio",
+    name: "Início",
     cashBalance: 50000,
     equity: 50000,
     positionsValue: 0,
@@ -77,7 +77,7 @@ describe("account checkpoint", () => {
       positions: [
         createPosition({
           ticker: "PETR4",
-          name: "PETR4 sintetica",
+          name: "PETR4 sintética",
           quantity: 1000,
           lastPrice: 35,
         }),

@@ -24,7 +24,7 @@ describe("buildPositionExposureViewModel", () => {
       entryPrice: 0.2,
       expirationDays: 15,
     };
-    const portfolio = createPortfolio("sim-1", "Acao protegida", [stock, soldCall, boughtPut]);
+    const portfolio = createPortfolio("sim-1", "Ação protegida", [stock, soldCall, boughtPut]);
 
     const viewModel = buildPositionExposureViewModel(portfolio);
 
@@ -73,7 +73,7 @@ describe("buildPositionExposureViewModel", () => {
       manualPriceOverride: 0.275,
       expirationDays: 45,
     };
-    const portfolio = createPortfolio("sim-1", "Exposicao mista", [
+    const portfolio = createPortfolio("sim-1", "Exposição mista", [
       soldStock,
       boughtEtf,
       soldPut,
@@ -102,7 +102,7 @@ describe("buildPositionExposureViewModel", () => {
       theoreticalPrice: 1.25,
       manualPriceOverride: null,
     };
-    const portfolio = createPortfolio("sim-1", "Call teorica", [boughtCall]);
+    const portfolio = createPortfolio("sim-1", "Call teórica", [boughtCall]);
 
     const viewModel = buildPositionExposureViewModel(portfolio);
 

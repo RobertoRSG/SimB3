@@ -10,7 +10,7 @@ const simulation: Simulation = {
   updatedAt: "2026-05-22T00:00:00.000Z",
   baseAsset: {
     ticker: "PETR4",
-    name: "PETR4 sintetica",
+    name: "PETR4 sintética",
     initialPrice: 32,
   },
   durationDays: 30,
@@ -25,7 +25,7 @@ const simulation: Simulation = {
 const portfolio: Portfolio = {
   id: "portfolio-1",
   simulationId: "simulation-1",
-  name: "Acao + call vendida",
+  name: "Ação + call vendida",
   createdAt: "2026-05-22T00:00:00.000Z",
   updatedAt: "2026-05-22T00:00:00.000Z",
   legs: [
@@ -112,7 +112,7 @@ describe("buildOperationalReplay", () => {
     });
 
     expect(replay.markers).toEqual([
-      { id: "start", label: "Inicio", day: 0 },
+      { id: "start", label: "Início", day: 0 },
       { id: "worst", label: "Pior ponto", day: 10 },
       { id: "final", label: "Final", day: 30 },
     ]);
@@ -129,7 +129,7 @@ describe("buildOperationalReplay", () => {
 
     expect(replay.legRows).toHaveLength(2);
     expect(replay.legRows[0]).toMatchObject({
-      assetLabel: "Acao",
+      assetLabel: "Ação",
       operationLabel: "Compra",
       quantity: 100,
       entryValue: 3200,

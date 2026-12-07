@@ -21,7 +21,7 @@ describe("synthetic trading calendar", () => {
     expect(buildSyntheticTradingDate(createdAt, 1)).toBe("2026-08-31");
   });
 
-  it("anchors the synthetic session to the Sao Paulo calendar date", () => {
+  it("anchors the synthetic session to the São Paulo calendar date", () => {
     expect(buildSyntheticTradingDate("2026-08-28T00:30:00.000Z", 0)).toBe(
       "2026-08-27",
     );

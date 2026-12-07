@@ -39,7 +39,7 @@ export function SimulationNameEditor({
   const submit = () => {
     const normalized = normalizeSimulationName(draft);
     if (normalized === null) {
-      setError("O nome da simulacao nao pode ficar vazio.");
+      setError("O nome da simulação não pode ficar vazio.");
       return;
     }
     if (normalized !== name) {
@@ -52,7 +52,7 @@ export function SimulationNameEditor({
   if (!isEditing) {
     return (
       <div className="simulation-name-editor">
-        <span className="simulation-name-label">Simulacao</span>
+        <span className="simulation-name-label">Simulação</span>
         <strong className="simulation-name-value">{name}</strong>
         <button
           type="button"
@@ -74,7 +74,7 @@ export function SimulationNameEditor({
       }}
     >
       <input
-        aria-label="Nome da simulacao"
+        aria-label="Nome da simulação"
         value={draft}
         onChange={(event) => setDraft(event.currentTarget.value)}
       />

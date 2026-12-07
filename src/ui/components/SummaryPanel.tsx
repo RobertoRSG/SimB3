@@ -23,7 +23,7 @@ export function SummaryPanel({ portfolio, currentPrice, onOpenGuideTopic }: Summ
           <dd>{formatCurrency(initialCost)}</dd>
         </div>
         <div>
-          <dt>Payoff no preco atual</dt>
+          <dt>Payoff no preço atual</dt>
           <dd>{formatCurrency(currentPayoff)}</dd>
         </div>
         <div>

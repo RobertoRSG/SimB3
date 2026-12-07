@@ -57,7 +57,7 @@ const simulation: Simulation = {
   name: "Saved study",
   createdAt: "2026-05-07T12:00:00.000Z",
   updatedAt: "2026-05-07T12:00:00.000Z",
-  baseAsset: { ticker: "PETR4", name: "PETR4 sintetica", initialPrice: 32 },
+  baseAsset: { ticker: "PETR4", name: "PETR4 sintética", initialPrice: 32 },
   durationDays: 30,
   riskFreeRate: 0.105,
   defaultVolatility: 0.28,
@@ -143,7 +143,7 @@ const timelineEvent: TimelineEvent = {
   day: 1,
   kind: "order_executed",
   label: "Compra executada",
-  detail: "Compra sintetica de PETR4.",
+  detail: "Compra sintética de PETR4.",
   cashImpact: -3200,
   portfolioValueAfter: 50000,
   createdAt: "2026-06-08T12:01:30.000Z",
@@ -586,7 +586,7 @@ describe("App persistence orchestration", () => {
 
     expect(reloadedViewModel.markers.map((marker) => marker.label)).toEqual([
       "Venda de call",
-      "Exercicio",
+      "Exercício",
     ]);
 
     const chartOption = buildOperationalMarketChartOption(reloadedViewModel);
@@ -597,7 +597,7 @@ describe("App persistence orchestration", () => {
 
     expect(markerPoints).toEqual([
       expect.objectContaining({ name: "Venda de call", xAxis: "30" }),
-      expect.objectContaining({ name: "Exercicio", xAxis: "60" }),
+      expect.objectContaining({ name: "Exercício", xAxis: "60" }),
     ]);
 
     const petr4ViewModel = buildOperationalMarketViewModel({

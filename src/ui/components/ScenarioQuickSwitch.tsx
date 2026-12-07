@@ -25,7 +25,7 @@ export function ScenarioQuickSwitch({
   return (
     <section className="scenario-quick-switch">
       <label>
-        <span>Cenario</span>
+        <span>Cenário</span>
         <select
           value={visibleScenarioId}
           onChange={(event) => {
@@ -36,7 +36,7 @@ export function ScenarioQuickSwitch({
           }}
         >
           <option value="" disabled>
-            Selecione um cenario
+            Selecione um cenário
           </option>
           {SCENARIO_PRESETS.map((preset) => (
             <option key={preset.id} value={preset.id}>

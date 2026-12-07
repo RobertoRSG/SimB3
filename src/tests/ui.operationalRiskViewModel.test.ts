@@ -91,7 +91,7 @@ describe("buildOperationalRiskViewModel", () => {
       expect.arrayContaining([
         expect.objectContaining({ label: "P5 terminal", value: "R$ 78.000,00" }),
         expect.objectContaining({ label: "Expected shortfall 5%", value: "-R$ 26.250,00" }),
-        expect.objectContaining({ label: "Patrimonio final mediano", value: "R$ 106.500,00" }),
+        expect.objectContaining({ label: "Patrimônio final mediano", value: "R$ 106.500,00" }),
       ]),
     );
     expect(viewModel.pendingOrdersNotice).toContain("ordens pendentes");
@@ -191,12 +191,12 @@ describe("buildOperationalRiskViewModel", () => {
 
   it("returns an explicit empty presentation without fabricated risk data", () => {
     const viewModel: OperationalRiskViewModel = buildOperationalRiskViewModel(
-      { status: "empty", message: "Monte uma posicao para analisar a carteira." },
+      { status: "empty", message: "Monte uma posição para analisar a carteira." },
       { initialCapital: 100_000, hasPendingOrders: false },
     );
 
     expect(viewModel.statusLabel).toBe("Sem dados");
-    expect(viewModel.message).toBe("Monte uma posicao para analisar a carteira.");
+    expect(viewModel.message).toBe("Monte uma posição para analisar a carteira.");
     expect(viewModel.bands).toEqual([]);
     expect(viewModel.chartPoints).toEqual([]);
     expect(viewModel.histogramBins).toEqual([]);

@@ -129,7 +129,7 @@ describe("validateOperation", () => {
 
     expect(result.riskFit).toBe("invalid");
     expect(result.warnings).toContain(
-      "Venda de call descoberta detectada: a perda teorica pode ser ilimitada.",
+      "Venda de call descoberta detectada: a perda teórica pode ser ilimitada.",
     );
   });
 
@@ -173,7 +173,7 @@ describe("validateOperation", () => {
 
     expect(result.riskFit).not.toBe("invalid");
     expect(result.warnings).not.toContain(
-      "Venda de call descoberta detectada: a perda teorica pode ser ilimitada.",
+      "Venda de call descoberta detectada: a perda teórica pode ser ilimitada.",
     );
 
     const higherStrikeProtection = validateOperation({
@@ -189,7 +189,7 @@ describe("validateOperation", () => {
 
     expect(higherStrikeProtection.riskFit).not.toBe("invalid");
     expect(higherStrikeProtection.warnings).not.toContain(
-      "Venda de call descoberta detectada: a perda teorica pode ser ilimitada.",
+      "Venda de call descoberta detectada: a perda teórica pode ser ilimitada.",
     );
   });
 

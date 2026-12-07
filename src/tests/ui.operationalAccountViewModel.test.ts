@@ -16,7 +16,7 @@ const account: SimulatedAccount = {
       id: "pos-1",
       accountId: "account-1",
       ticker: "PETR4",
-      name: "PETR4 sintetica",
+      name: "PETR4 sintética",
       assetClass: "stock",
       sector: "Energia",
       quantity: 500,
@@ -46,7 +46,7 @@ describe("buildOperationalAccountViewModel", () => {
         {
           id: "pos-1",
           ticker: "PETR4",
-          name: "PETR4 sintetica",
+          name: "PETR4 sintética",
           sector: "Energia",
           quantity: "500,00",
           averagePrice: "R$ 32,00",
@@ -62,7 +62,7 @@ describe("buildOperationalAccountViewModel", () => {
     expect(buildOperationalAccountViewModel(account).allocation).toEqual([
       {
         ticker: "PETR4",
-        name: "PETR4 sintetica",
+        name: "PETR4 sintética",
         value: "R$ 17.000,00",
         percent: "58,62%",
       },

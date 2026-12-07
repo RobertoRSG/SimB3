@@ -470,7 +470,7 @@ describe("option market order simulator", () => {
       id: "spot-position",
       accountId: account.id,
       ticker: "PETR4",
-      name: "PETR4 sintetica",
+      name: "PETR4 sintética",
       assetClass: "stock",
       sector: "Energia",
       quantity: 1,

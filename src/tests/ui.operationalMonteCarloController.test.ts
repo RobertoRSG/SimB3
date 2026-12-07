@@ -102,7 +102,7 @@ class TestScheduler {
 
 const PETR4: CatalogAsset = {
   ticker: "PETR4",
-  name: "PETR4 sintetica",
+  name: "PETR4 sintética",
   class: "stock",
   sector: "Energia",
   syntheticPrice: 32,
@@ -356,7 +356,7 @@ describe("operational Monte Carlo controller", () => {
       enabled: false,
       fingerprint: "fingerprint-1",
       input,
-      emptyMessage: "Sem posicoes.",
+      emptyMessage: "Sem posições.",
       preparationError: null,
     });
 
@@ -379,7 +379,7 @@ describe("operational Monte Carlo controller", () => {
       enabled: true,
       fingerprint: "operational-risk-invalid",
       input: null,
-      emptyMessage: "Sem posicoes.",
+      emptyMessage: "Sem posições.",
       preparationError: "Não foi possível preparar a analise.",
     });
 
@@ -404,9 +404,9 @@ describe("operational Monte Carlo controller", () => {
       enabled: true,
       fingerprint: "operational-risk-invalid",
       input: null,
-      emptyMessage: "Sem posicoes.",
+      emptyMessage: "Sem posições.",
       preparationError:
-        "Contrato contract-held nao foi encontrado. Revise ou remova a posicao de opcao e recalcule.",
+        "Contrato contract-held não foi encontrado. Revise ou remova a posição de opção e recalcule.",
     });
 
     expect(workerCreations).toBe(0);
@@ -592,8 +592,8 @@ describe("operational Monte Carlo controller", () => {
   });
 
   it.each([
-    ["error" as const, "Worker interrompido durante a analise operacional."],
-    ["messageerror" as const, "Worker retornou uma mensagem invalida."],
+    ["error" as const, "Worker interrompido durante a análise operacional."],
+    ["messageerror" as const, "Worker retornou uma mensagem inválida."],
   ])("recovers from worker %s by recreating the channel and preserving the last result", (type, message) => {
     const firstWorker = new FakeWorker();
     const replacementWorker = new FakeWorker();

@@ -9,7 +9,7 @@ const simulation = {
   name: "Estudo PETR4",
   createdAt: "2026-05-06T12:00:00.000Z",
   updatedAt: "2026-05-06T12:00:00.000Z",
-  baseAsset: { ticker: "PETR4", name: "PETR4 sintetica", initialPrice: 32 },
+  baseAsset: { ticker: "PETR4", name: "PETR4 sintética", initialPrice: 32 },
   initialAssetPrices: { ...buildCatalogInitialAssetPrices(), PETR4: 32 },
   durationDays: 30,
   riskFreeRate: 0.105,
@@ -44,7 +44,7 @@ const journalEntry: JournalEntry = {
   simulationId: "sim-1",
   createdAt: "2026-05-06T12:02:00.000Z",
   kind: "note",
-  content: "Cenario sintetico salvo para estudo.",
+  content: "Cenário sintético salvo para estudo.",
 };
 
 const tradeThesis: TradeThesis = {

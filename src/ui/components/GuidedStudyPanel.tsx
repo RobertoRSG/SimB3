@@ -17,11 +17,11 @@ export function GuidedStudyPanel({ study }: { study: StudyViewModel }) {
 
       <div className="study-summary-grid">
         <div className="study-summary-card">
-          <span>Estrategia</span>
+          <span>Estratégia</span>
           <strong>{study.strategyName}</strong>
         </div>
         <div className="study-summary-card">
-          <span>Cenario</span>
+          <span>Cenário</span>
           <strong>{study.scenario.title}</strong>
         </div>
         <div className="study-summary-card">
@@ -39,7 +39,7 @@ export function GuidedStudyPanel({ study }: { study: StudyViewModel }) {
       </div>
 
       <section className="analysis-section">
-        <h3>Contexto do cenario</h3>
+        <h3>Contexto do cenário</h3>
         <p>{study.scenario.context}</p>
         <p>{study.scenario.marketBehavior}</p>
         <p className="muted">{study.syntheticWarning}</p>

@@ -45,7 +45,7 @@ export function createInitialAccountEvent({
     day: 0,
     kind: "account_created",
     label: "Capital inicial definido",
-    detail: `Saldo inicial de ${normalizedInitialCapital.toFixed(2)} definido para simulacao.`,
+    detail: `Saldo inicial de ${normalizedInitialCapital.toFixed(2)} definido para simulação.`,
     cashImpact: normalizedInitialCapital,
     portfolioValueAfter: normalizedInitialCapital,
     createdAt,

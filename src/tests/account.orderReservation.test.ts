@@ -123,7 +123,7 @@ function account(overrides: Partial<SimulatedAccount> = {}): SimulatedAccount {
         id: "position-1",
         accountId: "account-1",
         ticker: "PETR4",
-        name: "PETR4 sintetica",
+        name: "PETR4 sintética",
         assetClass: "stock",
         sector: "Energia",
         quantity: 100,
@@ -211,6 +211,6 @@ describe("order reservations", () => {
         ticker: "PETR4",
         quantity: 30,
       }),
-    ).toThrow("Quantidade disponivel insuficiente.");
+    ).toThrow("Quantidade disponível insuficiente.");
   });
 });

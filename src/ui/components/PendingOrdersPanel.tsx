@@ -21,7 +21,7 @@ export function PendingOrdersPanel({
       {onOpenGuideTopic ? (
         <div>
           <GuideTopicLink topicId="limit-order-execution" onOpen={onOpenGuideTopic}>
-            Entenda execucao de ordens limitadas
+            Entenda execução de ordens limitadas
           </GuideTopicLink>
           <GuideTopicLink topicId="order-reservations" onOpen={onOpenGuideTopic}>
             Entenda saldo e quantidade reservados
@@ -61,7 +61,7 @@ export function PendingOrdersPanel({
                   <dd>{order.createdDayLabel}</dd>
                 </div>
                 <div>
-                  <dt>Execucao</dt>
+                  <dt>Execução</dt>
                   <dd>{order.filledLabel}</dd>
                 </div>
               </dl>

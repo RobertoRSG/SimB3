@@ -33,7 +33,7 @@ export function GuidedReviewPanel({ analysis }: GuidedReviewPanelProps) {
           disabled={stepIndex === steps.length - 1}
           onClick={() => setStepIndex(stepIndex + 1)}
         >
-          Proximo
+          Próximo
         </button>
       </div>
     </section>

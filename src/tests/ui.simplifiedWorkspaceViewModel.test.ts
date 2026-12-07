@@ -22,11 +22,11 @@ describe("buildSimplifiedWorkspaceViewModel", () => {
       ...createDefaultSimulation(),
       name: "Estudo PETR4",
       scenarioId: "scenario-crisis_recovery",
-      baseAsset: { ticker: "PETR4", name: "PETR4 sintetica", initialPrice: 32 },
+      baseAsset: { ticker: "PETR4", name: "PETR4 sintética", initialPrice: 32 },
     };
     const portfolio: Portfolio = {
       ...createDefaultPortfolio(simulation.id),
-      name: "Acao + call vendida",
+      name: "Ação + call vendida",
       legs: [
         {
           id: "leg-stock",
@@ -77,14 +77,14 @@ describe("buildSimplifiedWorkspaceViewModel", () => {
       scenario: {
         scenarioId: "scenario-crisis_recovery",
         title: "Choque de mercado tipo Covid",
-        context: "Queda rapida e aumento de volatilidade.",
+        context: "Queda rápida e aumento de volatilidade.",
         marketBehavior: "Ativo cai e recupera parte do movimento.",
-        expectedBehavior: "Pressiona estrategias compradas no inicio.",
-        volatilityRead: "Volatilidade sobe apos o choque.",
+        expectedBehavior: "Pressiona estratégias compradas no inicio.",
+        volatilityRead: "Volatilidade sobe após o choque.",
         eventMarker: "Choque no dia 1",
-        usefulFor: "Testar resistencia da estrategia.",
+        usefulFor: "Testar resistência da estratégia.",
         disclaimer:
-          "Cenario sintetico inspirado em contextos reais. Não usa dados históricos reais nesta versao.",
+          "Cenário sintético inspirado em contextos reais. Não usa dados históricos reais nesta versão.",
       },
       thesis,
       diagnostic: {
@@ -105,7 +105,7 @@ describe("buildSimplifiedWorkspaceViewModel", () => {
         },
         conclusion: {
           status: "promising",
-          title: "Promissora com atencao",
+          title: "Promissora com atenção",
           interpretation: "Gerou lucro, mas sofreu perda no caminho.",
           recommendedStudyAction: "compare_scenario",
         },
@@ -116,7 +116,7 @@ describe("buildSimplifiedWorkspaceViewModel", () => {
         finalPoint: { portfolioId: portfolio.id, day: 2, value: 3350, pnl: 150 },
       },
       syntheticWarning:
-        "Cenario sintetico inspirado em contextos reais. Não usa dados históricos reais nesta versao.",
+        "Cenário sintético inspirado em contextos reais. Não usa dados históricos reais nesta versão.",
     };
 
     const viewModel = buildSimplifiedWorkspaceViewModel({
@@ -129,10 +129,10 @@ describe("buildSimplifiedWorkspaceViewModel", () => {
     expect(viewModel.header.studyName).toBe("Estudo PETR4");
     expect(viewModel.header.assetTicker).toBe("PETR4");
     expect(viewModel.header.initialPrice).toBe(32);
-    expect(viewModel.header.strategyName).toBe("Acao + call vendida");
+    expect(viewModel.header.strategyName).toBe("Ação + call vendida");
     expect(viewModel.header.scenarioName).toBe("Choque de mercado tipo Covid");
     expect(viewModel.header.durationDays).toBe(simulation.durationDays);
-    expect(viewModel.header.dataStatus).toBe("Simulacao local com dados sinteticos");
+    expect(viewModel.header.dataStatus).toBe("Simulação local com dados sintéticos");
     expect(viewModel.metrics.totalResult).toBe(150);
     expect(viewModel.metrics.returnPercent).toBe(0.046875);
     expect(viewModel.mainChart.pricePath).toHaveLength(3);
@@ -140,20 +140,20 @@ describe("buildSimplifiedWorkspaceViewModel", () => {
     expect(viewModel.mainChart.worstPoint?.day).toBe(1);
     expect(viewModel.positions).toHaveLength(2);
     expect(viewModel.positions[0]).toMatchObject({
-      assetLabel: "Acao",
+      assetLabel: "Ação",
       operationLabel: "Compra",
-      usedPriceLabel: "Preco usado",
+      usedPriceLabel: "Preço usado",
     });
     expect(viewModel.positions[1]).toMatchObject({
       assetLabel: "Call",
       operationLabel: "Venda",
-      usedPriceLabel: "Premio recebido",
+      usedPriceLabel: "Prêmio recebido",
       theoreticalPrice: 0.41,
     });
     expect(viewModel.scenarioMatrix.rows).toHaveLength(8);
     expect(viewModel.scenarioMatrix.summary.totalScenarios).toBe(8);
     expect(viewModel.positionExposure.optionLegCount).toBeGreaterThanOrEqual(0);
-    expect(viewModel.insight.title).toBe("Resultado positivo neste cenario");
+    expect(viewModel.insight.title).toBe("Resultado positivo neste cenário");
     expect(viewModel.insight.title).not.toMatch(/Rejeitada|Validada|Aprovada/i);
     expect(viewModel.scenario.syntheticWarning).toContain(
       "Não usa dados históricos reais",

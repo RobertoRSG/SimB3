@@ -14,7 +14,7 @@ function createPosition(
     id: "position-1",
     accountId: "account-1",
     ticker: "PETR4",
-    name: "PETR4 sintetica",
+    name: "PETR4 sintética",
     assetClass: "stock",
     sector: "Energia",
     quantity: 1,
@@ -77,7 +77,7 @@ describe("account valuation", () => {
         createPosition({
           id: "position-petr4",
           ticker: "PETR4",
-          name: "PETR4 sintetica",
+          name: "PETR4 sintética",
           sector: "Energia",
           quantity: 500,
           lastPrice: 34,
@@ -85,8 +85,8 @@ describe("account valuation", () => {
         createPosition({
           id: "position-bova11",
           ticker: "BOVA11",
-          name: "BOVA11 sintetico",
-          sector: "Indice",
+          name: "BOVA11 sintético",
+          sector: "Índice",
           quantity: 120,
           lastPrice: 126,
         }),
@@ -98,15 +98,15 @@ describe("account valuation", () => {
     expect(calculateAccountAllocation(account)).toEqual([
       {
         ticker: "PETR4",
-        name: "PETR4 sintetica",
+        name: "PETR4 sintética",
         sector: "Energia",
         value: 17000,
         percent: 0.3853,
       },
       {
         ticker: "BOVA11",
-        name: "BOVA11 sintetico",
-        sector: "Indice",
+        name: "BOVA11 sintético",
+        sector: "Índice",
         value: 15120,
         percent: 0.3427,
       },
@@ -166,7 +166,7 @@ describe("account valuation", () => {
     expect(calculateAccountAllocation(account)).toEqual([
       {
         ticker: "PETR4",
-        name: "PETR4 sintetica",
+        name: "PETR4 sintética",
         sector: "Energia",
         value: 100,
         percent: 1,
@@ -189,7 +189,7 @@ describe("account valuation", () => {
     expect(calculateAccountAllocation(account)).toEqual([
       {
         ticker: "PETR4",
-        name: "PETR4 sintetica",
+        name: "PETR4 sintética",
         sector: "Energia",
         value: 0,
         percent: 0,

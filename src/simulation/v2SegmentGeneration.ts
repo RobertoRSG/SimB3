@@ -103,7 +103,7 @@ export function buildV2SegmentGenerationState({
     day: account.currentDay,
     kind: "segment_generated",
     label: "Segmento gerado",
-    detail: `Futuro reservado ate o dia ${generated.segment.endDay}.`,
+    detail: `Futuro reservado até o dia ${generated.segment.endDay}.`,
     cashImpact: 0,
     portfolioValueAfter: baselineSnapshot.equity,
     createdAt,

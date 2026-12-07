@@ -42,7 +42,7 @@ export function PayoffChart({ data }: PayoffChartProps) {
       xAxis: {
         type: "category",
         data: data.map((point) => point.price.toFixed(2)),
-        name: "Preco no vencimento",
+        name: "Preço no vencimento",
         ...CHART_AXIS_DEFAULTS,
       },
       yAxis: {

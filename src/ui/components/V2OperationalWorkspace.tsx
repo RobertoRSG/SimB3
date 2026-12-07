@@ -228,11 +228,11 @@ export function V2OperationalWorkspace({
             <dd>{openOrdersCount} aberta(s)</dd>
           </div>
           <div>
-            <dt>Patrimonio</dt>
+            <dt>Patrimônio</dt>
             <dd>{account.equity}</dd>
           </div>
           <div>
-            <dt>Posicao</dt>
+            <dt>Posição</dt>
             <dd>{positionsValue}</dd>
           </div>
         </dl>
@@ -265,7 +265,7 @@ export function V2OperationalWorkspace({
           <div
             className="v2-analysis-mode-tabs"
             role="tablist"
-            aria-label="Visualizacao principal"
+            aria-label="Visualização principal"
           >
             <button
               type="button"
@@ -341,7 +341,7 @@ export function V2OperationalWorkspace({
                 })
               }
             >
-              Historico
+              Histórico
             </button>
           </div>
 
@@ -502,15 +502,15 @@ export function V2OperationalWorkspace({
               className="v2-open-options-secondary"
               onClick={onOpenOptions}
             >
-              Abrir mercado de opcoes →
+              Abrir mercado de opções →
             </button>
           ) : null}
         </div>
       </div>
 
       <p className="v2-terminal-disclaimer">
-        Simulacao sintetica — usa referencias iniciais datadas, sem cotacoes ao vivo da B3 ou
-        recomendacao de investimento.
+        Simulação sintética — usa referências iniciais datadas, sem cotações ao vivo da B3 ou
+        recomendação de investimento.
       </p>
     </main>
   );

@@ -21,8 +21,8 @@ export function ScenarioMatrixPanel({
     <section className="panel scenario-matrix-panel" aria-labelledby="scenario-matrix-title">
       <div className="panel-header">
         <div>
-          <p className="eyebrow">Cenarios simulados</p>
-          <h2 id="scenario-matrix-title">Comparacao de cenarios</h2>
+          <p className="eyebrow">Cenários simulados</p>
+          <h2 id="scenario-matrix-title">Comparação de cenários</h2>
         </div>
         <strong>
           {summary.positiveScenarios}/{summary.totalScenarios}
@@ -30,7 +30,7 @@ export function ScenarioMatrixPanel({
       </div>
       {onOpenGuideTopic ? (
         <GuideTopicLink topicId="scenario-comparison" onOpen={onOpenGuideTopic}>
-          Entenda a comparacao de cenarios
+          Entenda a comparação de cenários
         </GuideTopicLink>
       ) : null}
 
@@ -50,15 +50,15 @@ export function ScenarioMatrixPanel({
           <dd>{summary.neutralScenarios}</dd>
         </div>
         <div>
-          <dt>Padrao</dt>
+          <dt>Padrão</dt>
           <dd>{summary.dominantPattern}</dd>
         </div>
       </dl>
 
-      <table className="scenario-matrix-table" aria-label="Comparacao de cenarios">
+      <table className="scenario-matrix-table" aria-label="Comparação de cenários">
         <thead>
           <tr>
-            <th scope="col">Cenario simulado</th>
+            <th scope="col">Cenário simulado</th>
             <th scope="col">Resultado</th>
             <th scope="col">Retorno</th>
             <th scope="col">Drawdown</th>
@@ -95,7 +95,7 @@ export function ScenarioMatrixPanel({
                     type="button"
                     onClick={() => onSelectScenario(row.scenarioId)}
                   >
-                    Usar no grafico
+                    Usar no gráfico
                   </button>
                 </td>
               </tr>

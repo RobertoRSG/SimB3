@@ -27,7 +27,7 @@ export function CheckpointPanel({
     <section className="checkpoint-panel" aria-labelledby="checkpoint-title">
       <div className="panel-header">
         <div>
-          <p className="eyebrow">Comparacao</p>
+          <p className="eyebrow">Comparação</p>
           <h2 id="checkpoint-title">Checkpoints</h2>
         </div>
       </div>
@@ -50,7 +50,7 @@ export function CheckpointPanel({
             <strong>{checkpoint.name}</strong>
             <span>Dia {checkpoint.day}</span>
             <small>
-              Patrimonio {formatCurrency(checkpoint.equity)} | caixa{" "}
+              Patrimônio {formatCurrency(checkpoint.equity)} | caixa{" "}
               {formatCurrency(checkpoint.cashBalance)}
             </small>
           </article>

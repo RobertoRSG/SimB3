@@ -6,13 +6,13 @@ describe("CheckpointPanel", () => {
   it("renders checkpoint creation and list", () => {
     const markup = renderToStaticMarkup(
       <CheckpointPanel
-        checkpointName="Apos tres meses"
+        checkpointName="Após tres meses"
         onCheckpointNameChange={() => {}}
         onCreateCheckpoint={() => {}}
         checkpoints={[
           {
             id: "checkpoint-1",
-            name: "Inicio",
+            name: "Início",
             day: 0,
             equity: 50000,
             cashBalance: 50000,
@@ -23,13 +23,13 @@ describe("CheckpointPanel", () => {
 
     expect(markup).toContain("Checkpoints");
     expect(markup).toContain("Criar checkpoint");
-    expect(markup).toContain("Inicio");
+    expect(markup).toContain("Início");
   });
 
   it("disables checkpoint creation while a V2 commit is pending", () => {
     const markup = renderToStaticMarkup(
       <CheckpointPanel
-        checkpointName="Apos tres meses"
+        checkpointName="Após tres meses"
         onCheckpointNameChange={() => {}}
         onCreateCheckpoint={() => {}}
         checkpoints={[]}

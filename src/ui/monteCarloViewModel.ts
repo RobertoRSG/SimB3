@@ -68,7 +68,7 @@ export function buildMonteCarloViewModel({
   parameters,
 }: MonteCarloViewModelInput): MonteCarloViewModel {
   const base = {
-    title: "Probabilidade da estrategia",
+    title: "Probabilidade da estratégia",
     subtitle: "Simulações sintéticas para estudar resultado provável e risco.",
     cards: buildCards(summary),
     reading: summary.reading,
@@ -86,7 +86,7 @@ export function buildMonteCarloViewModel({
     return {
       ...base,
       state: "invalid",
-      emptyMessage: "Use pelo menos 100 simulacoes para uma leitura probabilistica minima.",
+      emptyMessage: "Use pelo menos 100 simulações para uma leitura probabilística mínima.",
     };
   }
 
@@ -94,7 +94,7 @@ export function buildMonteCarloViewModel({
     return {
       ...base,
       state: "empty",
-      emptyMessage: "Monte a estrategia para estimar a distribuicao de resultados.",
+      emptyMessage: "Monte a estratégia para estimar a distribuição de resultados.",
     };
   }
 
@@ -108,9 +108,9 @@ export function buildMonteCarloViewModel({
 function buildCards(summary: MonteCarloSummary): MonteCarloCardViewModel[] {
   return [
     { label: "Prob. lucro", value: formatPercent(summary.profitProbability), tone: "positive" },
-    { label: "Prob. prejuizo", value: formatPercent(summary.lossProbability), tone: "negative" },
+    { label: "Prob. prejuízo", value: formatPercent(summary.lossProbability), tone: "negative" },
     {
-      label: "Resultado medio",
+      label: "Resultado médio",
       value: formatCurrency(summary.averageResult),
       tone: toneForValue(summary.averageResult),
     },
@@ -128,7 +128,7 @@ function buildCards(summary: MonteCarloSummary): MonteCarloCardViewModel[] {
 }
 
 function buildParameterSummary(parameters: MonteCarloParametersViewModel): string {
-  return `${parameters.simulationCount.toLocaleString("pt-BR")} simulacoes, ${parameters.durationDays} dias, drift ${formatPercent(parameters.driftAnnual)}, vol. ${formatPercent(parameters.volatilityAnnual)}, seed ${parameters.seed}`;
+  return `${parameters.simulationCount.toLocaleString("pt-BR")} simulações, ${parameters.durationDays} dias, drift ${formatPercent(parameters.driftAnnual)}, vol. ${formatPercent(parameters.volatilityAnnual)}, seed ${parameters.seed}`;
 }
 
 function toneForValue(value: number): MonteCarloCardViewModel["tone"] {

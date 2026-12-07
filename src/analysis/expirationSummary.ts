@@ -19,7 +19,7 @@ export function buildExpirationSummary(
       soldOptionCount: 0,
       exerciseVsCloseText: null,
       summaryText:
-        "A carteira nao possui opcoes; vencimento e exercicio nao afetam esta estrutura.",
+        "A carteira não possui opções; vencimento e exercício não afetam esta estrutura.",
     };
   }
 
@@ -48,19 +48,19 @@ function buildSummaryText(
   nearestExpirationDays: number | null,
   soldOptionCount: number,
 ): string {
-  const optionLabel = optionLegCount === 1 ? "1 opcao" : `${optionLegCount} opcoes`;
+  const optionLabel = optionLegCount === 1 ? "1 opção" : `${optionLegCount} opções`;
   const expirationText =
     nearestExpirationDays === null
-      ? "sem vencimento valido informado"
-      : `com vencimento mais proximo em ${nearestExpirationDays} dias`;
+      ? "sem vencimento válido informado"
+      : `com vencimento mais próximo em ${nearestExpirationDays} dias`;
 
   if (soldOptionCount === 0) {
     return `A carteira possui ${optionLabel}, ${expirationText}. Não há opções vendidas nesta estrutura.`;
   }
 
-  const soldLabel = soldOptionCount === 1 ? "1 opcao vendida" : `${soldOptionCount} opcoes vendidas`;
+  const soldLabel = soldOptionCount === 1 ? "1 opção vendida" : `${soldOptionCount} opções vendidas`;
 
-  return `A carteira possui ${optionLabel}, ${expirationText}. Ha ${soldLabel} que pode gerar obrigacao teorica se ficar dentro do dinheiro.`;
+  return `A carteira possui ${optionLabel}, ${expirationText}. Há ${soldLabel} que pode gerar obrigação teórica se ficar dentro do dinheiro.`;
 }
 
 function buildExerciseVsCloseText(
@@ -73,12 +73,12 @@ function buildExerciseVsCloseText(
   const difference = exerciseComparison.totals.difference;
 
   if (difference === 0) {
-    return "No ponto temporal atual, encerramento teorico e exercicio teorico estao equivalentes.";
+    return "No ponto temporal atual, encerramento teórico e exercício teórico estão equivalentes.";
   }
 
   const direction = difference > 0 ? "acima" : "abaixo";
 
-  return `No ponto temporal atual, o encerramento teorico esta ${formatCurrency(
+  return `No ponto temporal atual, o encerramento teórico está ${formatCurrency(
     Math.abs(difference),
-  )} ${direction} do exercicio teorico.`;
+  )} ${direction} do exercício teórico.`;
 }

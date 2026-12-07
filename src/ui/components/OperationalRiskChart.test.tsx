@@ -111,7 +111,7 @@ describe("buildOperationalRiskChartOption", () => {
     const formatter = (yAxis?.axisLabel as { formatter?: (value: number) => string })?.formatter;
 
     expect(xAxis).toMatchObject({ name: "Dias projetados", data: ["0", "30"] });
-    expect(yAxis).toMatchObject({ name: "Patrimonio projetado" });
+    expect(yAxis).toMatchObject({ name: "Patrimônio projetado" });
     expect(formatter?.(100_000)).toBe("R$ 100.000,00");
   });
 });

@@ -12,7 +12,7 @@ const baseSimulation: Simulation = {
   updatedAt: "2026-05-26T00:00:00.000Z",
   baseAsset: {
     ticker: "PETR4",
-    name: "PETR4 sintetica",
+    name: "PETR4 sintética",
     initialPrice: 32,
   },
   durationDays: 30,
@@ -38,7 +38,7 @@ const fallingPath: PricePoint[] = [
 
 describe("V1 RC practical operation flows", () => {
   it("keeps a stock-only portfolio understandable across payoff, temporal simulation and replay", () => {
-    const portfolio = makePortfolio("Carteira apenas com acao", [
+    const portfolio = makePortfolio("Carteira apenas com ação", [
       makeStockLeg("stock-1", "buy", 100, 32),
     ]);
 
@@ -62,7 +62,7 @@ describe("V1 RC practical operation flows", () => {
   });
 
   it("models a covered call as stock exposure plus received premium and capped upside", () => {
-    const portfolio = makePortfolio("Acao + call vendida", [
+    const portfolio = makePortfolio("Ação + call vendida", [
       makeStockLeg("stock-1", "buy", 100, 32),
       makeOptionLeg("call-1", "call", "sell", 100, 0.43, 34, 30, 0.28),
     ]);
@@ -90,10 +90,10 @@ describe("V1 RC practical operation flows", () => {
   });
 
   it("models a protective put as stock exposure plus a paid premium that cushions downside", () => {
-    const unprotected = makePortfolio("Acao sem protecao", [
+    const unprotected = makePortfolio("Ação sem proteção", [
       makeStockLeg("stock-1", "buy", 100, 32),
     ]);
-    const protectedPortfolio = makePortfolio("Acao + put de protecao", [
+    const protectedPortfolio = makePortfolio("Ação + put de proteção", [
       makeStockLeg("stock-1", "buy", 100, 32),
       makeOptionLeg("put-1", "put", "buy", 100, 0.7, 30, 30, 0.3),
     ]);
@@ -144,7 +144,7 @@ describe("V1 RC practical operation flows", () => {
   });
 
   it("keeps edit-style changes local to portfolio inputs and reflected in calculations", () => {
-    const original = makePortfolio("Acao + call vendida", [
+    const original = makePortfolio("Ação + call vendida", [
       makeStockLeg("stock-1", "buy", 100, 32),
       makeOptionLeg("call-1", "call", "sell", 100, 0.43, 34, 30, 0.28),
     ]);

@@ -113,7 +113,7 @@ export function buildTemporalChartOption(
     ],
     series: [
       {
-        name: "Preco do ativo",
+        name: "Preço do ativo",
         type: "line",
         smooth: false,
         showSymbol: false,

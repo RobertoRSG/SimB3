@@ -193,7 +193,7 @@ export function buildOperationalMarketChartOption(
         markLine: buildOptionOverlayMarkLines(viewModel, days),
       },
       {
-        name: "Patrimonio",
+        name: "Patrimônio",
         type: "line",
         smooth: false,
         showSymbol: false,
@@ -294,8 +294,8 @@ export function OperationalMarketChart({
   return (
     <section className="operational-market-chart-panel" aria-labelledby="operational-market-title">
       <div className="section-heading">
-        <p className="eyebrow">Grafico operacional</p>
-        <h2 id="operational-market-title">Mercado sintetico</h2>
+        <p className="eyebrow">Gráfico operacional</p>
+        <h2 id="operational-market-title">Mercado sintético</h2>
       </div>
 
       <div className="operational-market-toolbar">
@@ -362,7 +362,7 @@ export function OperationalMarketChart({
           <button
             type="button"
             className="operational-market-resume-button"
-            aria-label="Retomar deste dia — retomar simulacao a partir do dia selecionado"
+            aria-label="Retomar deste dia — retomar simulação a partir do dia selecionado"
             onClick={() => onResumeFromDay(viewModel.selectedDay)}
           >
             Retomar deste dia

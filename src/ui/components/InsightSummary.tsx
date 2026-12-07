@@ -9,7 +9,7 @@ export function InsightSummary({
 }) {
   return (
     <section className="insight-summary" data-status={status}>
-      <p className="eyebrow">Leitura da simulacao</p>
+      <p className="eyebrow">Leitura da simulação</p>
       <h2>{title}</h2>
       <p>{interpretation}</p>
     </section>

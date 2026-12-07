@@ -65,8 +65,8 @@ const DEFAULT_DEBOUNCE_MS = 75;
 const WORKER_FACTORY_ERROR =
   "Não foi possível iniciar o worker da análise operacional.";
 const WORKER_POST_ERROR = "Não foi possível enviar a análise ao worker.";
-const WORKER_RUNTIME_ERROR = "Worker interrompido durante a analise operacional.";
-const WORKER_MESSAGE_ERROR = "Worker retornou uma mensagem invalida.";
+const WORKER_RUNTIME_ERROR = "Worker interrompido durante a análise operacional.";
+const WORKER_MESSAGE_ERROR = "Worker retornou uma mensagem inválida.";
 
 export function createOperationalMonteCarloWorker(): OperationalMonteCarloWorkerPort {
   return new Worker(

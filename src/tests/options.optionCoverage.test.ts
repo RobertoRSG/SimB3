@@ -71,7 +71,7 @@ function spotPosition(
     ticker,
     name: ticker,
     assetClass,
-    sector: "Sintetico",
+    sector: "Sintético",
     quantity,
     averagePrice: 30,
     lastPrice: 30,
