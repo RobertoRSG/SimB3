@@ -158,7 +158,7 @@ describe("App option ticket lifecycle", () => {
     expect(requiredInput(container, "", selector).value).toBe("100");
 
     await clickButton(container, "Confirmar venda");
-    expect(container.textContent).toContain("Ordem de opcao simulada registrada.");
+    expect(container.textContent).toContain("Ordem de opção simulada registrada.");
     expect(requiredInput(container, "", selector).value).toBe("");
     expect(findButton(container, "Confirmar venda").disabled).toBe(true);
     expect(container.querySelector(".option-risk-warning")).toBeNull();
@@ -315,7 +315,7 @@ describe("App guide and settings integration", () => {
     await clickButton(container, "Próximo");
     await clickButton(container, "Gerar segmento");
     await clickButton(container, "Próximo");
-    await clickButton(container, "Avancar dia");
+    await clickButton(container, "Avançar dia");
     await clickButton(container, "Próximo");
     await clickButton(container, "Final");
     await clickButton(container, "Próximo");
@@ -515,11 +515,11 @@ describe("App guide and settings integration", () => {
 
   it("renders the lazy guide before onboarding and applies a day-one revision to the first market", async () => {
     const { container } = await mountApp();
-    expect(container.textContent).toContain("Quanto voce quer simular?");
+    expect(container.textContent).toContain("Quanto você quer simular?");
 
     await openGuideFromLegacy(container);
     expect(container.querySelector('[aria-label="Guia e configurações"]')).not.toBeNull();
-    expect(container.textContent).not.toContain("Quanto voce quer simular?");
+    expect(container.textContent).not.toContain("Quanto você quer simular?");
 
     await openSettings(container);
     await changeInput(container, "simulation-settings-petr4-volatility-annual-input", "80");
@@ -668,7 +668,7 @@ describe("App guide and settings integration", () => {
     await vi.waitFor(() =>
       expect(storageHarness.updateStoredProjectState).toHaveBeenCalledTimes(3),
     );
-    await clickButton(container, "Avancar dia");
+    await clickButton(container, "Avançar dia");
     await vi.waitFor(() =>
       expect(storageHarness.updateStoredProjectState).toHaveBeenCalledTimes(4),
     );
@@ -714,7 +714,7 @@ describe("App guide and settings integration", () => {
     const confirm = vi.spyOn(window, "confirm");
     const returnButton = findButton(container, "Voltar à simulação");
     const workspaceToggle = findButton(container, "Abrir V1 legado");
-    const createButton = container.querySelector<HTMLButtonElement>('button[aria-label="Nova simulacao"]')!;
+    const createButton = container.querySelector<HTMLButtonElement>('button[aria-label="Nova simulação"]')!;
     const selectButton = [...container.querySelectorAll<HTMLButtonElement>(".simulation-item")].find(
       (button) => button.textContent?.includes("Estudo B"),
     )!;
@@ -748,7 +748,7 @@ describe("App guide and settings integration", () => {
     expect(container.textContent).toContain("Confira o que muda no próximo dia");
     expect(findButton(container, "Aplicando...").disabled).toBe(true);
 
-    await act(async () => rejectFirstApply(new Error("IndexedDB indisponivel")));
+    await act(async () => rejectFirstApply(new Error("IndexedDB indisponível")));
     await vi.waitFor(() => expect(container.textContent).toContain("O rascunho foi mantido"));
     expect(findButton(container, "Aplicar alterações").disabled).toBe(false);
     expect(returnButton.disabled).toBe(false);
@@ -789,7 +789,7 @@ describe("App guide and settings integration", () => {
     await clickButton(container, "Gerar segmento");
     await vi.waitFor(() => expect(storageHarness.updateStoredProjectState).toHaveBeenCalledOnce());
     await clickButton(container, "Renomear");
-    await changeInputBySelector(container, 'input[aria-label="Nome da simulacao"]', "Nome concorrente");
+    await changeInputBySelector(container, 'input[aria-label="Nome da simulação"]', "Nome concorrente");
     await clickButton(container, "Salvar");
 
     expect(container.textContent).not.toContain("Nome concorrente");
@@ -800,14 +800,14 @@ describe("App guide and settings integration", () => {
     expect(container.textContent).toContain("Estudo reservado");
 
     await clickButton(container, "Renomear");
-    await changeInputBySelector(container, 'input[aria-label="Nome da simulacao"]', "Nome confirmado");
+    await changeInputBySelector(container, 'input[aria-label="Nome da simulação"]', "Nome confirmado");
     await clickButton(container, "Salvar");
     await vi.waitFor(() => expect(storageHarness.saveSimulationWithPortfolios).toHaveBeenCalledOnce());
     expect(container.textContent).toContain("Nome confirmado");
   });
 
   it("keeps confirmed React state and the draft intact when persistence fails, then recovers by replacement", async () => {
-    storageHarness.updateStoredProjectState.mockRejectedValueOnce(new Error("IndexedDB indisponivel"));
+    storageHarness.updateStoredProjectState.mockRejectedValueOnce(new Error("IndexedDB indisponível"));
     const { container } = await mountApp();
     await openGuideFromLegacy(container);
     await openSettings(container);
@@ -891,7 +891,7 @@ describe("App guide and settings integration", () => {
     expect(requiredInput(container, "simulation-settings-risk-free-rate-input").value).toBe("15");
 
     const simulationCount = container.querySelectorAll(".simulation-item-row").length;
-    await clickButtonByAriaLabel(container, "Nova simulacao");
+    await clickButtonByAriaLabel(container, "Nova simulação");
     expect(container.querySelectorAll(".simulation-item-row")).toHaveLength(simulationCount);
 
     await clickButton(container, "Abrir V1 legado");
@@ -946,7 +946,7 @@ async function completeGuidedJourney(container: ParentNode): Promise<void> {
   await clickButton(container, "Próximo");
   await clickButton(container, "Gerar segmento");
   await clickButton(container, "Próximo");
-  await clickButton(container, "Avancar dia");
+  await clickButton(container, "Avançar dia");
   await clickButton(container, "Próximo");
   await clickButton(container, "Final");
   await clickButton(container, "Próximo");
@@ -1156,7 +1156,7 @@ function buildReservedFutureProject(): ProjectState {
         id: "position-petr4",
         accountId: "account-reserved",
         ticker: "PETR4",
-        name: "PETR4 sintetica",
+        name: "PETR4 sintética",
         assetClass: "stock",
         sector: "Energia",
         quantity: 100,

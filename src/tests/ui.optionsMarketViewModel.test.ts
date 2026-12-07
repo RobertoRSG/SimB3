@@ -83,7 +83,7 @@ function spotPosition(quantity: number): SimulatedPosition {
     id: "spot",
     accountId: "account-1",
     ticker: "PETR4",
-    name: "PETR4 sintetica",
+    name: "PETR4 sintética",
     assetClass: "stock",
     sector: "Energia",
     quantity,

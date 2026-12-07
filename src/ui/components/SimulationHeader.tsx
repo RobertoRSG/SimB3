@@ -22,7 +22,7 @@ export function SimulationHeader({
   return (
     <header className="simulation-header">
       <div>
-        <p className="eyebrow">Simulacao</p>
+        <p className="eyebrow">Simulação</p>
         <h1>{studyName}</h1>
       </div>
       <dl className="simulation-header-context">
@@ -31,22 +31,22 @@ export function SimulationHeader({
           <dd>{assetTicker}</dd>
         </div>
         <div>
-          <dt>Preco inicial</dt>
+          <dt>Preço inicial</dt>
           <dd>{formatCurrency(initialPrice)}</dd>
         </div>
         <div>
-          <dt>Estrategia</dt>
+          <dt>Estratégia</dt>
           <dd>{strategyName}</dd>
         </div>
         <div>
-          <dt>Cenario</dt>
+          <dt>Cenário</dt>
           <dd title={scenarioName}>{scenarioName}</dd>
         </div>
       </dl>
       <label className="simulation-period-control">
-        <span>Periodo</span>
+        <span>Período</span>
         <input
-          aria-label="Periodo da simulacao em dias"
+          aria-label="Período da simulação em dias"
           min={1}
           max={252}
           type="number"

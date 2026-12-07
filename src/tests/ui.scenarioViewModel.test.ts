@@ -35,9 +35,9 @@ describe("scenarioViewModel", () => {
     expect(getGuidedMetadataForScenario(scenario)).toMatchObject({
       title: "Choque de mercado tipo Covid",
       expectedBehavior:
-        "Preco cai com forca, volatilidade sobe e o caminho tenta se recuperar.",
-      volatilityRead: "Volatilidade sobe no estresse e ajuda a revelar drawdown teorico.",
-      eventMarker: "Choque negativo no inicio do periodo.",
+        "Preço cai com força, volatilidade sobe e o caminho tenta se recuperar.",
+      volatilityRead: "Volatilidade sobe no estresse e ajuda a revelar drawdown teórico.",
+      eventMarker: "Choque negativo no início do período.",
       disclaimer: expect.stringContaining("Não usa dados históricos reais"),
     });
   });

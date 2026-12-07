@@ -25,7 +25,7 @@ const summary: MonteCarloSummary = {
   ],
   status: "favorable",
   reading:
-    "Em 1.000 simulacoes sinteticas, a estrategia terminou positiva em 62,00% dos caminhos.",
+    "Em 1.000 simulações sintéticas, a estratégia terminou positiva em 62,00% dos caminhos.",
 };
 
 const input: MonteCarloViewModelInput = {
@@ -64,12 +64,12 @@ describe("buildMonteCarloViewModel", () => {
     expect(viewModel.state).toBe("ready");
     expect(viewModel.cards).toEqual([
       { label: "Prob. lucro", value: "62,00%", tone: "positive" },
-      { label: "Prob. prejuizo", value: "35,00%", tone: "negative" },
-      { label: "Resultado medio", value: "R$ 180,50", tone: "positive" },
+      { label: "Prob. prejuízo", value: "35,00%", tone: "negative" },
+      { label: "Resultado médio", value: "R$ 180,50", tone: "positive" },
       { label: "Faixa ruim", value: "-R$ 420,00", tone: "negative" },
       { label: "Faixa boa", value: "R$ 680,00", tone: "positive" },
     ]);
-    expect(viewModel.parameterSummary).toContain("1.000 simulacoes");
+    expect(viewModel.parameterSummary).toContain("1.000 simulações");
     expect(viewModel.parameterSummary).toContain("30 dias");
     expect(viewModel.parameterSummary).toContain("vol. 28,00%");
   });
@@ -82,7 +82,7 @@ describe("buildMonteCarloViewModel", () => {
 
     expect(viewModel.state).toBe("empty");
     expect(viewModel.emptyMessage).toBe(
-      "Monte a estrategia para estimar a distribuicao de resultados.",
+      "Monte a estratégia para estimar a distribuição de resultados.",
     );
   });
 
@@ -94,7 +94,7 @@ describe("buildMonteCarloViewModel", () => {
 
     expect(viewModel.state).toBe("invalid");
     expect(viewModel.emptyMessage).toBe(
-      "Use pelo menos 100 simulacoes para uma leitura probabilistica minima.",
+      "Use pelo menos 100 simulações para uma leitura probabilística mínima.",
     );
   });
 });

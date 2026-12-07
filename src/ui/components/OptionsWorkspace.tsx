@@ -182,7 +182,7 @@ export function OptionsWorkspace({
       </div>
 
       {onOpenGuideTopic ? (
-        <div aria-label="Explicacoes das metricas de opcoes">
+        <div aria-label="Explicações das métricas de opções">
           <GuideTopicLink topicId="option-delta-theta" onOpen={onOpenGuideTopic}>
             Entenda Delta e Theta
           </GuideTopicLink>
@@ -190,7 +190,7 @@ export function OptionsWorkspace({
             Entenda a cobertura
           </GuideTopicLink>
           <GuideTopicLink topicId="option-exercise-expiration" onOpen={onOpenGuideTopic}>
-            Entenda vencimento e exercicio
+            Entenda vencimento e exercício
           </GuideTopicLink>
           <GuideTopicLink topicId="option-moneyness" onOpen={onOpenGuideTopic}>
             Entenda ITM, ATM e OTM

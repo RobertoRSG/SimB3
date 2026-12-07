@@ -81,7 +81,7 @@ describe("GuidedOnboardingWorkspace tutorial journey", () => {
     expect(container.querySelector('[data-onboarding-target="market-playback"]')).not.toBeNull();
     expect(container.querySelector('.guided-tutorial-layer')?.getAttribute('data-interaction-passthrough')).toBe("true");
     expect(findButton(container, "Pausar").disabled).toBe(false);
-    expect(findButton(container, "Avancar dia").disabled).toBe(false);
+    expect(findButton(container, "Avançar dia").disabled).toBe(false);
     expect(findButton(container, "10x").disabled).toBe(false);
     expect(findButton(container, "Final").disabled).toBe(true);
 
@@ -95,7 +95,7 @@ describe("GuidedOnboardingWorkspace tutorial journey", () => {
     await click(container, "Próximo");
     await click(container, "Gerar segmento");
     await click(container, "Próximo");
-    await click(container, "Avancar dia");
+    await click(container, "Avançar dia");
     await click(container, "Próximo");
     await click(container, "Final");
     await click(container, "Próximo");
@@ -115,7 +115,7 @@ describe("GuidedOnboardingWorkspace tutorial journey", () => {
     expect(container.querySelector('[data-onboarding-target="market-playback"]')).not.toBeNull();
     expect(container.querySelector(".guided-tutorial-layer")?.getAttribute("data-interaction-passthrough")).toBe("true");
     expect(findButton(container, "Pausar").disabled).toBe(false);
-    expect(findButton(container, "Avancar dia").disabled).toBe(false);
+    expect(findButton(container, "Avançar dia").disabled).toBe(false);
     expect(findButton(container, "10x").disabled).toBe(false);
     expect(findButton(container, "Ir direto ao dia 180").disabled).toBe(false);
     expect(cardText(container)).toContain("experimente uma velocidade");
@@ -136,7 +136,7 @@ describe("GuidedOnboardingWorkspace tutorial journey", () => {
     expect(cardText(container)).toContain("Passo 1 de 8");
     expect(findButton(container, "Enviar ordem simulada").disabled).toBe(false);
     expect(findButton(container, "Gerar segmento").disabled).toBe(true);
-    expect(findButton(container, "Avancar dia").disabled).toBe(true);
+    expect(findButton(container, "Avançar dia").disabled).toBe(true);
     expect(findButton(container, "10x").disabled).toBe(true);
     expect(findButton(container, "PETR4").disabled).toBe(true);
     expect(findButton(container, "Próximo").disabled).toBe(true);
@@ -162,7 +162,7 @@ describe("GuidedOnboardingWorkspace tutorial journey", () => {
     expect(cardText(container)).toContain("Passo 3 de 8");
 
     await click(container, "10x");
-    await click(container, "Avancar dia");
+    await click(container, "Avançar dia");
     expect(container.textContent).toContain("Dia 1 de 30");
     await click(container, "Próximo");
     expect(cardText(container)).toContain("Passo 4 de 8");
@@ -170,7 +170,7 @@ describe("GuidedOnboardingWorkspace tutorial journey", () => {
     await click(container, "Final");
     expect(container.textContent).toContain("Dia 30 de 30");
     expect(container.querySelector('[data-testid="operational-market-chart"]')?.textContent)
-      .toContain("0:Compra de acao");
+      .toContain("0:Compra de ação");
     await click(container, "Próximo");
     expect(cardText(container)).toContain("Leitura 1 de 4");
     expect(cardText(container)).toContain("Timeline funciona como ledger");

@@ -15,8 +15,8 @@ const analysis: StrategyAnalysis = {
   },
   zones: {
     profit: ["Lucro estimado acima de R$ 30,00 no intervalo analisado."],
-    loss: ["Prejuizo estimado abaixo de R$ 30,00 no intervalo analisado."],
-    neutral: ["Equilibrio proximo de R$ 30,00."],
+    loss: ["Prejuízo estimado abaixo de R$ 30,00 no intervalo analisado."],
+    neutral: ["Equilíbrio próximo de R$ 30,00."],
   },
   expirationSummary: {
     hasOptions: true,
@@ -24,17 +24,17 @@ const analysis: StrategyAnalysis = {
     optionLegCount: 1,
     soldOptionCount: 1,
     exerciseVsCloseText:
-      "No ponto temporal atual, o encerramento teorico esta R$ 20,00 acima do exercicio teorico.",
+      "No ponto temporal atual, o encerramento teórico está R$ 20,00 acima do exercício teórico.",
     summaryText:
-      "A carteira possui 1 opcao, com vencimento mais proximo em 30 dias. Ha 1 opcao vendida que pode gerar obrigacao teorica se ficar dentro do dinheiro.",
+      "A carteira possui 1 opção, com vencimento mais próximo em 30 dias. Há 1 opção vendida que pode gerar obrigação teórica se ficar dentro do dinheiro.",
   },
   warnings: [
-    "Venda de opcao pode gerar obrigacao teorica no vencimento.",
-    "Analise sintetica: nao considera custos, impostos, liquidez, dividendos ou dados reais de mercado.",
+    "Venda de opção pode gerar obrigação teórica no vencimento.",
+    "Análise sintética: não considera custos, impostos, liquidez, dividendos ou dados reais de mercado.",
   ],
   suggestedAppActions: [
     "Compare esta carteira com uma estrutura protegida.",
-    "Teste cenarios sinteticos de alta, queda e lateralizacao.",
+    "Teste cenários sintéticos de alta, queda e lateralizacao.",
   ],
 };
 
@@ -76,7 +76,7 @@ describe("buildGuidedReviewSteps", () => {
       },
       {
         id: "risk",
-        title: "Quais riscos merecem atencao?",
+        title: "Quais riscos merecem atenção?",
         body: analysis.warnings.join(" "),
       },
       {

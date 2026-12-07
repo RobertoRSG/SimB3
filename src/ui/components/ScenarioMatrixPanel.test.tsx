@@ -8,7 +8,7 @@ const matrix = {
   portfolioId: "portfolio-1",
   portfolioName: "Trava PETR4",
   baseAssetTicker: "PETR4",
-  baseAssetName: "PETR4 sintetica",
+  baseAssetName: "PETR4 sintética",
   summary: {
     totalScenarios: 2,
     positiveScenarios: 1,
@@ -17,14 +17,14 @@ const matrix = {
     bestScenario: null,
     worstScenario: null,
     largestDrawdownScenario: null,
-    dominantPattern: "Distribuicao mista de resultados nos cenarios sinteticos.",
-    summaryText: "1 cenario positivo, 1 negativo e 0 neutros.",
+    dominantPattern: "Distribuição mista de resultados nos cenários sintéticos.",
+    summaryText: "1 cenário positivo, 1 negativo e 0 neutros.",
   },
   rows: [
     {
       scenarioId: "scenario-gradual-up",
       scenarioName: "Alta gradual",
-      scenarioBehavior: "Alta gradual do ativo sintetico",
+      scenarioBehavior: "Alta gradual do ativo sintético",
       finalResult: 1250.5,
       returnPercent: 0.125,
       maxDrawdownAmount: 110.25,
@@ -32,8 +32,8 @@ const matrix = {
       bestPnl: 1300,
       worstPnl: -110.25,
       finalUnderlyingPrice: 34.5,
-      statusLabel: "Resultado positivo com oscilacao",
-      interpretation: "O cenario encerrou com resultado positivo.",
+      statusLabel: "Resultado positivo com oscilação",
+      interpretation: "O cenário encerrou com resultado positivo.",
     },
     {
       scenarioId: "scenario-sharp-drop",
@@ -46,8 +46,8 @@ const matrix = {
       bestPnl: 40,
       worstPnl: -550,
       finalUnderlyingPrice: 21,
-      statusLabel: "Resultado negativo no cenario",
-      interpretation: "O cenario encerrou com resultado negativo.",
+      statusLabel: "Resultado negativo no cenário",
+      interpretation: "O cenário encerrou com resultado negativo.",
     },
   ],
 } satisfies ScenarioMatrixViewModel;
@@ -63,35 +63,35 @@ describe("ScenarioMatrixPanel", () => {
       />,
     );
 
-    expect(markup).toContain("Comparacao de cenarios");
-    expect(markup).toContain("Cenarios simulados");
-    expect(markup).toContain("1 cenario positivo, 1 negativo e 0 neutros.");
+    expect(markup).toContain("Comparação de cenários");
+    expect(markup).toContain("Cenários simulados");
+    expect(markup).toContain("1 cenário positivo, 1 negativo e 0 neutros.");
     expect(markup).toContain("1/2");
     expect(markup).toContain("Positivos");
     expect(markup).toContain("Negativos");
     expect(markup).toContain("Neutros");
-    expect(markup).toContain("Padrao");
-    expect(markup).toContain("Distribuicao mista de resultados nos cenarios sinteticos.");
-    expect(markup).toContain("Cenario simulado");
+    expect(markup).toContain("Padrão");
+    expect(markup).toContain("Distribuição mista de resultados nos cenários sintéticos.");
+    expect(markup).toContain("Cenário simulado");
     expect(markup).toContain("Resultado");
     expect(markup).toContain("Retorno");
     expect(markup).toContain("Drawdown");
     expect(markup).toContain("Leitura");
     expect(markup).toContain("Detalhar");
     expect(markup).toContain("<table");
-    expect(markup).toContain("aria-label=\"Comparacao de cenarios\"");
+    expect(markup).toContain("aria-label=\"Comparação de cenários\"");
     expect(markup).toContain("<thead>");
     expect(markup).toContain("<tbody>");
     expect(markup).toContain("scope=\"row\"");
     expect(markup).toContain("Alta gradual");
-    expect(markup).toContain("Alta gradual do ativo sintetico");
-    expect(markup).toContain("Resultado positivo com oscilacao");
-    expect(markup).toContain("O cenario encerrou com resultado positivo.");
+    expect(markup).toContain("Alta gradual do ativo sintético");
+    expect(markup).toContain("Resultado positivo com oscilação");
+    expect(markup).toContain("O cenário encerrou com resultado positivo.");
     expect(markup).toContain("R$ 1.250,50");
     expect(markup).toContain("12,50%");
     expect(markup).toContain("R$ 110,25");
     expect(markup).toContain("Queda brusca");
-    expect(markup).toContain("Resultado negativo no cenario");
+    expect(markup).toContain("Resultado negativo no cenário");
     expect(markup).toContain("aria-pressed=\"true\"");
     expect(markup).toContain("scenario-comparison");
   });
@@ -106,7 +106,7 @@ describe("ScenarioMatrixPanel", () => {
     const buttons = findElementsByType(tree, "button");
 
     expect(buttons).toHaveLength(2);
-    expect(textContent(buttons[0])).toContain("Usar no grafico");
+    expect(textContent(buttons[0])).toContain("Usar no gráfico");
     expect(buttons[0].props["aria-pressed"]).toBe(true);
     expect(buttons[0].props.className).toContain("is-selected");
     expect(buttons[1].props["aria-pressed"]).toBe(false);

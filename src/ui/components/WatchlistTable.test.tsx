@@ -15,7 +15,7 @@ describe("WatchlistTable", () => {
 
     expect(markup).toContain('class="watchlist-table"');
     expect(markup).toContain("Ticker");
-    expect(markup).toContain("Variacao");
+    expect(markup).toContain("Variação");
     expect(markup).toContain("Volume");
     expect(markup).toContain("PETR4");
     expect(markup).toContain("VALE3");

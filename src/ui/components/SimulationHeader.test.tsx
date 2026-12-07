@@ -10,10 +10,10 @@ describe("SimulationHeader", () => {
         studyName="Estudo PETR4"
         assetTicker="PETR4"
         initialPrice={32}
-        strategyName="Acao + call vendida"
-        scenarioName="Choque sintetico"
+        strategyName="Ação + call vendida"
+        scenarioName="Choque sintético"
         durationDays={90}
-        dataStatus="Simulacao local com dados sinteticos"
+        dataStatus="Simulação local com dados sintéticos"
         onDurationDaysChange={() => undefined}
       />,
     );
@@ -21,14 +21,14 @@ describe("SimulationHeader", () => {
     expect(markup).toContain("Estudo PETR4");
     expect(markup).toContain("PETR4");
     expect(markup).toContain("R$ 32,00");
-    expect(markup).toContain("Acao + call vendida");
-    expect(markup).toContain("Choque sintetico");
-    expect(markup).toContain('title="Choque sintetico"');
-    expect(markup).toContain('aria-label="Periodo da simulacao em dias"');
+    expect(markup).toContain("Ação + call vendida");
+    expect(markup).toContain("Choque sintético");
+    expect(markup).toContain('title="Choque sintético"');
+    expect(markup).toContain('aria-label="Período da simulação em dias"');
     expect(markup).toContain('min="1"');
     expect(markup).toContain('max="252"');
     expect(markup).toContain('value="90"');
-    expect(markup).toContain("Simulacao local com dados sinteticos");
+    expect(markup).toContain("Simulação local com dados sintéticos");
     expect(markup).not.toContain("Executar ordem");
     expect(markup).not.toContain("Comprar agora");
     expect(markup).not.toContain("Vender agora");
@@ -40,10 +40,10 @@ describe("SimulationHeader", () => {
       studyName: "Estudo PETR4",
       assetTicker: "PETR4",
       initialPrice: 32,
-      strategyName: "Acao + call vendida",
-      scenarioName: "Choque sintetico",
+      strategyName: "Ação + call vendida",
+      scenarioName: "Choque sintético",
       durationDays: 90,
-      dataStatus: "Simulacao local com dados sinteticos",
+      dataStatus: "Simulação local com dados sintéticos",
       onDurationDaysChange,
     });
     const input = findElementByType<{

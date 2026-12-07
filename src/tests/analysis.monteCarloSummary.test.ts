@@ -124,7 +124,7 @@ describe("buildMonteCarloSummary", () => {
   it("generates study-oriented reading without recommendation language", () => {
     const summary = buildMonteCarloSummary(input);
 
-    expect(summary.reading).toContain("10 simulacoes sinteticas");
+    expect(summary.reading).toContain("10 simulações sintéticas");
     expect(summary.reading).toContain("70,00%");
     expect(summary.reading.toLowerCase()).not.toContain("compre");
     expect(summary.reading.toLowerCase()).not.toContain("venda agora");

@@ -7,13 +7,13 @@ describe("InsightSummary", () => {
     const markup = renderToStaticMarkup(
       <InsightSummary
         status="promising"
-        title="Promissora com atencao"
+        title="Promissora com atenção"
         interpretation="Gerou lucro, mas sofreu perda no caminho."
       />,
     );
 
-    expect(markup).toContain("Leitura da simulacao");
-    expect(markup).toContain("Promissora com atencao");
+    expect(markup).toContain("Leitura da simulação");
+    expect(markup).toContain("Promissora com atenção");
     expect(markup).toContain("Gerou lucro, mas sofreu perda no caminho.");
     expect(markup).not.toContain("Comprar agora");
     expect(markup).not.toContain("Vender agora");

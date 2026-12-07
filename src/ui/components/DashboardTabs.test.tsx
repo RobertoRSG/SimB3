@@ -4,7 +4,7 @@ import { DashboardTabs, type DashboardTab } from "./DashboardTabs";
 
 const tabs = [
   { id: "study", label: "Estudo" },
-  { id: "diagnostic", label: "Diagnostico" },
+  { id: "diagnostic", label: "Diagnóstico" },
   { id: "replay", label: "Replay" },
   { id: "details", label: "Detalhes" },
 ] satisfies DashboardTab[];
@@ -13,12 +13,12 @@ describe("DashboardTabs", () => {
   it("links every top-level tab to an existing dashboard tabpanel", () => {
     const markup = renderToStaticMarkup(
       <DashboardTabs activeTab="details" tabs={tabs} onChange={() => undefined}>
-        <p>Conteudo tecnico</p>
+        <p>Conteúdo técnico</p>
       </DashboardTabs>,
     );
 
     expect(markup).toContain("Estudo");
-    expect(markup).toContain("Diagnostico");
+    expect(markup).toContain("Diagnóstico");
     expect(markup).toContain("Replay");
     expect(markup).toContain("Detalhes");
     expect(markup).toContain(
@@ -36,7 +36,7 @@ describe("DashboardTabs", () => {
     expect(markup).toContain(
       'class="dashboard-content" id="dashboard-panel-details" role="tabpanel" aria-labelledby="dashboard-tab-details"',
     );
-    expect(markup).toContain("Conteudo tecnico");
+    expect(markup).toContain("Conteúdo técnico");
 
     const controlledPanelIds = [...markup.matchAll(/aria-controls="([^"]+)"/g)].map(
       ([, panelId]) => panelId,

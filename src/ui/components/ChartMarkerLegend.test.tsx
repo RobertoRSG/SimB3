@@ -11,7 +11,7 @@ function buildMarker(overrides: Partial<OperationalMarkerViewModel> = {}): Opera
     fill: "#22c55e",
     ring: null,
     anchor: "low",
-    label: "Compra de acao",
+    label: "Compra de ação",
     tooltip: "Dia 1 — Compra de 100 PETR4 a R$ 30,00.",
     kind: "order_executed",
     ...overrides,
@@ -21,8 +21,8 @@ function buildMarker(overrides: Partial<OperationalMarkerViewModel> = {}): Opera
 describe("ChartMarkerLegend", () => {
   it("renders one chip per distinct marker label, deduplicating repeats", () => {
     const markers = [
-      buildMarker({ id: "buy-1", day: 1, label: "Compra de acao" }),
-      buildMarker({ id: "buy-2", day: 2, label: "Compra de acao" }),
+      buildMarker({ id: "buy-1", day: 1, label: "Compra de ação" }),
+      buildMarker({ id: "buy-2", day: 2, label: "Compra de ação" }),
       buildMarker({
         id: "sell-call",
         day: 3,
@@ -38,9 +38,9 @@ describe("ChartMarkerLegend", () => {
     const markup = renderToStaticMarkup(<ChartMarkerLegend markers={markers} />);
 
     expect(markup).toContain("chart-marker-legend");
-    expect(markup).toContain("Compra de acao");
+    expect(markup).toContain("Compra de ação");
     expect(markup).toContain("Venda de call");
-    expect(markup.match(/Compra de acao/g)).toHaveLength(1);
+    expect(markup.match(/Compra de ação/g)).toHaveLength(1);
   });
 
   it("renders nothing when there are no markers", () => {
@@ -58,8 +58,8 @@ describe("ChartMarkerLegend", () => {
         fill: "rgba(234, 179, 8, 0.24)",
         ring: "#eab308",
         anchor: "high",
-        label: "Exercicio",
-        tooltip: "Dia 4 — Exercicio de PETR4-C-33 com entrega do ativo.",
+        label: "Exercício",
+        tooltip: "Dia 4 — Exercício de PETR4-C-33 com entrega do ativo.",
         kind: "option_exercised",
       }),
     ];
@@ -79,7 +79,7 @@ describe("ChartMarkerLegend", () => {
         fill: "#22c55e",
         ring: null,
         anchor: "low",
-        label: "Compra de acao",
+        label: "Compra de ação",
       }),
     ];
 

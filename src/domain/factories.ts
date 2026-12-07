@@ -12,12 +12,12 @@ export function createDefaultSimulation(): Simulation {
 
   return {
     id: id("sim"),
-    name: "Estudo PETR4 sintetica",
+    name: "Estudo PETR4 sintética",
     createdAt,
     updatedAt: createdAt,
     baseAsset: {
       ticker: "PETR4",
-      name: "PETR4 sintetica",
+      name: "PETR4 sintética",
       initialPrice: DEFAULT_PETR4_PRICE,
     },
     initialAssetPrices: buildCatalogInitialAssetPrices(),
@@ -34,7 +34,7 @@ export function createDefaultSimulation(): Simulation {
 export function createDefaultScenarioConfig(): ScenarioConfig {
   return {
     id: id("scenario"),
-    name: "Cenario base lateral",
+    name: "Cenário base lateral",
     kind: "calm_sideways",
     driftAnnual: 0,
     volatilityAnnual: 0.28,
@@ -59,7 +59,7 @@ export function createDefaultTradeThesis(simulation: Simulation): TradeThesis {
     invalidationPrice: Math.round(initialPrice * 0.9375 * 100) / 100,
     availableCapital: 5000,
     maxAcceptableLoss: 1000,
-    notes: "Hipotese inicial para validar a operacao antes da execucao.",
+    notes: "Hipótese inicial para validar a operação antes da execução.",
     createdAt,
     updatedAt: createdAt,
   };

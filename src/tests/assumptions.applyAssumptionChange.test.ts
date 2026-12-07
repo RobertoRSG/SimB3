@@ -113,7 +113,7 @@ function createEvent(overrides: Partial<TimelineEvent> = {}): TimelineEvent {
     day: 30,
     kind: "playback_paused",
     label: "Playback pausado",
-    detail: "Mercado sintetico pausado.",
+    detail: "Mercado sintético pausado.",
     cashImpact: 0,
     portfolioValueAfter: 50_000,
     createdAt: "2026-01-01T00:00:00.000Z",

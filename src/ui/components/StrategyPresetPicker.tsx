@@ -10,10 +10,10 @@ export function StrategyPresetPicker({ onApplyPreset }: StrategyPresetPickerProp
     <section className="panel preset-picker" aria-labelledby="preset-picker-title">
       <div className="panel-header">
         <div>
-          <p className="eyebrow">Estrategias prontas</p>
+          <p className="eyebrow">Estratégias prontas</p>
           <h2 id="preset-picker-title">Aplicar em nova carteira</h2>
         </div>
-        <p className="muted">Estruturas sinteticas para estudo, sem recomendacao operacional.</p>
+        <p className="muted">Estruturas sintéticas para estudo, sem recomendação operacional.</p>
       </div>
 
       <div className="preset-grid">

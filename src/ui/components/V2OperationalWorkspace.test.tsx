@@ -59,7 +59,7 @@ function createWorkspace(
       account={account}
       timeline={timeline}
       assets={ASSET_CATALOG}
-      simulationName="Estudo PETR4 sintetica"
+      simulationName="Estudo PETR4 sintética"
       onRenameSimulation={() => {}}
       currentDay={18}
       segmentEndDay={30}
@@ -69,14 +69,14 @@ function createWorkspace(
       orderSide="buy"
       orderQuantity="100"
       orderPrice="32"
-      checkpointName="Inicio"
-      marketChart={<section>Grafico operacional</section>}
-      playbackControls={<section>Controles de mercado <button>Gerar proximo segmento</button></section>}
+      checkpointName="Início"
+      marketChart={<section>Gráfico operacional</section>}
+      playbackControls={<section>Controles de mercado <button>Gerar próximo segmento</button></section>}
       pendingOrdersPanel={<section>Ordens limitadas</section>}
       analysisMode={analysisMode}
       onAnalysisModeChange={onAnalysisModeChange}
       payoffPanel={<section>Curva de payoff operacional</section>}
-      riskPanel={<section>Corredor de sobrevivencia</section>}
+      riskPanel={<section>Corredor de sobrevivência</section>}
       historyPanel={historyPanel}
       checkpoints={[]}
       ribbonItems={ribbonItems}
@@ -137,21 +137,21 @@ describe("V2OperationalWorkspace", () => {
     expect(markup).toContain("Ordem simulada");
     expect(markup).toContain("simulated-order-ticker-select");
     expect(markup).toContain(
-      "Simulacao sintetica — usa referencias iniciais datadas, sem cotacoes ao vivo da B3 ou",
+      "Simulação sintética — usa referências iniciais datadas, sem cotações ao vivo da B3 ou",
     );
-    expect(markup).toContain("recomendacao de investimento.");
+    expect(markup).toContain("recomendação de investimento.");
   });
 
   it("switches the dominant stage between market and portfolio risk", () => {
     const marketMarkup = renderWorkspace("market");
     const riskMarkup = renderWorkspace("risk");
 
-    expect(marketMarkup).toContain("Grafico operacional");
+    expect(marketMarkup).toContain("Gráfico operacional");
     expect(marketMarkup).toContain("Controles de mercado");
-    expect(marketMarkup).not.toContain("Corredor de sobrevivencia");
+    expect(marketMarkup).not.toContain("Corredor de sobrevivência");
     expect(riskMarkup).toContain("Risco da carteira");
-    expect(riskMarkup).toContain("Corredor de sobrevivencia");
-    expect(riskMarkup).not.toContain("Grafico operacional");
+    expect(riskMarkup).toContain("Corredor de sobrevivência");
+    expect(riskMarkup).not.toContain("Gráfico operacional");
     expect(riskMarkup).not.toContain("Controles de mercado");
     expect(riskMarkup).toContain("account-summary-card");
     expect(riskMarkup.match(/account-summary-card/g)).toHaveLength(1);
@@ -167,7 +167,7 @@ describe("V2OperationalWorkspace", () => {
     expect(marketMarkup).not.toContain("Curva de payoff operacional");
     expect(payoffMarkup).toContain("Payoff da estratégia");
     expect(payoffMarkup).toContain("Curva de payoff operacional");
-    expect(payoffMarkup).not.toContain("Grafico operacional");
+    expect(payoffMarkup).not.toContain("Gráfico operacional");
     expect(payoffMarkup).toContain(
       'id="operational-payoff-panel" role="tabpanel" aria-labelledby="operational-payoff-tab"',
     );
@@ -178,7 +178,7 @@ describe("V2OperationalWorkspace", () => {
     const riskMarkup = renderWorkspace("risk");
 
     expect(marketMarkup).toContain('role="tablist"');
-    expect(marketMarkup).toContain('aria-label="Visualizacao principal"');
+    expect(marketMarkup).toContain('aria-label="Visualização principal"');
     expect(marketMarkup).toContain('id="operational-market-tab"');
     expect(marketMarkup).toContain('aria-controls="operational-market-panel"');
     expect(marketMarkup).toContain('aria-selected="true" tabindex="0"');
@@ -198,7 +198,7 @@ describe("V2OperationalWorkspace", () => {
       'id="operational-market-panel" role="tabpanel" aria-labelledby="operational-market-tab"',
     );
     expect(riskMarkup.indexOf("v2-analysis-mode-tabs")).toBeLessThan(
-      riskMarkup.indexOf("Corredor de sobrevivencia"),
+      riskMarkup.indexOf("Corredor de sobrevivência"),
     );
   });
 
@@ -243,7 +243,7 @@ describe("V2OperationalWorkspace", () => {
     const markup = renderWorkspace();
 
     expect(markup).toContain("simulation-name-editor");
-    expect(markup).toContain("Estudo PETR4 sintetica");
+    expect(markup).toContain("Estudo PETR4 sintética");
     expect(markup).toContain("Renomear");
     expect(markup.indexOf("simulation-name-editor")).toBeLessThan(
       markup.indexOf("ticker-ribbon"),
@@ -335,17 +335,17 @@ describe("V2OperationalWorkspace", () => {
   });
 
   it("gates the history panel content behind the history analysis mode", async () => {
-    const historyContent = <div>Conteudo do historico</div>;
+    const historyContent = <div>Conteúdo do histórico</div>;
 
     const historyMounted = await mount(createWorkspace("history", undefined, historyContent));
     const historyPanel = historyMounted.container.querySelector("#operational-history-panel");
     expect(historyPanel).not.toBeNull();
-    expect(historyPanel?.textContent).toContain("Conteudo do historico");
+    expect(historyPanel?.textContent).toContain("Conteúdo do histórico");
     expect(historyPanel?.hasAttribute("hidden")).toBe(false);
     await historyMounted.unmount();
 
     const marketMounted = await mount(createWorkspace("market", undefined, historyContent));
-    expect(marketMounted.container.textContent).not.toContain("Conteudo do historico");
+    expect(marketMounted.container.textContent).not.toContain("Conteúdo do histórico");
     await marketMounted.unmount();
   });
 

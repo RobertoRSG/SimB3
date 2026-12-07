@@ -275,13 +275,13 @@ describe("App V2 operational state helpers", () => {
     });
     const result = buildV2CheckpointState({
       account: started.simulatedAccounts[0],
-      checkpointName: "Inicio",
+      checkpointName: "Início",
       accountCheckpoints: [],
       createdAt,
     });
 
     expect(result.accountCheckpoints[0]).toMatchObject({
-      name: "Inicio",
+      name: "Início",
       equity: 50000,
       cashBalance: 50000,
     });

@@ -163,7 +163,7 @@ function buildMarkers(valuations: PortfolioValuationPoint[]): ReplayMarker[] {
   );
 
   return [
-    { id: "start", label: "Inicio", day: startDay },
+    { id: "start", label: "Início", day: startDay },
     { id: "worst", label: "Pior ponto", day: worst?.day ?? startDay },
     { id: "final", label: "Final", day: finalDay },
   ];
@@ -266,10 +266,10 @@ function buildExerciseSummary(
     status: "has-options",
     label:
       Math.abs(comparison.totals.difference) < 0.01
-        ? "Encerramento teorico proximo do exercicio"
+        ? "Encerramento teórico próximo do exercício"
         : comparison.totals.difference > 0
-          ? "Encerramento teorico acima do exercicio"
-          : "Exercicio teorico acima do encerramento",
+          ? "Encerramento teórico acima do exercício"
+          : "Exercício teórico acima do encerramento",
     exerciseValue: comparison.totals.exerciseValue,
     closeValue: comparison.totals.closeValue,
     difference: comparison.totals.difference,
@@ -329,7 +329,7 @@ function buildReading({
   const expirationLabel =
     nearestExpirationDaysRemaining === null
       ? ""
-      : ` e ${nearestExpirationDaysRemaining} dias ate o vencimento mais proximo`;
+      : ` e ${nearestExpirationDaysRemaining} dias até o vencimento mais próximo`;
   const mainLeg = legRows.reduce<ReplayLegRow | null>(
     (selected, row) =>
       !selected || Math.abs(row.pnlContribution) > Math.abs(selected.pnlContribution)
@@ -341,7 +341,7 @@ function buildReading({
     ? ` Maior impacto observado: ${mainLeg.assetLabel.toLowerCase()} ${mainLeg.operationLabel.toLowerCase()}.`
     : "";
 
-  return `Dia ${selectedDay}: a estrategia mostra ${resultLabel} no cenario${strikeLabel}${expirationLabel}.${impactLabel}`;
+  return `Dia ${selectedDay}: a estratégia mostra ${resultLabel} no cenário${strikeLabel}${expirationLabel}.${impactLabel}`;
 }
 
 function isOptionLegWithStrike(
@@ -391,7 +391,7 @@ function isIncompleteOptionLeg(leg: Leg): boolean {
 
 function labelAsset(assetClass: AssetClass): string {
   const labels: Record<AssetClass, string> = {
-    stock: "Acao",
+    stock: "Ação",
     etf: "ETF",
     call: "Call",
     put: "Put",

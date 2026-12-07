@@ -560,7 +560,7 @@ describe("classificacao visual dos marcadores", () => {
       fill: "#22c55e",
       ring: null,
       anchor: "low",
-      label: "Compra de acao",
+      label: "Compra de ação",
     });
     expect(markers[0].tooltip).toContain("100");
     expect(markers[0].tooltip).toContain("PETR4");
@@ -582,7 +582,7 @@ describe("classificacao visual dos marcadores", () => {
       fill: "#ef4444",
       ring: null,
       anchor: "high",
-      label: "Venda de acao",
+      label: "Venda de ação",
     });
   });
 
@@ -638,7 +638,7 @@ describe("classificacao visual dos marcadores", () => {
       shape: "diamond",
       fill: "#ef4444",
       ring: null,
-      label: "Venda de opcao",
+      label: "Venda de opção",
       anchor: "high",
     });
   });
@@ -682,7 +682,7 @@ describe("classificacao visual dos marcadores", () => {
     expect(exercised[0]).toMatchObject({
       shape: "diamond",
       ring: "#eab308",
-      label: "Exercicio",
+      label: "Exercício",
     });
     expect(expired[0]).toMatchObject({
       shape: "circle",
@@ -777,13 +777,13 @@ describe("classificacao visual dos marcadores", () => {
 
     expect(buildLifecycleViewModel("VALE3").markers.map((marker) => marker.label)).toEqual([
       "Venda de call",
-      "Exercicio",
+      "Exercício",
     ]);
     expect(buildLifecycleViewModel("PETR4").markers).toEqual([]);
   });
 });
 
-describe("overlays de opcao", () => {
+describe("overlays de opção", () => {
   function optionPosition(
     id: string,
     overrides: Partial<SimulatedPosition> = {},
@@ -794,7 +794,7 @@ describe("overlays de opcao", () => {
       ticker: "PETR4-C-33-3300",
       name: "PETR4-C-33-3300",
       assetClass: "call",
-      sector: "Opcoes",
+      sector: "Opções",
       quantity: 1,
       averagePrice: 5,
       lastPrice: 5.2,

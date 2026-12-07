@@ -29,7 +29,7 @@ export function buildGuidedReviewSteps(analysis: StrategyAnalysis): GuidedReview
     },
     {
       id: "risk",
-      title: "Quais riscos merecem atencao?",
+      title: "Quais riscos merecem atenção?",
       body: analysis.warnings.join(" "),
     },
     {

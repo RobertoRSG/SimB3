@@ -15,7 +15,7 @@ const viewModel: OperationalAccountViewModel = {
     {
       id: "pos-1",
       ticker: "PETR4",
-      name: "PETR4 sintetica",
+      name: "PETR4 sintética",
       sector: "Energia",
       quantity: "500,00",
       averagePrice: "R$ 32,00",
@@ -55,6 +55,6 @@ describe("AccountPositionsPanel", () => {
     const emptyViewModel: OperationalAccountViewModel = { ...viewModel, positions: [] };
     const markup = renderToStaticMarkup(<AccountPositionsPanel viewModel={emptyViewModel} />);
 
-    expect(markup).toContain("Nenhuma posicao aberta.");
+    expect(markup).toContain("Nenhuma posição aberta.");
   });
 });

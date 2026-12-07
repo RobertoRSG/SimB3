@@ -115,16 +115,16 @@ export function ScenarioPanel({
     <section className="panel scenario-panel">
       <div className="panel-header">
         <div>
-          <p className="eyebrow">Cenarios</p>
-          <h2>Cenario sintetico</h2>
+          <p className="eyebrow">Cenários</p>
+          <h2>Cenário sintético</h2>
         </div>
         <span className="muted">Selecionado: {selectedScenario.name}</span>
       </div>
 
       <div className="scenario-note-row">
         <p className="muted">
-          Edicoes manuais afetam apenas o preview desta tela. O preset selecionado e salvo na
-          simulacao.
+          Edições manuais afetam apenas o preview desta tela. O preset selecionado é salvo na
+          simulação.
         </p>
         {hasLocalEdits ? (
           <button type="button" onClick={resetToPreset}>
@@ -159,7 +159,7 @@ export function ScenarioPanel({
         </label>
         <ScenarioNumberInput
           field="durationDays"
-          label="Duracao (dias)"
+          label="Duração (dias)"
           min="1"
           rawFields={rawFields}
           step="1"

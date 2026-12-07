@@ -79,7 +79,7 @@ export function buildRunHistoryItems(
     .map((run) => ({
       id: run.id,
       createdAt: run.createdAt,
-      title: getStringParameter(run, "scenarioName") ?? "Execucao temporal",
+      title: getStringParameter(run, "scenarioName") ?? "Execução temporal",
       subtitle: getPortfolioNames(run).join(", ") || "Carteira sem nome",
       summary: getRunSummary(run),
     }));
@@ -95,8 +95,8 @@ export function getRunPreview(run: SimulationRun | null): RunPreview | null {
   const temporal = run.results.temporal;
 
   return {
-    simulationName: getStringParameter(run, "simulationName") ?? "Simulacao sem nome",
-    scenarioName: getStringParameter(run, "scenarioName") ?? "Cenario nao informado",
+    simulationName: getStringParameter(run, "simulationName") ?? "Simulação sem nome",
+    scenarioName: getStringParameter(run, "scenarioName") ?? "Cenário não informado",
     portfolioNames: getPortfolioNames(run),
     baseAsset: [baseTicker, baseName].filter(Boolean).join(" - "),
     initialPrice: getNumberParameter(run, "initialPrice"),

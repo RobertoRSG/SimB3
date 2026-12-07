@@ -19,7 +19,7 @@ function createAccount(): SimulatedAccount {
         id: "position-1",
         accountId: "account-1",
         ticker: "PETR4",
-        name: "PETR4 sintetica",
+        name: "PETR4 sintética",
         assetClass: "stock",
         sector: "Energia",
         quantity: 100,

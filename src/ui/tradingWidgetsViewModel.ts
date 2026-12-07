@@ -209,7 +209,7 @@ export function buildAssetQuoteBoard(
   return {
     ticker: asset.ticker,
     name: asset.name,
-    exchange: "B3 sintetica",
+    exchange: "B3 sintética",
     price: formatCurrency(snapshot.lastClose),
     changePercent: formatSignedPercent(change),
     positive: change >= 0,

@@ -48,6 +48,6 @@ describe("OrderBookLadder", () => {
   it("labels the ladder as a synthetic book", () => {
     const markup = renderToStaticMarkup(<OrderBookLadder {...baseProps} />);
 
-    expect(markup).toContain('aria-label="Livro de ofertas sintetico"');
+    expect(markup).toContain('aria-label="Livro de ofertas sintético"');
   });
 });

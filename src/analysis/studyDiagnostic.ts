@@ -212,8 +212,8 @@ function buildConclusion({
   if (totalResult < 0) {
     return {
       status: "rejected",
-      title: "Resultado negativo neste cenario",
-      interpretation: "O estudo nao gerou resultado positivo neste cenario.",
+      title: "Resultado negativo neste cenário",
+      interpretation: "O estudo não gerou resultado positivo neste cenário.",
       recommendedStudyAction: "reject_in_scenario",
     };
   }
@@ -221,8 +221,8 @@ function buildConclusion({
   if (totalResult === 0) {
     return {
       status: "rejected",
-      title: "Resultado neutro neste cenario",
-      interpretation: "O estudo encerrou sem resultado direcional neste cenario.",
+      title: "Resultado neutro neste cenário",
+      interpretation: "O estudo encerrou sem resultado direcional neste cenário.",
       recommendedStudyAction: "reject_in_scenario",
     };
   }
@@ -231,7 +231,7 @@ function buildConclusion({
     return {
       status: "adjust",
       title: "Resultado positivo com risco elevado",
-      interpretation: "O estudo teve lucro, mas o recuo superou a perda aceitavel.",
+      interpretation: "O estudo teve lucro, mas o recuo superou a perda aceitável.",
       recommendedStudyAction: "adjust_assumptions",
     };
   }
@@ -240,7 +240,7 @@ function buildConclusion({
     return {
       status: "validated",
       title: "Resultado positivo relevante",
-      interpretation: "O estudo teve retorno positivo relevante no cenario analisado.",
+      interpretation: "O estudo teve retorno positivo relevante no cenário analisado.",
       recommendedStudyAction: "continue_study",
     };
   }
@@ -248,7 +248,7 @@ function buildConclusion({
   return {
     status: "promising",
     title: "Resultado positivo moderado",
-    interpretation: "O estudo teve lucro, mas ainda pede comparacao com outros cenarios.",
+    interpretation: "O estudo teve lucro, mas ainda pede comparação com outros cenários.",
     recommendedStudyAction: "compare_scenario",
   };
 }

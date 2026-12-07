@@ -44,7 +44,7 @@ export function PortfolioManager({
       </div>
 
       <div className="portfolio-manager-grid">
-        <div className="portfolio-tabs" aria-label="Carteiras da simulacao">
+        <div className="portfolio-tabs" aria-label="Carteiras da simulação">
           {portfolios.map((portfolio) => (
             <button
               className={
@@ -109,7 +109,7 @@ export function PortfolioManager({
               Excluir
             </button>
             <button type="button" onClick={onTogglePresetPicker}>
-              Aplicar estrategia
+              Aplicar estratégia
             </button>
           </div>
         </div>

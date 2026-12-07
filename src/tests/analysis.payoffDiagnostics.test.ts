@@ -19,8 +19,8 @@ describe("buildPayoffDiagnostics", () => {
       riskProfile: "range-bound",
       zones: {
         profit: ["Lucro estimado acima de R$ 32,00 no intervalo analisado."],
-        loss: ["Prejuizo estimado abaixo de R$ 32,00 no intervalo analisado."],
-        neutral: ["Equilibrio proximo de R$ 32,00."],
+        loss: ["Prejuízo estimado abaixo de R$ 32,00 no intervalo analisado."],
+        neutral: ["Equilíbrio próximo de R$ 32,00."],
       },
     });
   });
@@ -89,8 +89,8 @@ describe("buildPayoffDiagnostics", () => {
         "Lucro estimado abaixo de R$ 30,00 no intervalo analisado.",
         "Lucro estimado acima de R$ 40,00 no intervalo analisado.",
       ],
-      loss: ["Prejuizo estimado entre R$ 30,00 e R$ 40,00 no intervalo analisado."],
-      neutral: ["Equilibrio proximo de R$ 30,00.", "Equilibrio proximo de R$ 40,00."],
+      loss: ["Prejuízo estimado entre R$ 30,00 e R$ 40,00 no intervalo analisado."],
+      neutral: ["Equilíbrio próximo de R$ 30,00.", "Equilíbrio próximo de R$ 40,00."],
     });
   });
 
@@ -106,10 +106,10 @@ describe("buildPayoffDiagnostics", () => {
     expect(buildPayoffDiagnostics(payoffSeries, 35).zones).toEqual({
       profit: ["Lucro estimado entre R$ 30,00 e R$ 40,00 no intervalo analisado."],
       loss: [
-        "Prejuizo estimado abaixo de R$ 30,00 no intervalo analisado.",
-        "Prejuizo estimado acima de R$ 40,00 no intervalo analisado.",
+        "Prejuízo estimado abaixo de R$ 30,00 no intervalo analisado.",
+        "Prejuízo estimado acima de R$ 40,00 no intervalo analisado.",
       ],
-      neutral: ["Equilibrio proximo de R$ 30,00.", "Equilibrio proximo de R$ 40,00."],
+      neutral: ["Equilíbrio próximo de R$ 30,00.", "Equilíbrio próximo de R$ 40,00."],
     });
   });
 

@@ -10,13 +10,13 @@ export type TechnicalDetailId =
   | "journal";
 
 const detailLabels: Record<TechnicalDetailId, string> = {
-  validation: "Validacao da operacao",
-  analysis: "Analise",
+  validation: "Validação da operação",
+  analysis: "Análise",
   payoff: "Payoff",
-  comparison: "Comparacao",
+  comparison: "Comparação",
   exercise: "Leitura de vencimento",
-  history: "Historico",
-  journal: "Diario",
+  history: "Histórico",
+  journal: "Diário",
 };
 
 const detailIds = Object.keys(detailLabels) as TechnicalDetailId[];
@@ -39,14 +39,14 @@ export function TechnicalDetailsPanel({
       <div className="panel-header">
         <div>
           <p className="eyebrow">Detalhes</p>
-          <h2>Calculos e registros</h2>
+          <h2>Cálculos e registros</h2>
           <p className="muted">
-            Use esta area para aprofundar a leitura depois do diagnostico.
+            Use esta área para aprofundar a leitura depois do diagnóstico.
           </p>
         </div>
       </div>
 
-      <div className="detail-tabs" role="tablist" aria-label="Detalhes tecnicos">
+      <div className="detail-tabs" role="tablist" aria-label="Detalhes técnicos">
         {detailIds.map((detail) => (
           <button
             key={detail}

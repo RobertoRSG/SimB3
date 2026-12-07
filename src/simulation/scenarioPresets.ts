@@ -69,7 +69,7 @@ const scenarioPresetDefinitions: ScenarioConfig[] = [
   },
   {
     id: "scenario-volatile_sideways",
-    name: "Lateral volatil",
+    name: "Lateral volátil",
     kind: "volatile_sideways",
     driftAnnual: 0,
     volatilityAnnual: 0.45,
@@ -80,7 +80,7 @@ const scenarioPresetDefinitions: ScenarioConfig[] = [
   },
   {
     id: "scenario-crisis_recovery",
-    name: "Crise e recuperacao",
+    name: "Crise e recuperação",
     kind: "crisis_recovery",
     driftAnnual: 0.05,
     volatilityAnnual: 0.5,

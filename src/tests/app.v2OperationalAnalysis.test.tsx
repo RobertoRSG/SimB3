@@ -55,7 +55,7 @@ const account: SimulatedAccount = {
       id: "position-vale3",
       accountId: "account-1",
       ticker: "VALE3",
-      name: "VALE3 sintetica",
+      name: "VALE3 sintética",
       assetClass: "stock",
       sector: "Mineracao",
       quantity: 100,

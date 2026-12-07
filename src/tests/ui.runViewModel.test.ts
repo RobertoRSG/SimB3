@@ -11,7 +11,7 @@ const simulation: Simulation = {
   updatedAt: "2026-05-08T00:00:00.000Z",
   baseAsset: {
     ticker: "PETR4",
-    name: "PETR4 sintetica",
+    name: "PETR4 sintética",
     initialPrice: 32,
   },
   durationDays: 30,

@@ -22,12 +22,12 @@ describe("MetricStrip", () => {
     expect(markup).toContain("Resultado");
     expect(markup).toContain("Rentabilidade");
     expect(markup).toContain("Pior queda");
-    expect(markup).toContain("Projecao mensal");
-    expect(markup).toContain("Projecao anual");
+    expect(markup).toContain("Projeção mensal");
+    expect(markup).toContain("Projeção anual");
     expect(markup).toContain("Ativos acumulados");
     expect(markup).toContain("R$ 150,00");
     expect(markup).toContain("4,69%");
-    expect(markup).not.toContain("proximas checagens");
+    expect(markup).not.toContain("próximas checagens");
     expect(markup).not.toContain("recomendamos");
     expect(markup).not.toContain("deve operar");
     expect(markup).toContain("return-projections-drawdown");

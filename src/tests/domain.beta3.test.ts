@@ -14,6 +14,6 @@ describe("Beta 3 thesis domain", () => {
     expect(thesis.invalidationPrice).toBe(40.03);
     expect(thesis.availableCapital).toBe(5000);
     expect(thesis.maxAcceptableLoss).toBe(1000);
-    expect(thesis.notes).toContain("Hipotese");
+    expect(thesis.notes).toContain("Hipótese");
   });
 });

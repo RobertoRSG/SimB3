@@ -20,7 +20,7 @@ const simulation: Simulation = {
   name: "Estudo PETR4",
   createdAt: "2026-05-08T09:00:00.000Z",
   updatedAt: "2026-05-08T09:00:00.000Z",
-  baseAsset: { ticker: "PETR4", name: "PETR4 sintetica", initialPrice: 32 },
+  baseAsset: { ticker: "PETR4", name: "PETR4 sintética", initialPrice: 32 },
   durationDays: 30,
   riskFreeRate: 0.105,
   defaultVolatility: 0.28,
@@ -67,7 +67,7 @@ function makeRun(overrides: Partial<SimulationRun> = {}): SimulationRun {
       simulationName: "Estudo PETR4",
       portfolioNames: ["Carteira base"],
       baseTicker: "PETR4",
-      baseName: "PETR4 sintetica",
+      baseName: "PETR4 sintética",
       initialPrice: 32,
       riskFreeRate: 0.105,
       assumptionRevisionId: "assumption-revision-0",
@@ -232,7 +232,7 @@ describe("Run History", () => {
       simulationName: "Estudo PETR4",
       scenarioName: "Alta gradual",
       portfolioNames: ["Carteira base"],
-      baseAsset: "PETR4 - PETR4 sintetica",
+      baseAsset: "PETR4 - PETR4 sintética",
       initialPrice: 32,
       riskFreeRate: 0.105,
       summary: { finalPnl: 20, minPnl: 0, maxPnl: 20 },
@@ -245,7 +245,7 @@ describe("Run History", () => {
       id: "run-other",
       simulationId: "sim-other",
       createdAt: "2026-05-08T09:30:00.000Z",
-      parameters: { scenarioName: "Outra simulacao" },
+      parameters: { scenarioName: "Outra simulação" },
     });
     const currentSimulationRun = makeRun({ id: "run-current" });
 
@@ -268,7 +268,7 @@ describe("Run History", () => {
       }),
     );
 
-    expect(html).toContain("Salvar execucao");
+    expect(html).toContain("Salvar execução");
     expect(html).toContain("Alta gradual");
     expect(html).toContain("Carteira base");
     expect(html).toContain("Resultado final");

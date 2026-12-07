@@ -10,7 +10,7 @@ export function MetricStrip({
   onOpenGuideTopic?: OpenGuideTopic;
 }) {
   return (
-    <section className="metric-strip" aria-label="Metricas principais da simulacao">
+    <section className="metric-strip" aria-label="Métricas principais da simulação">
       <Metric
         label="Resultado"
         value={formatCurrency(metrics.totalResult)}
@@ -23,12 +23,12 @@ export function MetricStrip({
         detail={formatNullablePercent(metrics.maxDrawdownPercent)}
         tone="negative"
       />
-      <Metric label="Projecao mensal" value={formatNullablePercent(metrics.monthlyProjectedReturn)} />
-      <Metric label="Projecao anual" value={formatNullablePercent(metrics.annualProjectedReturn)} />
+      <Metric label="Projeção mensal" value={formatNullablePercent(metrics.monthlyProjectedReturn)} />
+      <Metric label="Projeção anual" value={formatNullablePercent(metrics.annualProjectedReturn)} />
       <Metric label="Ativos acumulados" value={formatAdditionalAssets(metrics.additionalAssets)} />
       {onOpenGuideTopic ? (
         <GuideTopicLink topicId="return-projections-drawdown" onOpen={onOpenGuideTopic}>
-          Entenda resultados, projecoes e pior queda
+          Entenda resultados, projeções e pior queda
         </GuideTopicLink>
       ) : null}
     </section>

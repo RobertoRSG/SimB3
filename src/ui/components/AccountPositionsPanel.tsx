@@ -23,9 +23,9 @@ export function AccountPositionsPanel({
       </div>
 
       {viewModel.positions.length === 0 ? (
-        <p className="account-positions-empty">Nenhuma posicao aberta.</p>
+        <p className="account-positions-empty">Nenhuma posição aberta.</p>
       ) : (
-        <ul className="account-position-cards" aria-label="Posicoes da carteira">
+        <ul className="account-position-cards" aria-label="Posições da carteira">
           {viewModel.positions.map((position) => (
             <li className="account-position-card" key={position.id}>
               <div className="account-position-card-top">

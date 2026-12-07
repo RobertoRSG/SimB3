@@ -26,7 +26,7 @@ describe("AccountOnboarding", () => {
       />,
     );
 
-    expect(markup).toContain("Quanto voce quer simular?");
+    expect(markup).toContain("Quanto você quer simular?");
     expect(markup).toContain("Capital inicial");
     expect(markup).toContain("Preço inicial de cada ativo");
     expect(markup).toContain('aria-label="Ativo para configurar"');

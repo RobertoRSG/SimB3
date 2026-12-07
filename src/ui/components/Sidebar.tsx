@@ -30,7 +30,7 @@ export function Sidebar({
           type="button"
           disabled={disabled}
           onClick={onCreateSimulation}
-          aria-label="Nova simulacao"
+          aria-label="Nova simulação"
         >
           +
         </button>

@@ -31,7 +31,7 @@ export function SimulationForm({
       <div className="panel-header">
         <div>
           <p className="eyebrow">Parametros</p>
-          <h2>Simulacao</h2>
+          <h2>Simulação</h2>
         </div>
         <span className="muted">
           {formatPercent(simulation.defaultVolatility)} volatilidade padrão
@@ -53,13 +53,13 @@ export function SimulationForm({
             onChange={(event) =>
               updateBaseAsset({
                 ticker: event.target.value.toUpperCase(),
-                name: `${event.target.value.toUpperCase()} sintetica`,
+                name: `${event.target.value.toUpperCase()} sintética`,
               })
             }
           />
         </label>
         <label>
-          Preco inicial
+          Preço inicial
           <input
             min="0.01"
             step="0.01"

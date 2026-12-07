@@ -101,7 +101,7 @@ export function buildOperationalRiskChartOption(
     },
     yAxis: {
       type: "value",
-      name: "Patrimonio projetado",
+      name: "Patrimônio projetado",
       scale: true,
       ...CHART_AXIS_DEFAULTS,
       axisLabel: {
@@ -166,7 +166,7 @@ export function OperationalRiskChart({
       className="operational-risk-chart"
       data-testid="operational-risk-chart"
       role="img"
-      aria-label="Corredor de sobrevivencia do patrimonio projetado"
+      aria-label="Corredor de sobrevivência do patrimônio projetado"
       ref={chartRef}
     />
   );

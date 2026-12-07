@@ -23,7 +23,7 @@ const systemEntry: JournalEntry = {
   simulationId: "sim-1",
   createdAt: "2026-05-08T09:20:00.000Z",
   kind: "system",
-  content: "Execucao temporal salva: Alta gradual.",
+  content: "Execução temporal salva: Alta gradual.",
 };
 
 const exerciseEntry: JournalEntry = {
@@ -52,7 +52,7 @@ describe("Journal", () => {
     expect(
       createManualJournalEntry({
         simulationId: "sim-1",
-        content: "  Tese inicial da operacao.  ",
+        content: "  Tese inicial da operação.  ",
         now: new Date("2026-05-08T09:00:00.000Z"),
         id: "journal-1",
       }),
@@ -61,7 +61,7 @@ describe("Journal", () => {
       simulationId: "sim-1",
       createdAt: "2026-05-08T09:00:00.000Z",
       kind: "note",
-      content: "Tese inicial da operacao.",
+      content: "Tese inicial da operação.",
     });
   });
 
@@ -89,7 +89,7 @@ describe("Journal", () => {
       simulationId: "sim-1",
       createdAt: "2026-05-08T09:16:00.000Z",
       kind: "system",
-      content: "Execucao temporal salva: Alta gradual (Carteira base).",
+      content: "Execução temporal salva: Alta gradual (Carteira base).",
     });
   });
 
@@ -99,8 +99,8 @@ describe("Journal", () => {
         simulationId: "sim-1",
         portfolioName: "Carteira base",
         decisionLabel: "Revisar premissas",
-        validationSummary: "A operacao precisa de ajustes antes de novo estudo.",
-        reason: "Volatilidade sintetica esta acima da premissa inicial.",
+        validationSummary: "A operação precisa de ajustes antes de novo estudo.",
+        reason: "Volatilidade sintética esta acima da premissa inicial.",
         now: new Date("2026-05-08T09:17:00.000Z"),
         id: "journal-decision-1",
       }),
@@ -110,10 +110,10 @@ describe("Journal", () => {
       createdAt: "2026-05-08T09:17:00.000Z",
       kind: "decision",
       content:
-        "Decisao de estudo: Revisar premissas\n" +
+        "Decisão de estudo: Revisar premissas\n" +
         "Carteira: Carteira base\n" +
-        "Resumo: A operacao precisa de ajustes antes de novo estudo.\n" +
-        "Motivo: Volatilidade sintetica esta acima da premissa inicial.",
+        "Resumo: A operação precisa de ajustes antes de novo estudo.\n" +
+        "Motivo: Volatilidade sintética esta acima da premissa inicial.",
     });
   });
 
@@ -140,7 +140,7 @@ describe("Journal", () => {
         createdAt: "2026-05-08T09:20:00.000Z",
         kind: "system",
         label: "Sistema",
-        content: "Execucao temporal salva: Alta gradual.",
+        content: "Execução temporal salva: Alta gradual.",
       },
       {
         id: "journal-note",
@@ -164,6 +164,6 @@ describe("Journal", () => {
     expect(html).toContain("Adicionar nota");
     expect(html).toContain("Observar volatilidade antes do vencimento.");
     expect(html).toContain("Sistema");
-    expect(html).toContain("Execucao temporal salva: Alta gradual.");
+    expect(html).toContain("Execução temporal salva: Alta gradual.");
   });
 });

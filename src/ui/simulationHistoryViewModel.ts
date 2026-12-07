@@ -70,21 +70,21 @@ const METADATA_LABELS: Array<{ key: string; label: string; format: "currency" | 
   { key: "underlyingTicker", label: "Ativo-base", format: "raw" },
   { key: "side", label: "Lado", format: "raw" },
   { key: "quantity", label: "Quantidade", format: "raw" },
-  { key: "price", label: "Preco", format: "currency" },
+  { key: "price", label: "Preço", format: "currency" },
   { key: "grossValue", label: "Valor bruto", format: "currency" },
-  { key: "limitPrice", label: "Preco limite", format: "currency" },
+  { key: "limitPrice", label: "Preço limite", format: "currency" },
   { key: "strike", label: "Strike", format: "currency" },
   { key: "expirationDay", label: "Vencimento", format: "day" },
   { key: "optionType", label: "Tipo", format: "raw" },
-  { key: "signedQuantity", label: "Posicao no vencimento", format: "raw" },
-  { key: "underlyingDelta", label: "Entrega fisica", format: "raw" },
+  { key: "signedQuantity", label: "Posição no vencimento", format: "raw" },
+  { key: "underlyingDelta", label: "Entrega física", format: "raw" },
   { key: "exercised", label: "Exercida", format: "raw" },
   { key: "days", label: "Dias avancados", format: "raw" },
   { key: "resumedDay", label: "Retomado no dia", format: "day" },
-  { key: "discardedAfterDay", label: "Futuro descartado apos", format: "day" },
+  { key: "discardedAfterDay", label: "Futuro descartado após", format: "day" },
   { key: "initialCapital", label: "Capital inicial", format: "currency" },
-  { key: "durationDays", label: "Duracao (dias)", format: "raw" },
-  { key: "scenarioKind", label: "Cenario", format: "raw" },
+  { key: "durationDays", label: "Duração (dias)", format: "raw" },
+  { key: "scenarioKind", label: "Cenário", format: "raw" },
   { key: "seed", label: "Seed", format: "raw" },
   { key: "segmentId", label: "Segmento", format: "raw" },
   { key: "pendingOrderId", label: "Ordem", format: "raw" },
@@ -238,7 +238,7 @@ function buildEventDetails(event: TimelineEvent): Array<{ label: string; value: 
   }
   details.push({ label: "Impacto no caixa", value: signedCurrency(event.cashImpact) });
   if (event.portfolioValueAfter !== null) {
-    details.push({ label: "Patrimonio apos", value: formatCurrency(event.portfolioValueAfter) });
+    details.push({ label: "Patrimônio após", value: formatCurrency(event.portfolioValueAfter) });
   }
   return details;
 }

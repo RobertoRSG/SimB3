@@ -9,7 +9,7 @@ export function ReplayPanel({ temporalRun }: { temporalRun: TemporalRunViewModel
         <div>
           <p className="eyebrow">Replay</p>
           <h2>{temporalRun.scenarioName}</h2>
-          <p className="muted">Evolucao sintetica do ativo e da estrategia ao longo do periodo.</p>
+          <p className="muted">Evolução sintética do ativo e da estratégia ao longo do período.</p>
         </div>
       </div>
 

@@ -6,7 +6,7 @@ export interface TickerRibbonProps {
 
 export function TickerRibbon({ items }: TickerRibbonProps) {
   return (
-    <div className="ticker-ribbon" role="list" aria-label="Fita de cotacoes sinteticas">
+    <div className="ticker-ribbon" role="list" aria-label="Fita de cotações sintéticas">
       {items.map((item) => (
         <div className="ticker-ribbon-item" role="listitem" key={item.ticker}>
           <strong>{item.ticker}</strong>

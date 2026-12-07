@@ -100,12 +100,12 @@ function buildZones(
     return {
       profit: [
         hasProfit
-          ? `Ha lucro em parte do intervalo analisado ao redor de ${formatCurrency(currentPrice)}.`
+          ? `Há lucro em parte do intervalo analisado ao redor de ${formatCurrency(currentPrice)}.`
           : "Não há zona de lucro no intervalo analisado.",
       ],
       loss: [
         hasLoss
-          ? `Ha prejuizo em parte do intervalo analisado ao redor de ${formatCurrency(currentPrice)}.`
+          ? `Há prejuízo em parte do intervalo analisado ao redor de ${formatCurrency(currentPrice)}.`
           : "Não há zona de prejuízo no intervalo analisado.",
       ],
       neutral: [],
@@ -122,7 +122,7 @@ function buildZones(
     profit,
     loss,
     profitText: `Lucro estimado abaixo de ${formatCurrency(first)} no intervalo analisado.`,
-    lossText: `Prejuizo estimado abaixo de ${formatCurrency(first)} no intervalo analisado.`,
+    lossText: `Prejuízo estimado abaixo de ${formatCurrency(first)} no intervalo analisado.`,
   });
 
   for (let index = 0; index < breakevens.length - 1; index += 1) {
@@ -137,7 +137,7 @@ function buildZones(
       profit,
       loss,
       profitText: `Lucro estimado entre ${formatCurrency(start)} e ${formatCurrency(end)} no intervalo analisado.`,
-      lossText: `Prejuizo estimado entre ${formatCurrency(start)} e ${formatCurrency(end)} no intervalo analisado.`,
+      lossText: `Prejuízo estimado entre ${formatCurrency(start)} e ${formatCurrency(end)} no intervalo analisado.`,
     });
   }
 
@@ -146,13 +146,13 @@ function buildZones(
     profit,
     loss,
     profitText: `Lucro estimado acima de ${formatCurrency(last)} no intervalo analisado.`,
-    lossText: `Prejuizo estimado acima de ${formatCurrency(last)} no intervalo analisado.`,
+    lossText: `Prejuízo estimado acima de ${formatCurrency(last)} no intervalo analisado.`,
   });
 
   return {
     profit,
     loss,
-    neutral: breakevens.map((price) => `Equilibrio proximo de ${formatCurrency(price)}.`),
+    neutral: breakevens.map((price) => `Equilíbrio próximo de ${formatCurrency(price)}.`),
   };
 }
 

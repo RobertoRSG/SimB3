@@ -17,35 +17,35 @@ export function ExerciseComparison({ result, point, onOpenGuideTopic }: Exercise
     >
       <div className="panel-header">
         <div>
-          <p className="eyebrow">Exercicio</p>
-          <h2 id="exercise-comparison-title">Exercicio vs encerramento</h2>
+          <p className="eyebrow">Exercício</p>
+          <h2 id="exercise-comparison-title">Exercício vs encerramento</h2>
           <p className="muted">
             Compara liquidação teórica da opção com encerramento teórico. Não é recomendação.
           </p>
         </div>
         <p className="muted">
           {point
-            ? `Ponto avaliado: dia ${point.day}, preco ${formatCurrency(point.underlyingPrice)}.`
+            ? `Ponto avaliado: dia ${point.day}, preço ${formatCurrency(point.underlyingPrice)}.`
             : "Sem caminho temporal para avaliar."}
         </p>
       </div>
       {onOpenGuideTopic ? (
         <GuideTopicLink topicId="exercise-vs-close" onOpen={onOpenGuideTopic}>
-          Entenda exercicio e encerramento teoricos
+          Entenda exercício e encerramento teóricos
         </GuideTopicLink>
       ) : null}
 
       <div className="metric-grid">
         <div className="metric-card">
-          <span>Exercicio teorico</span>
+          <span>Exercício teórico</span>
           <strong>{formatCurrency(result.totals.exerciseValue)}</strong>
         </div>
         <div className="metric-card">
-          <span>Encerramento teorico</span>
+          <span>Encerramento teórico</span>
           <strong>{formatCurrency(result.totals.closeValue)}</strong>
         </div>
         <div className="metric-card">
-          <span>Diferenca</span>
+          <span>Diferença</span>
           <strong>{formatCurrency(result.totals.difference)}</strong>
         </div>
       </div>
@@ -61,7 +61,7 @@ export function ExerciseComparison({ result, point, onOpenGuideTopic }: Exercise
                 <th scope="col">Quantidade</th>
                 <th scope="col">Strike</th>
                 <th scope="col">Dias até venc.</th>
-                <th scope="col">Exercicio</th>
+                <th scope="col">Exercício</th>
                 <th scope="col">Encerramento</th>
                 <th scope="col">Dif.</th>
               </tr>
