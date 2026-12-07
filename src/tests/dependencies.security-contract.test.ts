@@ -20,9 +20,9 @@ describe("dependency security contract", () => {
     };
 
     expect(packageJson.dependencies.echarts).toBe("^6.1.0");
-    expect(packageJson.devDependencies.vitest).toBe("^4.1.12");
+    expect(packageJson.devDependencies.vitest).toBe("^5.1.2");
     expect(packageLock.packages["node_modules/echarts"]?.version).toBe("6.1.0");
-    expect(packageLock.packages["node_modules/vitest"]?.version).toBe("4.1.12");
+    expect(packageLock.packages["node_modules/vitest"]?.version).toBe("5.1.2");
     expect(Object.values(packageJson.scripts).join(" ")).not.toMatch(/vitest\s+--ui|vitest\s+--api/);
   });
 });
