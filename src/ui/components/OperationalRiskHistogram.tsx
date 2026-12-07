@@ -13,6 +13,7 @@ import { CanvasRenderer } from "echarts/renderers";
 import type { PortfolioRiskSummary } from "../../analysis/portfolioRiskSummary";
 import {
   CHART_AXIS_DEFAULTS,
+  CHART_VALUE_AXIS_DEFAULTS,
   CHART_RISK_MEDIAN,
   CHART_TEXT,
   CHART_TOOLTIP_DEFAULTS,
@@ -67,7 +68,7 @@ export function buildOperationalRiskHistogramOption({
     yAxis: {
       type: "value",
       name: "Trajetórias",
-      ...CHART_AXIS_DEFAULTS,
+      ...CHART_VALUE_AXIS_DEFAULTS,
     },
     series: {
       name: "Distribuição final",

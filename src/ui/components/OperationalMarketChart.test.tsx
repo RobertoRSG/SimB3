@@ -623,4 +623,13 @@ describe("OperationalMarketChart", () => {
     expect(currentMarkup).not.toContain("Retomar deste dia");
   });
 
+  it("writes both value axes in pt-BR number format", () => {
+    const option = buildOperationalMarketChartOption(viewModel);
+    const yAxes = option.yAxis as Array<{ axisLabel?: { formatter?: (value: number) => string } }>;
+
+    for (const axis of yAxes) {
+      expect(axis.axisLabel?.formatter?.(60000)).toBe("60.000");
+      expect(axis.axisLabel?.formatter?.(37.5)).toBe("37,5");
+    }
+  });
 });

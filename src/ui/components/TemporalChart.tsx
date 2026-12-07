@@ -21,6 +21,7 @@ import type { PricePoint } from "../../simulation/scenarioTypes";
 import {
   CHART_ACCENT,
   CHART_AXIS_DEFAULTS,
+  CHART_VALUE_AXIS_DEFAULTS,
   CHART_LEGEND_DEFAULTS,
   CHART_POSITIVE,
   CHART_PUT_ORANGE,
@@ -103,12 +104,12 @@ export function buildTemporalChartOption(
       {
         type: "value",
         name: "Ativo",
-        ...CHART_AXIS_DEFAULTS,
+        ...CHART_VALUE_AXIS_DEFAULTS,
       },
       {
         type: "value",
         name: "Carteira",
-        ...CHART_AXIS_DEFAULTS,
+        ...CHART_VALUE_AXIS_DEFAULTS,
       },
     ],
     series: [

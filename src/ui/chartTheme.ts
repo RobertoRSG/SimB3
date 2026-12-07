@@ -4,6 +4,8 @@
  * nao le CSS custom properties, entao os hex ficam centralizados aqui.
  */
 
+import { formatAxisNumber } from "./formatters";
+
 export const CHART_ACCENT = "#8b93f8";
 export const CHART_POSITIVE = "#22c55e";
 export const CHART_NEGATIVE = "#ef4444";
@@ -39,6 +41,15 @@ export const CHART_AXIS_DEFAULTS = {
   nameTextStyle: { color: CHART_TEXT },
   axisLine: { lineStyle: { color: CHART_AXIS_LINE } },
   splitLine: { lineStyle: { color: CHART_GRID_LINE } },
+} as const;
+
+/**
+ * Eixo numérico (type "value") sem formatter próprio: números em pt-BR
+ * ("60.000" em vez de "60,000"). Não usar em eixos de categoria.
+ */
+export const CHART_VALUE_AXIS_DEFAULTS = {
+  ...CHART_AXIS_DEFAULTS,
+  axisLabel: { color: CHART_TEXT, formatter: (value: number) => formatAxisNumber(value) },
 } as const;
 
 /** Estilo base de tooltip para fundo escuro; espalhar no tooltip da option. */
