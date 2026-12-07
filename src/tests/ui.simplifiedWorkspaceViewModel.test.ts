@@ -84,7 +84,7 @@ describe("buildSimplifiedWorkspaceViewModel", () => {
         eventMarker: "Choque no dia 1",
         usefulFor: "Testar resistencia da estrategia.",
         disclaimer:
-          "Cenario sintetico inspirado em contextos reais. Nao usa dados historicos reais nesta versao.",
+          "Cenario sintetico inspirado em contextos reais. Não usa dados históricos reais nesta versao.",
       },
       thesis,
       diagnostic: {
@@ -116,7 +116,7 @@ describe("buildSimplifiedWorkspaceViewModel", () => {
         finalPoint: { portfolioId: portfolio.id, day: 2, value: 3350, pnl: 150 },
       },
       syntheticWarning:
-        "Cenario sintetico inspirado em contextos reais. Nao usa dados historicos reais nesta versao.",
+        "Cenario sintetico inspirado em contextos reais. Não usa dados históricos reais nesta versao.",
     };
 
     const viewModel = buildSimplifiedWorkspaceViewModel({
@@ -156,7 +156,7 @@ describe("buildSimplifiedWorkspaceViewModel", () => {
     expect(viewModel.insight.title).toBe("Resultado positivo neste cenario");
     expect(viewModel.insight.title).not.toMatch(/Rejeitada|Validada|Aprovada/i);
     expect(viewModel.scenario.syntheticWarning).toContain(
-      "Nao usa dados historicos reais",
+      "Não usa dados históricos reais",
     );
   });
 

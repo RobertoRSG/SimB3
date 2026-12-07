@@ -50,7 +50,7 @@ function optionPosition(overrides: Partial<SimulatedPosition> = {}): SimulatedPo
     ticker: c.code,
     name: c.code,
     assetClass: c.type,
-    sector: "Opcoes",
+    sector: "Opções",
     quantity: 2,
     averagePrice: 2,
     lastPrice: 2,

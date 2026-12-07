@@ -55,7 +55,7 @@ function buildSummaryText(
       : `com vencimento mais proximo em ${nearestExpirationDays} dias`;
 
   if (soldOptionCount === 0) {
-    return `A carteira possui ${optionLabel}, ${expirationText}. Nao ha opcoes vendidas nesta estrutura.`;
+    return `A carteira possui ${optionLabel}, ${expirationText}. Não há opções vendidas nesta estrutura.`;
   }
 
   const soldLabel = soldOptionCount === 1 ? "1 opcao vendida" : `${soldOptionCount} opcoes vendidas`;

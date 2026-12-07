@@ -70,7 +70,7 @@ export function ScenarioPanel({
         error:
           error instanceof Error
             ? error.message
-            : "Nao foi possivel gerar o caminho sintetico.",
+            : "Não foi possível gerar o caminho sintético.",
       };
     }
   }, [initialPrice, previewScenario]);

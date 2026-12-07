@@ -24,7 +24,7 @@ export function StrategyPositionPanel({
           <p className="eyebrow">Boleta-carteira simulada</p>
           <h2 id="strategy-position-title">Posicao simulada</h2>
           <p className="muted">
-            Estrategia definida pelo usuario para estudo local. Nao envia ordens reais.
+            Estratégia definida pelo usuário para estudo local. Não envia ordens reais.
           </p>
         </div>
         <strong>{portfolio.name}</strong>

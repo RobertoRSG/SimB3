@@ -56,7 +56,7 @@ describe("V1 RC practical operation flows", () => {
     expect(valuations[valuations.length - 1]).toMatchObject({ day: 30, value: 3500, pnl: 300 });
     expect(replay.exerciseSummary).toMatchObject({
       status: "no-options",
-      label: "Nao ha opcoes validas nesta carteira",
+      label: "Não há opções válidas nesta carteira",
     });
     expect(replay.legRows).toHaveLength(1);
   });

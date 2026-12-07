@@ -114,7 +114,7 @@ describe("V2OperationalWorkspace", () => {
   it("keeps a permanent guide action in the operational topbar", () => {
     const markup = renderWorkspace();
 
-    expect(markup).toContain(">Guia e configuracoes<");
+    expect(markup).toContain(">Guia e configurações<");
     expect(markup).toContain("synthetic-market");
     expect(markup).toContain("synthetic-book-volume");
   });

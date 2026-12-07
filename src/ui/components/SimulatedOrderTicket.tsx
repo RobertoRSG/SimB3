@@ -64,7 +64,7 @@ export function SimulatedOrderTicket({
           <h2 id="simulated-order-title" className="sr-only">{asset.ticker}</h2>
         </div>
         <p className="muted">
-          Preco sintetico sugerido: {formatCurrency(asset.syntheticPrice)}. Nao envia ordens reais.
+          Preço sintético sugerido: {formatCurrency(asset.syntheticPrice)}. Não envia ordens reais.
         </p>
       </div>
 

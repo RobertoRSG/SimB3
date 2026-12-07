@@ -49,7 +49,7 @@ describe("buildStudyViewModel", () => {
     expect(viewModel.scenario.title).toBe("Choque de mercado tipo Covid");
     expect(viewModel.diagnostic.totalResult).toBe(320);
     expect(viewModel.replay.bestPoint?.day).toBe(30);
-    expect(viewModel.syntheticWarning).toContain("Nao usa dados historicos reais");
+    expect(viewModel.syntheticWarning).toContain("Não usa dados históricos reais");
   });
 
   it("keeps projections empty when capital used is zero", () => {

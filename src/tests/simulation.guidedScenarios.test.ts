@@ -14,7 +14,7 @@ describe("guided scenario metadata", () => {
   });
 
   it("keeps the synthetic data disclaimer visible for every scenario", () => {
-    expect(GUIDED_SCENARIO_DISCLAIMER).toContain("Nao usa dados historicos reais");
+    expect(GUIDED_SCENARIO_DISCLAIMER).toContain("Não usa dados históricos reais");
     expect(
       GUIDED_SCENARIO_METADATA.every(
         (item) => item.disclaimer === GUIDED_SCENARIO_DISCLAIMER,

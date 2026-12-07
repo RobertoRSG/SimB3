@@ -76,11 +76,11 @@ export function buildOperationalRiskViewModel(
           endBelow: formatPercent(band.endBelowProbability),
           recovery:
             band.recoveryRate === null
-              ? "Nao observado"
+              ? "Não observado"
               : formatPercent(band.recoveryRate),
           firstTouch:
             band.medianFirstTouchDay === null
-              ? "Nao observado"
+              ? "Não observado"
               : `Dia ${formatDay(band.medianFirstTouchDay)}`,
           tone: presentation.tone,
         };

@@ -342,7 +342,7 @@ function createPosition(
     ticker: input.contract.code,
     name: input.contract.code,
     assetClass: input.contract.type,
-    sector: "Opcoes",
+    sector: "Opções",
     quantity: signedQuantity,
     averagePrice: price,
     lastPrice: price,

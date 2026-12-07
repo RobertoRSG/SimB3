@@ -380,6 +380,6 @@ describe("removeSimulationFromProjectState", () => {
 
     expect(() =>
       removeSimulationFromProjectState(singleStudyProject, "simulation-first"),
-    ).toThrow("Nao e possivel remover o ultimo estudo.");
+    ).toThrow("Não é possível remover o último estudo.");
   });
 });

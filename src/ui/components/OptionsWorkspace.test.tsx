@@ -140,7 +140,7 @@ describe("OptionsWorkspace", () => {
     expect(markup).toContain("Alternar lado da cadeia");
     expect(markup).not.toContain("Gráfico operacional");
     expect(markup).not.toContain("Timeline operacional");
-    expect(markup).toContain(">Guia e configuracoes<");
+    expect(markup).toContain(">Guia e configurações<");
     expect(markup).toContain("option-chain");
     expect(markup).toContain("option-theoretical-market-price");
     expect(markup).toContain("option-intrinsic-time-value");

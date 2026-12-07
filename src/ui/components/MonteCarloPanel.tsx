@@ -42,7 +42,7 @@ export function MonteCarloPanel({
       {canEditParameters && parameters && onParametersChange ? (
         <div className="monte-carlo-controls" aria-label="Premissas do Monte Carlo">
           <NumberField
-            label="Simulacoes"
+            label="Simulações"
             min={MIN_MONTE_CARLO_SIMULATIONS}
             max={MAX_MONTE_CARLO_SIMULATIONS}
             step={100}

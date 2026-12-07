@@ -6,7 +6,7 @@ import { buildCatalogInitialAssetPrices } from "../catalog/initialAssetPrices";
 
 const simulation = {
   id: "sim-1",
-  name: "Opcoes PETR4",
+  name: "Opções PETR4",
   createdAt: "2026-07-01T12:00:00.000Z",
   updatedAt: "2026-07-01T12:00:00.000Z",
   baseAsset: { ticker: "PETR4", name: "PETR4 sintetica", initialPrice: 32 },
@@ -60,7 +60,7 @@ const optionPosition = {
   ticker: contract.code,
   name: contract.code,
   assetClass: "call" as const,
-  sector: "Opcoes",
+  sector: "Opções",
   quantity: -2,
   averagePrice: 2,
   lastPrice: quote.marketPrice,

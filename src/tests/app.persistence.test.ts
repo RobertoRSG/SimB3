@@ -976,7 +976,7 @@ describe("App persistence orchestration", () => {
     expect(baseline.current).toBe(true);
     expect(baselineWasUncertainDuringError).toBe(true);
     expect(errorMessage).toBe(
-      "Nao foi possivel carregar os dados salvos no navegador: legacy repair failed",
+      "Não foi possível carregar os dados salvos no navegador: legacy repair failed",
     );
   });
 
@@ -1635,10 +1635,10 @@ describe("App persistence orchestration", () => {
 
   it("builds a visible IndexedDB error message", () => {
     expect(buildPersistenceErrorMessage("carregar", new Error("Quota exceeded"))).toBe(
-      "Nao foi possivel carregar os dados salvos no navegador: Quota exceeded",
+      "Não foi possível carregar os dados salvos no navegador: Quota exceeded",
     );
     expect(buildPersistenceErrorMessage("salvar", "failed")).toBe(
-      "Nao foi possivel salvar os dados no navegador.",
+      "Não foi possível salvar os dados no navegador.",
     );
   });
 });

@@ -198,7 +198,7 @@ describe("buildOperationalReplay", () => {
     expect(replay.relevantStrike).toBeNull();
     expect(replay.exerciseSummary).toMatchObject({
       status: "no-options",
-      label: "Nao ha opcoes validas nesta carteira",
+      label: "Não há opções válidas nesta carteira",
       rows: [],
     });
   });

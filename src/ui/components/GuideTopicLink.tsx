@@ -18,7 +18,7 @@ export function GuideTopicLink({
     <button
       type="button"
       className="guide-topic-link"
-      aria-label={`${accessibleContext} no Guia e configuracoes`}
+      aria-label={`${accessibleContext} no Guia e configurações`}
       data-topic-id={topicId}
       onClick={() => onOpen(topicId)}
     >

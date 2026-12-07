@@ -120,8 +120,8 @@ describe("buildPayoffDiagnostics", () => {
       breakevens: [],
       riskProfile: "undefined",
       zones: {
-        profit: ["Nao ha pontos de payoff suficientes para mapear lucro."],
-        loss: ["Nao ha pontos de payoff suficientes para mapear prejuizo."],
+        profit: ["Não há pontos de payoff suficientes para mapear lucro."],
+        loss: ["Não há pontos de payoff suficientes para mapear prejuízo."],
         neutral: [],
       },
     });

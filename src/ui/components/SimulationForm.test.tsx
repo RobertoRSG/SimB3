@@ -47,7 +47,7 @@ describe("SimulationForm", () => {
       '[data-testid="simulation-risk-free-rate"]',
     );
     const guideAction = Array.from(container.querySelectorAll("button")).find(
-      (button) => button.textContent === "Ajustar em Guia e configuracoes",
+      (button) => button.textContent === "Ajustar em Guia e configurações",
     );
 
     expect(riskFreeRateOutput?.textContent).toBe("10,5%");

@@ -38,7 +38,7 @@ describe("AccountOnboarding", () => {
     expect(markup).toContain("VALE3");
     expect(markup).toContain("R$ 79,11");
     expect(markup).toContain("Iniciar carteira simulada");
-    expect(markup).toContain(">Guia e configuracoes<");
+    expect(markup).toContain(">Guia e configurações<");
     expect(markup).toContain("synthetic-market");
   });
 });
