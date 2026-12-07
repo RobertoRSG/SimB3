@@ -11,7 +11,12 @@ import * as echarts from "echarts/core";
 import type { ComposeOption } from "echarts/core";
 import { CanvasRenderer } from "echarts/renderers";
 import type { MonteCarloHistogramBin } from "../../analysis/monteCarloSummary";
-import { CHART_ACCENT, CHART_AXIS_DEFAULTS, CHART_TOOLTIP_DEFAULTS } from "../chartTheme";
+import {
+  CHART_ACCENT,
+  CHART_AXIS_DEFAULTS,
+  CHART_TOOLTIP_DEFAULTS,
+  CHART_VALUE_AXIS_DEFAULTS,
+} from "../chartTheme";
 import { formatCurrency } from "../formatters";
 
 echarts.use([BarChart, GridComponent, MarkLineComponent, TooltipComponent, CanvasRenderer]);
@@ -53,7 +58,7 @@ export function buildMonteCarloHistogramOption({
     yAxis: {
       type: "value",
       name: "Simulações",
-      ...CHART_AXIS_DEFAULTS,
+      ...CHART_VALUE_AXIS_DEFAULTS,
     },
     series: [
       {

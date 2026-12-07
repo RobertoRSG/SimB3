@@ -18,6 +18,7 @@ import type { PortfolioComparisonRow } from "../../pricing/comparison";
 import type { PayoffPoint } from "../../pricing/portfolio";
 import {
   CHART_AXIS_DEFAULTS,
+  CHART_VALUE_AXIS_DEFAULTS,
   CHART_LEGEND_DEFAULTS,
   CHART_SERIES_PALETTE,
   CHART_TOOLTIP_DEFAULTS,
@@ -154,7 +155,7 @@ function PortfolioComparisonChart({ priceRange, series }: PortfolioComparisonCha
       yAxis: {
         type: "value",
         name: "Payoff",
-        ...CHART_AXIS_DEFAULTS,
+        ...CHART_VALUE_AXIS_DEFAULTS,
       },
       series,
     };

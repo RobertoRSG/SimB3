@@ -10,6 +10,10 @@ export const numberFormatter = new Intl.NumberFormat("pt-BR", {
   maximumFractionDigits: 2,
 });
 
+export const axisNumberFormatter = new Intl.NumberFormat("pt-BR", {
+  maximumFractionDigits: 2,
+});
+
 export const percentFormatter = new Intl.NumberFormat("pt-BR", {
   style: "percent",
   minimumFractionDigits: 2,
@@ -28,6 +32,11 @@ export function formatCurrency(value: number): string {
 
 export function formatNumber(value: number): string {
   return normalizeSpacing(numberFormatter.format(value));
+}
+
+/** Rótulo de eixo numérico no padrão brasileiro: 60.000 e 1,5. */
+export function formatAxisNumber(value: number): string {
+  return normalizeSpacing(axisNumberFormatter.format(value));
 }
 
 export function formatPercent(value: number): string {

@@ -10,6 +10,7 @@ import type { PayoffPoint } from "../../pricing/portfolio";
 import {
   CHART_ACCENT,
   CHART_AXIS_DEFAULTS,
+  CHART_VALUE_AXIS_DEFAULTS,
   CHART_TOOLTIP_DEFAULTS,
 } from "../chartTheme";
 
@@ -48,7 +49,7 @@ export function PayoffChart({ data }: PayoffChartProps) {
       yAxis: {
         type: "value",
         name: "Payoff",
-        ...CHART_AXIS_DEFAULTS,
+        ...CHART_VALUE_AXIS_DEFAULTS,
       },
       series: [
         {

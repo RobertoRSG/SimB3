@@ -23,6 +23,7 @@ import { CanvasRenderer } from "echarts/renderers";
 import {
   CHART_ACCENT,
   CHART_AXIS_DEFAULTS,
+  CHART_VALUE_AXIS_DEFAULTS,
   CHART_EXPIRATION_LINE,
   CHART_LEGEND_DEFAULTS,
   CHART_NEGATIVE,
@@ -174,14 +175,14 @@ export function buildOperationalMarketChartOption(
       {
         type: "value",
         name: "Ativo",
-        ...CHART_AXIS_DEFAULTS,
+        ...CHART_VALUE_AXIS_DEFAULTS,
         ...VALUE_AXIS_NAME_LAYOUT,
       },
       {
         type: "value",
         gridIndex: 1,
         name: "Conta",
-        ...CHART_AXIS_DEFAULTS,
+        ...CHART_VALUE_AXIS_DEFAULTS,
         ...VALUE_AXIS_NAME_LAYOUT,
         // Painel baixo: poucos ticks para os valores não se encostarem.
         splitNumber: 2,
