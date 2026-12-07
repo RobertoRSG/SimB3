@@ -275,10 +275,36 @@ describe("buildOperationalMarketChartOption", () => {
     const grids = Array.isArray(option.grid) ? option.grid : [option.grid];
     const axes = Array.isArray(option.yAxis) ? option.yAxis : [option.yAxis];
 
-    expect(grids[0]).toEqual(expect.objectContaining({ left: 56, right: 42, top: 44, height: "58%" }));
-    expect(grids[1]).toEqual(expect.objectContaining({ left: 56, right: 42, top: "76%", bottom: 34 }));
+    expect(grids[0]).toEqual(expect.objectContaining({ left: 56, right: 42, top: 48, bottom: "42%" }));
+    expect(grids[1]).toEqual(expect.objectContaining({ left: 56, right: 42, top: "65%", bottom: 70 }));
     expect(axes[0]).toEqual(expect.objectContaining({ name: "Ativo" }));
     expect(axes[1]).toEqual(expect.objectContaining({ name: "Conta" }));
+  });
+
+  // issue #4
+  it("keeps the axis names and tick labels of both panels from colliding", () => {
+    const option = buildOperationalMarketChartOption(viewModel);
+    const xAxes = option.xAxis as Array<Record<string, unknown>>;
+    const yAxes = option.yAxis as Array<Record<string, unknown>>;
+
+    // Os nomes ficam acima do eixo e crescem para a direita; os ticks ficam à esquerda dele.
+    for (const axis of yAxes) {
+      expect(axis).toEqual(
+        expect.objectContaining({
+          nameLocation: "end",
+          nameGap: 8,
+          nameTextStyle: expect.objectContaining({ align: "left", verticalAlign: "bottom" }),
+        }),
+      );
+    }
+    expect(yAxes[1]).toEqual(expect.objectContaining({ splitNumber: 2 }));
+
+    // Só o eixo inferior escreve os dias, para nada invadir o espaço entre os painéis.
+    expect(xAxes[0]?.name).toBeUndefined();
+    expect(xAxes[0]?.axisLabel).toEqual({ show: false });
+    expect(xAxes[1]?.name).toBe("Dia");
+    // Resultado negativo não pode levar os dias para o meio do painel da conta.
+    expect(xAxes[1]?.axisLine).toEqual(expect.objectContaining({ onZero: false }));
   });
 });
 

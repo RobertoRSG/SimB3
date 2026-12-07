@@ -28,6 +28,7 @@ import {
   CHART_NEGATIVE,
   CHART_POSITIVE,
   CHART_PUT_ORANGE,
+  CHART_TEXT,
   CHART_TOOLTIP_DEFAULTS,
 } from "../chartTheme";
 import { formatCurrency, formatPercent } from "../formatters";
@@ -63,6 +64,13 @@ type OperationalCandlestickPoint = [number, number, number, number];
 
 const CANDLE_UP_COLOR = CHART_POSITIVE;
 const CANDLE_DOWN_COLOR = CHART_NEGATIVE;
+
+// O nome fica acima do eixo e cresce para a direita, fora da coluna dos ticks.
+const VALUE_AXIS_NAME_LAYOUT = {
+  nameLocation: "end",
+  nameGap: 8,
+  nameTextStyle: { color: CHART_TEXT, align: "left", verticalAlign: "bottom" },
+} as const;
 
 export interface OperationalMarketChartProps {
   viewModel: OperationalMarketViewModel;
@@ -109,8 +117,9 @@ export function buildOperationalMarketChartOption(
   return {
     color: [CHART_ACCENT, CHART_POSITIVE, CHART_PUT_ORANGE],
     grid: [
-      { left: 56, right: 42, top: 44, height: "58%" },
-      { left: 56, right: 42, top: "76%", bottom: 34 },
+      { left: 56, right: 42, top: 48, bottom: "42%" },
+      // bottom reserva os rótulos de dia (duas linhas) acima do slider de zoom.
+      { left: 56, right: 42, top: "65%", bottom: 70 },
     ],
     legend: {
       top: 0,
@@ -145,11 +154,8 @@ export function buildOperationalMarketChartOption(
         type: "category",
         ...CHART_AXIS_DEFAULTS,
         data: dayLabels,
-        name: "Dia",
-        axisLabel: {
-          color: CHART_AXIS_DEFAULTS.axisLabel.color,
-          formatter: (value: string) => formatDayAxisLabel(value, viewModel),
-        },
+        // Os dias são os mesmos do eixo inferior, que é o único a escrevê-los.
+        axisLabel: { show: false },
       },
       {
         type: "category",
@@ -157,6 +163,7 @@ export function buildOperationalMarketChartOption(
         data: dayLabels,
         gridIndex: 1,
         name: "Dia",
+        axisLine: { ...CHART_AXIS_DEFAULTS.axisLine, onZero: false },
         axisLabel: {
           color: CHART_AXIS_DEFAULTS.axisLabel.color,
           formatter: (value: string) => formatDayAxisLabel(value, viewModel),
@@ -168,12 +175,16 @@ export function buildOperationalMarketChartOption(
         type: "value",
         name: "Ativo",
         ...CHART_AXIS_DEFAULTS,
+        ...VALUE_AXIS_NAME_LAYOUT,
       },
       {
         type: "value",
         gridIndex: 1,
         name: "Conta",
         ...CHART_AXIS_DEFAULTS,
+        ...VALUE_AXIS_NAME_LAYOUT,
+        // Painel baixo: poucos ticks para os valores não se encostarem.
+        splitNumber: 2,
       },
     ],
     series: [
